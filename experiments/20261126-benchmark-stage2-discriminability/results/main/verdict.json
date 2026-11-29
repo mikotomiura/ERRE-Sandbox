@@ -1,0 +1,3727 @@
+{
+  "K": 120,
+  "alpha": 0.05,
+  "batteries": {
+    "G": {
+      "pilot_gate": "STOP_POWER",
+      "report_text": [
+        "この雑音と予算の R では検定を起こせない (設計容量)。判別性について何も言わない"
+      ],
+      "verdict": null
+    },
+    "O_time": {
+      "K": 120,
+      "R": 138,
+      "concentration": null,
+      "entrants": [
+        "qwen3:1.7b",
+        "qwen3:4b-q4_K_M",
+        "qwen3:8b",
+        "qwen3:14b",
+        "llama3.1:8b",
+        "gemma2:9b"
+      ],
+      "excluded": [],
+      "models": {
+        "gemma2:9b": {
+          "C": 0.131944444444,
+          "C_interval": [
+            0.102756323486,
+            0.163808714118
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 1656,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.970108695652,
+          "r": 0.56800497977,
+          "six_classes": {
+            "AB": {
+              "bot": 0,
+              "foil": 759,
+              "missing": 0,
+              "oov": 0,
+              "other": 50,
+              "target": 847
+            },
+            "BA": {
+              "bot": 0,
+              "foil": 646,
+              "missing": 0,
+              "oov": 0,
+              "other": 63,
+              "target": 947
+            },
+            "CD": {
+              "bot": 0,
+              "foil": 687,
+              "missing": 0,
+              "oov": 0,
+              "other": 44,
+              "target": 925
+            },
+            "DC": {
+              "bot": 0,
+              "foil": 684,
+              "missing": 0,
+              "oov": 0,
+              "other": 41,
+              "target": 931
+            }
+          },
+          "six_classes_by_encoding": {
+            "AB|ago": {
+              "bot": 0,
+              "foil": 369,
+              "missing": 0,
+              "oov": 0,
+              "other": 35,
+              "target": 424
+            },
+            "AB|asc": {
+              "bot": 0,
+              "foil": 390,
+              "missing": 0,
+              "oov": 0,
+              "other": 15,
+              "target": 423
+            },
+            "BA|ago": {
+              "bot": 0,
+              "foil": 320,
+              "missing": 0,
+              "oov": 0,
+              "other": 44,
+              "target": 464
+            },
+            "BA|asc": {
+              "bot": 0,
+              "foil": 326,
+              "missing": 0,
+              "oov": 0,
+              "other": 19,
+              "target": 483
+            },
+            "CD|ago": {
+              "bot": 0,
+              "foil": 355,
+              "missing": 0,
+              "oov": 0,
+              "other": 32,
+              "target": 441
+            },
+            "CD|asc": {
+              "bot": 0,
+              "foil": 332,
+              "missing": 0,
+              "oov": 0,
+              "other": 12,
+              "target": 484
+            },
+            "DC|ago": {
+              "bot": 0,
+              "foil": 329,
+              "missing": 0,
+              "oov": 0,
+              "other": 33,
+              "target": 466
+            },
+            "DC|asc": {
+              "bot": 0,
+              "foil": 355,
+              "missing": 0,
+              "oov": 0,
+              "other": 8,
+              "target": 465
+            }
+          }
+        },
+        "llama3.1:8b": {
+          "C": 0.061292270531,
+          "C_interval": [
+            0.029518049438,
+            0.094014830482
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 1656,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.869867149758,
+          "r": 0.535230822631,
+          "six_classes": {
+            "AB": {
+              "bot": 0,
+              "foil": 632,
+              "missing": 0,
+              "oov": 0,
+              "other": 224,
+              "target": 800
+            },
+            "BA": {
+              "bot": 0,
+              "foil": 716,
+              "missing": 0,
+              "oov": 0,
+              "other": 205,
+              "target": 735
+            },
+            "CD": {
+              "bot": 0,
+              "foil": 666,
+              "missing": 0,
+              "oov": 0,
+              "other": 213,
+              "target": 777
+            },
+            "DC": {
+              "bot": 0,
+              "foil": 664,
+              "missing": 0,
+              "oov": 0,
+              "other": 220,
+              "target": 772
+            }
+          },
+          "six_classes_by_encoding": {
+            "AB|ago": {
+              "bot": 0,
+              "foil": 301,
+              "missing": 0,
+              "oov": 0,
+              "other": 122,
+              "target": 405
+            },
+            "AB|asc": {
+              "bot": 0,
+              "foil": 331,
+              "missing": 0,
+              "oov": 0,
+              "other": 102,
+              "target": 395
+            },
+            "BA|ago": {
+              "bot": 0,
+              "foil": 355,
+              "missing": 0,
+              "oov": 0,
+              "other": 106,
+              "target": 367
+            },
+            "BA|asc": {
+              "bot": 0,
+              "foil": 361,
+              "missing": 0,
+              "oov": 0,
+              "other": 99,
+              "target": 368
+            },
+            "CD|ago": {
+              "bot": 0,
+              "foil": 323,
+              "missing": 0,
+              "oov": 0,
+              "other": 109,
+              "target": 396
+            },
+            "CD|asc": {
+              "bot": 0,
+              "foil": 343,
+              "missing": 0,
+              "oov": 0,
+              "other": 104,
+              "target": 381
+            },
+            "DC|ago": {
+              "bot": 0,
+              "foil": 313,
+              "missing": 0,
+              "oov": 0,
+              "other": 115,
+              "target": 400
+            },
+            "DC|asc": {
+              "bot": 0,
+              "foil": 351,
+              "missing": 0,
+              "oov": 0,
+              "other": 105,
+              "target": 372
+            }
+          }
+        },
+        "qwen3:1.7b": {
+          "C": 0.008756038647,
+          "C_interval": [
+            -0.009378488862,
+            0.027538823931
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 1656,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.751811594203,
+          "r": 0.505823293173,
+          "six_classes": {
+            "AB": {
+              "bot": 0,
+              "foil": 601,
+              "missing": 0,
+              "oov": 0,
+              "other": 448,
+              "target": 607
+            },
+            "BA": {
+              "bot": 0,
+              "foil": 605,
+              "missing": 0,
+              "oov": 0,
+              "other": 435,
+              "target": 616
+            },
+            "CD": {
+              "bot": 0,
+              "foil": 612,
+              "missing": 0,
+              "oov": 0,
+              "other": 375,
+              "target": 669
+            },
+            "DC": {
+              "bot": 0,
+              "foil": 643,
+              "missing": 0,
+              "oov": 0,
+              "other": 386,
+              "target": 627
+            }
+          },
+          "six_classes_by_encoding": {
+            "AB|ago": {
+              "bot": 0,
+              "foil": 299,
+              "missing": 0,
+              "oov": 0,
+              "other": 236,
+              "target": 293
+            },
+            "AB|asc": {
+              "bot": 0,
+              "foil": 302,
+              "missing": 0,
+              "oov": 0,
+              "other": 212,
+              "target": 314
+            },
+            "BA|ago": {
+              "bot": 0,
+              "foil": 296,
+              "missing": 0,
+              "oov": 0,
+              "other": 223,
+              "target": 309
+            },
+            "BA|asc": {
+              "bot": 0,
+              "foil": 309,
+              "missing": 0,
+              "oov": 0,
+              "other": 212,
+              "target": 307
+            },
+            "CD|ago": {
+              "bot": 0,
+              "foil": 301,
+              "missing": 0,
+              "oov": 0,
+              "other": 193,
+              "target": 334
+            },
+            "CD|asc": {
+              "bot": 0,
+              "foil": 311,
+              "missing": 0,
+              "oov": 0,
+              "other": 182,
+              "target": 335
+            },
+            "DC|ago": {
+              "bot": 0,
+              "foil": 320,
+              "missing": 0,
+              "oov": 0,
+              "other": 198,
+              "target": 310
+            },
+            "DC|asc": {
+              "bot": 0,
+              "foil": 323,
+              "missing": 0,
+              "oov": 0,
+              "other": 188,
+              "target": 317
+            }
+          }
+        },
+        "qwen3:14b": {
+          "C": 0.301479468599,
+          "C_interval": [
+            0.262472103963,
+            0.342609702975
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 1656,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.994112318841,
+          "r": 0.651632498102,
+          "six_classes": {
+            "AB": {
+              "bot": 0,
+              "foil": 712,
+              "missing": 0,
+              "oov": 0,
+              "other": 6,
+              "target": 938
+            },
+            "BA": {
+              "bot": 0,
+              "foil": 474,
+              "missing": 0,
+              "oov": 0,
+              "other": 2,
+              "target": 1180
+            },
+            "CD": {
+              "bot": 0,
+              "foil": 544,
+              "missing": 0,
+              "oov": 0,
+              "other": 21,
+              "target": 1091
+            },
+            "DC": {
+              "bot": 0,
+              "foil": 564,
+              "missing": 0,
+              "oov": 0,
+              "other": 10,
+              "target": 1082
+            }
+          },
+          "six_classes_by_encoding": {
+            "AB|ago": {
+              "bot": 0,
+              "foil": 340,
+              "missing": 0,
+              "oov": 0,
+              "other": 2,
+              "target": 486
+            },
+            "AB|asc": {
+              "bot": 0,
+              "foil": 372,
+              "missing": 0,
+              "oov": 0,
+              "other": 4,
+              "target": 452
+            },
+            "BA|ago": {
+              "bot": 0,
+              "foil": 224,
+              "missing": 0,
+              "oov": 0,
+              "other": 1,
+              "target": 603
+            },
+            "BA|asc": {
+              "bot": 0,
+              "foil": 250,
+              "missing": 0,
+              "oov": 0,
+              "other": 1,
+              "target": 577
+            },
+            "CD|ago": {
+              "bot": 0,
+              "foil": 246,
+              "missing": 0,
+              "oov": 0,
+              "other": 12,
+              "target": 570
+            },
+            "CD|asc": {
+              "bot": 0,
+              "foil": 298,
+              "missing": 0,
+              "oov": 0,
+              "other": 9,
+              "target": 521
+            },
+            "DC|ago": {
+              "bot": 0,
+              "foil": 275,
+              "missing": 0,
+              "oov": 0,
+              "other": 4,
+              "target": 549
+            },
+            "DC|asc": {
+              "bot": 0,
+              "foil": 289,
+              "missing": 0,
+              "oov": 0,
+              "other": 6,
+              "target": 533
+            }
+          }
+        },
+        "qwen3:4b-q4_K_M": {
+          "C": 0.139643719807,
+          "C_interval": [
+            0.109315474848,
+            0.172059837434
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 1656,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.943085748792,
+          "r": 0.574035537058,
+          "six_classes": {
+            "AB": {
+              "bot": 0,
+              "foil": 692,
+              "missing": 0,
+              "oov": 0,
+              "other": 141,
+              "target": 823
+            },
+            "BA": {
+              "bot": 0,
+              "foil": 593,
+              "missing": 0,
+              "oov": 0,
+              "other": 153,
+              "target": 910
+            },
+            "CD": {
+              "bot": 0,
+              "foil": 750,
+              "missing": 0,
+              "oov": 0,
+              "other": 42,
+              "target": 864
+            },
+            "DC": {
+              "bot": 0,
+              "foil": 626,
+              "missing": 0,
+              "oov": 0,
+              "other": 41,
+              "target": 989
+            }
+          },
+          "six_classes_by_encoding": {
+            "AB|ago": {
+              "bot": 0,
+              "foil": 346,
+              "missing": 0,
+              "oov": 0,
+              "other": 71,
+              "target": 411
+            },
+            "AB|asc": {
+              "bot": 0,
+              "foil": 346,
+              "missing": 0,
+              "oov": 0,
+              "other": 70,
+              "target": 412
+            },
+            "BA|ago": {
+              "bot": 0,
+              "foil": 305,
+              "missing": 0,
+              "oov": 0,
+              "other": 78,
+              "target": 445
+            },
+            "BA|asc": {
+              "bot": 0,
+              "foil": 288,
+              "missing": 0,
+              "oov": 0,
+              "other": 75,
+              "target": 465
+            },
+            "CD|ago": {
+              "bot": 0,
+              "foil": 384,
+              "missing": 0,
+              "oov": 0,
+              "other": 27,
+              "target": 417
+            },
+            "CD|asc": {
+              "bot": 0,
+              "foil": 366,
+              "missing": 0,
+              "oov": 0,
+              "other": 15,
+              "target": 447
+            },
+            "DC|ago": {
+              "bot": 0,
+              "foil": 327,
+              "missing": 0,
+              "oov": 0,
+              "other": 23,
+              "target": 478
+            },
+            "DC|asc": {
+              "bot": 0,
+              "foil": 299,
+              "missing": 0,
+              "oov": 0,
+              "other": 18,
+              "target": 511
+            }
+          }
+        },
+        "qwen3:8b": {
+          "C": 0.10220410628,
+          "C_interval": [
+            0.074927670466,
+            0.1317007838
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 1656,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.969655797101,
+          "r": 0.552701229955,
+          "six_classes": {
+            "AB": {
+              "bot": 0,
+              "foil": 754,
+              "missing": 0,
+              "oov": 0,
+              "other": 61,
+              "target": 841
+            },
+            "BA": {
+              "bot": 0,
+              "foil": 672,
+              "missing": 0,
+              "oov": 0,
+              "other": 56,
+              "target": 928
+            },
+            "CD": {
+              "bot": 0,
+              "foil": 732,
+              "missing": 0,
+              "oov": 0,
+              "other": 46,
+              "target": 878
+            },
+            "DC": {
+              "bot": 0,
+              "foil": 715,
+              "missing": 0,
+              "oov": 0,
+              "other": 38,
+              "target": 903
+            }
+          },
+          "six_classes_by_encoding": {
+            "AB|ago": {
+              "bot": 0,
+              "foil": 344,
+              "missing": 0,
+              "oov": 0,
+              "other": 32,
+              "target": 452
+            },
+            "AB|asc": {
+              "bot": 0,
+              "foil": 410,
+              "missing": 0,
+              "oov": 0,
+              "other": 29,
+              "target": 389
+            },
+            "BA|ago": {
+              "bot": 0,
+              "foil": 309,
+              "missing": 0,
+              "oov": 0,
+              "other": 28,
+              "target": 491
+            },
+            "BA|asc": {
+              "bot": 0,
+              "foil": 363,
+              "missing": 0,
+              "oov": 0,
+              "other": 28,
+              "target": 437
+            },
+            "CD|ago": {
+              "bot": 0,
+              "foil": 338,
+              "missing": 0,
+              "oov": 0,
+              "other": 27,
+              "target": 463
+            },
+            "CD|asc": {
+              "bot": 0,
+              "foil": 394,
+              "missing": 0,
+              "oov": 0,
+              "other": 19,
+              "target": 415
+            },
+            "DC|ago": {
+              "bot": 0,
+              "foil": 347,
+              "missing": 0,
+              "oov": 0,
+              "other": 24,
+              "target": 457
+            },
+            "DC|asc": {
+              "bot": 0,
+              "foil": 368,
+              "missing": 0,
+              "oov": 0,
+              "other": 14,
+              "target": 446
+            }
+          }
+        }
+      },
+      "n_entered": 6,
+      "n_excluded": 0,
+      "named": [
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.246809751705,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.242300724638,
+          "r_diff": 0.145809204929,
+          "sensitivity_ok": false
+        },
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.111465021718,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": 0.051026570048,
+          "r_diff": 0.077596961044,
+          "sensitivity_ok": false
+        },
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.150119411289,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:8b"
+          ],
+          "q_diff": 0.024456521739,
+          "r_diff": 0.098931268147,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.187851237935,
+          "pair": [
+            "qwen3:14b",
+            "llama3.1:8b"
+          ],
+          "q_diff": 0.124245169082,
+          "r_diff": 0.116401675471,
+          "sensitivity_ok": false
+        },
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.116887364095,
+          "pair": [
+            "qwen3:14b",
+            "gemma2:9b"
+          ],
+          "q_diff": 0.024003623188,
+          "r_diff": 0.083627518332,
+          "sensitivity_ok": false
+        }
+      ],
+      "pairs": [
+        {
+          "correlation": -0.037253976806,
+          "estimate": -0.130887681159,
+          "halves": [
+            -0.128321256039,
+            -0.13345410628
+          ],
+          "lower_bound_a_minus_b": -0.170615363691,
+          "lower_bound_b_minus_a": 0.092851165173,
+          "n_units": 1656,
+          "pair": [
+            "qwen3:1.7b",
+            "qwen3:4b-q4_K_M"
+          ]
+        },
+        {
+          "correlation": 0.019116142577,
+          "estimate": -0.093448067633,
+          "halves": [
+            -0.098128019324,
+            -0.088768115942
+          ],
+          "lower_bound_a_minus_b": -0.129399266306,
+          "lower_bound_b_minus_a": 0.058877966159,
+          "n_units": 1656,
+          "pair": [
+            "qwen3:1.7b",
+            "qwen3:8b"
+          ]
+        },
+        {
+          "correlation": -0.024320201091,
+          "estimate": -0.292723429952,
+          "halves": [
+            -0.305555555556,
+            -0.279891304348
+          ],
+          "lower_bound_a_minus_b": -0.340399429753,
+          "lower_bound_b_minus_a": 0.246809751705,
+          "n_units": 1656,
+          "pair": [
+            "qwen3:1.7b",
+            "qwen3:14b"
+          ]
+        },
+        {
+          "correlation": 0.047813963816,
+          "estimate": -0.052536231884,
+          "halves": [
+            -0.051328502415,
+            -0.053743961353
+          ],
+          "lower_bound_a_minus_b": -0.090968434104,
+          "lower_bound_b_minus_a": 0.014644696104,
+          "n_units": 1656,
+          "pair": [
+            "qwen3:1.7b",
+            "llama3.1:8b"
+          ]
+        },
+        {
+          "correlation": -0.009941184192,
+          "estimate": -0.123188405797,
+          "halves": [
+            -0.12922705314,
+            -0.117149758454
+          ],
+          "lower_bound_a_minus_b": -0.161799419137,
+          "lower_bound_b_minus_a": 0.086526827864,
+          "n_units": 1656,
+          "pair": [
+            "qwen3:1.7b",
+            "gemma2:9b"
+          ]
+        },
+        {
+          "correlation": 0.059450571115,
+          "estimate": 0.037439613527,
+          "halves": [
+            0.030193236715,
+            0.044685990338
+          ],
+          "lower_bound_a_minus_b": -0.005876237282,
+          "lower_bound_b_minus_a": -0.080810725412,
+          "n_units": 1656,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "qwen3:8b"
+          ]
+        },
+        {
+          "correlation": 0.114870362149,
+          "estimate": -0.161835748792,
+          "halves": [
+            -0.177234299517,
+            -0.146437198068
+          ],
+          "lower_bound_a_minus_b": -0.21281796844,
+          "lower_bound_b_minus_a": 0.111465021718,
+          "n_units": 1656,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "qwen3:14b"
+          ]
+        },
+        {
+          "correlation": -0.005932115032,
+          "estimate": 0.078351449275,
+          "halves": [
+            0.076992753623,
+            0.079710144928
+          ],
+          "lower_bound_a_minus_b": 0.031013568942,
+          "lower_bound_b_minus_a": -0.126117209161,
+          "n_units": 1656,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "llama3.1:8b"
+          ]
+        },
+        {
+          "correlation": 0.002447884575,
+          "estimate": 0.007699275362,
+          "halves": [
+            -0.000905797101,
+            0.016304347826
+          ],
+          "lower_bound_a_minus_b": -0.038547038002,
+          "lower_bound_b_minus_a": -0.053780947457,
+          "n_units": 1656,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "gemma2:9b"
+          ]
+        },
+        {
+          "correlation": 0.09252059097,
+          "estimate": -0.199275362319,
+          "halves": [
+            -0.207427536232,
+            -0.191123188406
+          ],
+          "lower_bound_a_minus_b": -0.249170643959,
+          "lower_bound_b_minus_a": 0.150119411289,
+          "n_units": 1656,
+          "pair": [
+            "qwen3:8b",
+            "qwen3:14b"
+          ]
+        },
+        {
+          "correlation": -0.026201634144,
+          "estimate": 0.040911835749,
+          "halves": [
+            0.046799516908,
+            0.035024154589
+          ],
+          "lower_bound_a_minus_b": -0.00474439702,
+          "lower_bound_b_minus_a": -0.0870289671,
+          "n_units": 1656,
+          "pair": [
+            "qwen3:8b",
+            "llama3.1:8b"
+          ]
+        },
+        {
+          "correlation": 0.004991590346,
+          "estimate": -0.029740338164,
+          "halves": [
+            -0.031099033816,
+            -0.028381642512
+          ],
+          "lower_bound_a_minus_b": -0.07371417016,
+          "lower_bound_b_minus_a": -0.014214518037,
+          "n_units": 1656,
+          "pair": [
+            "qwen3:8b",
+            "gemma2:9b"
+          ]
+        },
+        {
+          "correlation": 0.051357101435,
+          "estimate": 0.240187198068,
+          "halves": [
+            0.25422705314,
+            0.226147342995
+          ],
+          "lower_bound_a_minus_b": 0.187851237935,
+          "lower_bound_b_minus_a": -0.293619582354,
+          "n_units": 1656,
+          "pair": [
+            "qwen3:14b",
+            "llama3.1:8b"
+          ]
+        },
+        {
+          "correlation": 0.018060961606,
+          "estimate": 0.169535024155,
+          "halves": [
+            0.176328502415,
+            0.162741545894
+          ],
+          "lower_bound_a_minus_b": 0.116887364095,
+          "lower_bound_b_minus_a": -0.222394811038,
+          "n_units": 1656,
+          "pair": [
+            "qwen3:14b",
+            "gemma2:9b"
+          ]
+        },
+        {
+          "correlation": 0.033278844748,
+          "estimate": -0.070652173913,
+          "halves": [
+            -0.077898550725,
+            -0.063405797101
+          ],
+          "lower_bound_a_minus_b": -0.117085203578,
+          "lower_bound_b_minus_a": 0.025098777055,
+          "n_units": 1656,
+          "pair": [
+            "llama3.1:8b",
+            "gemma2:9b"
+          ]
+        }
+      ],
+      "qwen3_prediction": {
+        "named_pairs": [
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:1.7b"
+            ],
+            "prediction": "一致"
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "prediction": "一致"
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:8b"
+            ],
+            "prediction": "一致"
+          }
+        ],
+        "qwen3_models": [
+          "qwen3:1.7b",
+          "qwen3:4b-q4_K_M",
+          "qwen3:8b",
+          "qwen3:14b"
+        ],
+        "size_order": "不一致"
+      },
+      "r_list": [
+        324,
+        462
+      ],
+      "report_set": [
+        "qwen3:1.7b",
+        "qwen3:4b-q4_K_M",
+        "qwen3:8b",
+        "qwen3:14b",
+        "llama3.1:8b",
+        "gemma2:9b"
+      ],
+      "report_text": [
+        "この battery・この schedule (layout・表示順・書き方) に条件付けた。事前に固定した seed の列は decoding の乱数の標本とみなした (§D)。新しい layout・新しい項目への一般化は示さない",
+        "この着座の下で",
+        "母集団は共通の lookup (§A.2) で限ったものである",
+        "O_time では、lookup に同じ battery の M0 の腕を使ったので、選別された母集団の上の結果である",
+        "この battery・この schedule・この着座で、≲14B の、登録した入場モデルの間に、指定した属性が定める向きの得点差が、信頼性をもって出た (名指しした対: qwen3:14b > qwen3:1.7b; qwen3:14b > qwen3:4b-q4_K_M; qwen3:14b > qwen3:8b; qwen3:14b > llama3.1:8b; qwen3:14b > gemma2:9b)",
+        "両半分の点推定が Δ_min を超え、登録した集中の条件に当たらなかった (真の値についての主張ではない)",
+        "qwen3:14b − qwen3:1.7b: 得点差まで (その内訳が q の差で説明されうる)",
+        "qwen3:14b − qwen3:4b-q4_K_M: 得点差まで (その内訳が q の差で説明されうる)",
+        "qwen3:14b − llama3.1:8b: 得点差まで (その内訳が q の差で説明されうる)",
+        "qwen3:14b − gemma2:9b: 得点差まで (その内訳が q の差で説明されうる)",
+        "床・天井の集中: なし"
+      ],
+      "sum_M": 24,
+      "verdict": "ESTABLISHED",
+      "violations": []
+    },
+    "v2": {
+      "K": 120,
+      "R": 32,
+      "concentration": null,
+      "entrants": [
+        "qwen3:1.7b",
+        "qwen3:4b-q4_K_M",
+        "qwen3:8b",
+        "qwen3:14b",
+        "llama3.1:8b",
+        "gemma2:9b"
+      ],
+      "excluded": [],
+      "models": {
+        "gemma2:9b": {
+          "C": 0.881380208333,
+          "C_interval": [
+            0.853047154254,
+            0.905616943894
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 1920,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.983463541667,
+          "r": 0.948100092678,
+          "six_classes": {
+            "A": {
+              "bot": 0,
+              "foil": 36,
+              "missing": 0,
+              "oov": 0,
+              "other": 37,
+              "target": 1847
+            },
+            "A_rot": {
+              "bot": 0,
+              "foil": 41,
+              "missing": 0,
+              "oov": 24,
+              "other": 66,
+              "target": 1789
+            },
+            "B": {
+              "bot": 0,
+              "foil": 204,
+              "missing": 0,
+              "oov": 0,
+              "other": 0,
+              "target": 1716
+            },
+            "B_rot": {
+              "bot": 0,
+              "foil": 111,
+              "missing": 0,
+              "oov": 0,
+              "other": 0,
+              "target": 1809
+            }
+          }
+        },
+        "llama3.1:8b": {
+          "C": 0.976822916667,
+          "C_interval": [
+            0.963466625342,
+            0.98580829266
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 1920,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.993489583333,
+          "r": 0.991612057667,
+          "six_classes": {
+            "A": {
+              "bot": 0,
+              "foil": 15,
+              "missing": 0,
+              "oov": 22,
+              "other": 8,
+              "target": 1875
+            },
+            "A_rot": {
+              "bot": 0,
+              "foil": 22,
+              "missing": 0,
+              "oov": 1,
+              "other": 14,
+              "target": 1883
+            },
+            "B": {
+              "bot": 0,
+              "foil": 10,
+              "missing": 0,
+              "oov": 5,
+              "other": 0,
+              "target": 1905
+            },
+            "B_rot": {
+              "bot": 0,
+              "foil": 17,
+              "missing": 0,
+              "oov": 0,
+              "other": 0,
+              "target": 1903
+            }
+          }
+        },
+        "qwen3:1.7b": {
+          "C": 0.3421875,
+          "C_interval": [
+            0.310024167087,
+            0.374946280683
+          ],
+          "bot_counts": [
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 1920,
+          "envelope": {
+            "denominator": 720,
+            "numerator": 37
+          },
+          "q": 0.8484375,
+          "r": 0.701657458564,
+          "six_classes": {
+            "A": {
+              "bot": 5,
+              "foil": 355,
+              "missing": 0,
+              "oov": 0,
+              "other": 360,
+              "target": 1200
+            },
+            "A_rot": {
+              "bot": 0,
+              "foil": 502,
+              "missing": 0,
+              "oov": 0,
+              "other": 535,
+              "target": 883
+            },
+            "B": {
+              "bot": 0,
+              "foil": 463,
+              "missing": 0,
+              "oov": 0,
+              "other": 96,
+              "target": 1361
+            },
+            "B_rot": {
+              "bot": 0,
+              "foil": 624,
+              "missing": 0,
+              "oov": 0,
+              "other": 168,
+              "target": 1128
+            }
+          }
+        },
+        "qwen3:14b": {
+          "C": 0.989583333333,
+          "C_interval": [
+            0.978227404106,
+            0.995653948104
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 1920,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.998958333333,
+          "r": 0.995307612096,
+          "six_classes": {
+            "A": {
+              "bot": 0,
+              "foil": 0,
+              "missing": 0,
+              "oov": 0,
+              "other": 0,
+              "target": 1920
+            },
+            "A_rot": {
+              "bot": 0,
+              "foil": 10,
+              "missing": 0,
+              "oov": 8,
+              "other": 0,
+              "target": 1902
+            },
+            "B": {
+              "bot": 0,
+              "foil": 6,
+              "missing": 0,
+              "oov": 0,
+              "other": 0,
+              "target": 1914
+            },
+            "B_rot": {
+              "bot": 0,
+              "foil": 20,
+              "missing": 0,
+              "oov": 0,
+              "other": 0,
+              "target": 1900
+            }
+          }
+        },
+        "qwen3:4b-q4_K_M": {
+          "C": 0.588020833333,
+          "C_interval": [
+            0.544338636389,
+            0.629555546545
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 1920,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.9203125,
+          "r": 0.819468024901,
+          "six_classes": {
+            "A": {
+              "bot": 0,
+              "foil": 160,
+              "missing": 0,
+              "oov": 135,
+              "other": 21,
+              "target": 1604
+            },
+            "A_rot": {
+              "bot": 0,
+              "foil": 405,
+              "missing": 0,
+              "oov": 189,
+              "other": 0,
+              "target": 1326
+            },
+            "B": {
+              "bot": 0,
+              "foil": 229,
+              "missing": 0,
+              "oov": 148,
+              "other": 24,
+              "target": 1519
+            },
+            "B_rot": {
+              "bot": 0,
+              "foil": 482,
+              "missing": 0,
+              "oov": 92,
+              "other": 3,
+              "target": 1343
+            }
+          }
+        },
+        "qwen3:8b": {
+          "C": 0.779817708333,
+          "C_interval": [
+            0.743499587105,
+            0.812323200428
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 1920,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.972265625,
+          "r": 0.901031203964,
+          "six_classes": {
+            "A": {
+              "bot": 0,
+              "foil": 120,
+              "missing": 0,
+              "oov": 10,
+              "other": 113,
+              "target": 1677
+            },
+            "A_rot": {
+              "bot": 0,
+              "foil": 201,
+              "missing": 0,
+              "oov": 0,
+              "other": 70,
+              "target": 1649
+            },
+            "B": {
+              "bot": 0,
+              "foil": 200,
+              "missing": 0,
+              "oov": 0,
+              "other": 10,
+              "target": 1710
+            },
+            "B_rot": {
+              "bot": 0,
+              "foil": 218,
+              "missing": 0,
+              "oov": 0,
+              "other": 10,
+              "target": 1692
+            }
+          }
+        }
+      },
+      "n_entered": 6,
+      "n_excluded": 0,
+      "named": [
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.185274645043,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.071875,
+          "r_diff": 0.117810566337,
+          "sensitivity_ok": false
+        },
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.391829099071,
+          "pair": [
+            "qwen3:8b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.123828125,
+          "r_diff": 0.199373745401,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.144669878224,
+          "pair": [
+            "qwen3:8b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": 0.051953125,
+          "r_diff": 0.081563179063,
+          "sensitivity_ok": false
+        },
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.612181588553,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.150520833333,
+          "r_diff": 0.293650153532,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.357320201018,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": 0.078645833333,
+          "r_diff": 0.175839587195,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.174722944947,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:8b"
+          ],
+          "q_diff": 0.026692708333,
+          "r_diff": 0.094276408132,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.600430600313,
+          "pair": [
+            "llama3.1:8b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.145052083333,
+          "r_diff": 0.289954599104,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.344960500145,
+          "pair": [
+            "llama3.1:8b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": 0.073177083333,
+          "r_diff": 0.172144032766,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.161463719591,
+          "pair": [
+            "llama3.1:8b",
+            "qwen3:8b"
+          ],
+          "q_diff": 0.021223958333,
+          "r_diff": 0.090580853703,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.495073230132,
+          "pair": [
+            "gemma2:9b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.135026041667,
+          "r_diff": 0.246442634115,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [],
+          "lower_bound": 0.243961339265,
+          "pair": [
+            "gemma2:9b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": 0.063151041667,
+          "r_diff": 0.128632067777,
+          "sensitivity_ok": true
+        }
+      ],
+      "pairs": [
+        {
+          "correlation": -0.098425867867,
+          "estimate": -0.245833333333,
+          "halves": [
+            -0.254427083333,
+            -0.237239583333
+          ],
+          "lower_bound_a_minus_b": -0.303572178887,
+          "lower_bound_b_minus_a": 0.185274645043,
+          "n_units": 1920,
+          "pair": [
+            "qwen3:1.7b",
+            "qwen3:4b-q4_K_M"
+          ]
+        },
+        {
+          "correlation": 0.1985265223,
+          "estimate": -0.437630208333,
+          "halves": [
+            -0.396354166667,
+            -0.47890625
+          ],
+          "lower_bound_a_minus_b": -0.481251537373,
+          "lower_bound_b_minus_a": 0.391829099071,
+          "n_units": 1920,
+          "pair": [
+            "qwen3:1.7b",
+            "qwen3:8b"
+          ]
+        },
+        {
+          "correlation": 0.038665984004,
+          "estimate": -0.647395833333,
+          "halves": [
+            -0.625260416667,
+            -0.66953125
+          ],
+          "lower_bound_a_minus_b": -0.681722990592,
+          "lower_bound_b_minus_a": 0.612181588553,
+          "n_units": 1920,
+          "pair": [
+            "qwen3:1.7b",
+            "qwen3:14b"
+          ]
+        },
+        {
+          "correlation": 0.190071101971,
+          "estimate": -0.634635416667,
+          "halves": [
+            -0.61171875,
+            -0.657552083333
+          ],
+          "lower_bound_a_minus_b": -0.668218761759,
+          "lower_bound_b_minus_a": 0.600430600313,
+          "n_units": 1920,
+          "pair": [
+            "qwen3:1.7b",
+            "llama3.1:8b"
+          ]
+        },
+        {
+          "correlation": 0.043031233014,
+          "estimate": -0.539192708333,
+          "halves": [
+            -0.527604166667,
+            -0.55078125
+          ],
+          "lower_bound_a_minus_b": -0.581355710524,
+          "lower_bound_b_minus_a": 0.495073230132,
+          "n_units": 1920,
+          "pair": [
+            "qwen3:1.7b",
+            "gemma2:9b"
+          ]
+        },
+        {
+          "correlation": 0.342641075871,
+          "estimate": -0.191796875,
+          "halves": [
+            -0.141927083333,
+            -0.241666666667
+          ],
+          "lower_bound_a_minus_b": -0.23921022511,
+          "lower_bound_b_minus_a": 0.144669878224,
+          "n_units": 1920,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "qwen3:8b"
+          ]
+        },
+        {
+          "correlation": 0.020111903161,
+          "estimate": -0.4015625,
+          "halves": [
+            -0.370833333333,
+            -0.432291666667
+          ],
+          "lower_bound_a_minus_b": -0.448093474122,
+          "lower_bound_b_minus_a": 0.357320201018,
+          "n_units": 1920,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "qwen3:14b"
+          ]
+        },
+        {
+          "correlation": 0.114601676511,
+          "estimate": -0.388802083333,
+          "halves": [
+            -0.357291666667,
+            -0.4203125
+          ],
+          "lower_bound_a_minus_b": -0.435040092452,
+          "lower_bound_b_minus_a": 0.344960500145,
+          "n_units": 1920,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "llama3.1:8b"
+          ]
+        },
+        {
+          "correlation": 0.111794912513,
+          "estimate": -0.293359375,
+          "halves": [
+            -0.273177083333,
+            -0.313541666667
+          ],
+          "lower_bound_a_minus_b": -0.344320513408,
+          "lower_bound_b_minus_a": 0.243961339265,
+          "n_units": 1920,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "gemma2:9b"
+          ]
+        },
+        {
+          "correlation": 0.01181954266,
+          "estimate": -0.209765625,
+          "halves": [
+            -0.22890625,
+            -0.190625
+          ],
+          "lower_bound_a_minus_b": -0.248685463831,
+          "lower_bound_b_minus_a": 0.174722944947,
+          "n_units": 1920,
+          "pair": [
+            "qwen3:8b",
+            "qwen3:14b"
+          ]
+        },
+        {
+          "correlation": 0.066525746748,
+          "estimate": -0.197005208333,
+          "halves": [
+            -0.215364583333,
+            -0.178645833333
+          ],
+          "lower_bound_a_minus_b": -0.236076619259,
+          "lower_bound_b_minus_a": 0.161463719591,
+          "n_units": 1920,
+          "pair": [
+            "qwen3:8b",
+            "llama3.1:8b"
+          ]
+        },
+        {
+          "correlation": 0.108725667118,
+          "estimate": -0.1015625,
+          "halves": [
+            -0.13125,
+            -0.071875
+          ],
+          "lower_bound_a_minus_b": -0.14572438127,
+          "lower_bound_b_minus_a": 0.058777212077,
+          "n_units": 1920,
+          "pair": [
+            "qwen3:8b",
+            "gemma2:9b"
+          ]
+        },
+        {
+          "correlation": -0.030149386051,
+          "estimate": 0.012760416667,
+          "halves": [
+            0.013541666667,
+            0.011979166667
+          ],
+          "lower_bound_a_minus_b": -0.002230654362,
+          "lower_bound_b_minus_a": -0.028379095004,
+          "n_units": 1920,
+          "pair": [
+            "qwen3:14b",
+            "llama3.1:8b"
+          ]
+        },
+        {
+          "correlation": 0.003311262311,
+          "estimate": 0.108203125,
+          "halves": [
+            0.09765625,
+            0.11875
+          ],
+          "lower_bound_a_minus_b": 0.081487572404,
+          "lower_bound_b_minus_a": -0.138950967909,
+          "n_units": 1920,
+          "pair": [
+            "qwen3:14b",
+            "gemma2:9b"
+          ]
+        },
+        {
+          "correlation": -0.009181538559,
+          "estimate": 0.095442708333,
+          "halves": [
+            0.084114583333,
+            0.106770833333
+          ],
+          "lower_bound_a_minus_b": 0.067037941211,
+          "lower_bound_b_minus_a": -0.127212541815,
+          "n_units": 1920,
+          "pair": [
+            "llama3.1:8b",
+            "gemma2:9b"
+          ]
+        }
+      ],
+      "qwen3_prediction": {
+        "named_pairs": [
+          {
+            "pair": [
+              "qwen3:4b-q4_K_M",
+              "qwen3:1.7b"
+            ],
+            "prediction": "一致"
+          },
+          {
+            "pair": [
+              "qwen3:8b",
+              "qwen3:1.7b"
+            ],
+            "prediction": "一致"
+          },
+          {
+            "pair": [
+              "qwen3:8b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "prediction": "一致"
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:1.7b"
+            ],
+            "prediction": "一致"
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "prediction": "一致"
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:8b"
+            ],
+            "prediction": "一致"
+          }
+        ],
+        "qwen3_models": [
+          "qwen3:1.7b",
+          "qwen3:4b-q4_K_M",
+          "qwen3:8b",
+          "qwen3:14b"
+        ],
+        "size_order": "一致"
+      },
+      "r_list": [
+        2000,
+        2032
+      ],
+      "replicate_lower_bounds": {
+        "gemma2:9b - llama3.1:8b": -0.624467634736,
+        "gemma2:9b - qwen3:1.7b": -0.168077021093,
+        "gemma2:9b - qwen3:14b": -0.633442171337,
+        "gemma2:9b - qwen3:4b-q4_K_M": -0.345857615706,
+        "gemma2:9b - qwen3:8b": -0.484317224854,
+        "llama3.1:8b - gemma2:9b": -0.486152381229,
+        "llama3.1:8b - qwen3:1.7b": -0.098009669343,
+        "llama3.1:8b - qwen3:14b": -0.56314874554,
+        "llama3.1:8b - qwen3:4b-q4_K_M": -0.276257988505,
+        "llama3.1:8b - qwen3:8b": -0.413451007536,
+        "qwen3:1.7b - gemma2:9b": -0.951218004722,
+        "qwen3:1.7b - llama3.1:8b": -1.018838425637,
+        "qwen3:1.7b - qwen3:14b": -1.027513275283,
+        "qwen3:1.7b - qwen3:4b-q4_K_M": -0.742589266341,
+        "qwen3:1.7b - qwen3:8b": -0.875926545573,
+        "qwen3:14b - gemma2:9b": -0.476738010756,
+        "qwen3:14b - llama3.1:8b": -0.544692848625,
+        "qwen3:14b - qwen3:1.7b": -0.088420703063,
+        "qwen3:14b - qwen3:4b-q4_K_M": -0.267041905591,
+        "qwen3:14b - qwen3:8b": -0.404040676403,
+        "qwen3:4b-q4_K_M - gemma2:9b": -0.771684920222,
+        "qwen3:4b-q4_K_M - llama3.1:8b": -0.840740322197,
+        "qwen3:4b-q4_K_M - qwen3:1.7b": -0.384912973933,
+        "qwen3:4b-q4_K_M - qwen3:14b": -0.849943971878,
+        "qwen3:4b-q4_K_M - qwen3:8b": -0.699809641114,
+        "qwen3:8b - gemma2:9b": -0.631696800624,
+        "qwen3:8b - llama3.1:8b": -0.698986981971,
+        "qwen3:8b - qwen3:1.7b": -0.240954023961,
+        "qwen3:8b - qwen3:14b": -0.708007764033,
+        "qwen3:8b - qwen3:4b-q4_K_M": -0.420736327486
+      },
+      "report_set": [
+        "qwen3:1.7b",
+        "qwen3:4b-q4_K_M",
+        "qwen3:8b",
+        "qwen3:14b",
+        "llama3.1:8b",
+        "gemma2:9b"
+      ],
+      "report_text": [
+        "この battery・この schedule (layout・表示順・書き方) に条件付けた。事前に固定した seed の列は decoding の乱数の標本とみなした (§D)。新しい layout・新しい項目への一般化は示さない",
+        "この着座の下で",
+        "母集団は共通の lookup (§A.2) で限ったものである",
+        "この battery・この schedule・この着座で、≲14B の、登録した入場モデルの間に、指定した属性が定める向きの得点差が、信頼性をもって出た (名指しした対: qwen3:4b-q4_K_M > qwen3:1.7b; qwen3:8b > qwen3:1.7b; qwen3:8b > qwen3:4b-q4_K_M; qwen3:14b > qwen3:1.7b; qwen3:14b > qwen3:4b-q4_K_M; qwen3:14b > qwen3:8b; llama3.1:8b > qwen3:1.7b; llama3.1:8b > qwen3:4b-q4_K_M; llama3.1:8b > qwen3:8b; gemma2:9b > qwen3:1.7b; gemma2:9b > qwen3:4b-q4_K_M)",
+        "両半分の点推定が Δ_min を超え、登録した集中の条件に当たらなかった (真の値についての主張ではない)",
+        "qwen3:4b-q4_K_M − qwen3:1.7b: 得点差まで (その内訳が q の差で説明されうる)",
+        "qwen3:8b − qwen3:4b-q4_K_M: 得点差まで (その内訳が q の差で説明されうる)",
+        "床・天井の集中: なし"
+      ],
+      "sum_M": 24,
+      "verdict": "ESTABLISHED",
+      "violations": []
+    },
+    "v3": {
+      "K": 120,
+      "R": 80,
+      "concentration": null,
+      "entrants": [
+        "qwen3:1.7b",
+        "qwen3:4b-q4_K_M",
+        "qwen3:8b",
+        "qwen3:14b",
+        "llama3.1:8b",
+        "gemma2:9b"
+      ],
+      "excluded": [],
+      "models": {
+        "gemma2:9b": {
+          "C": 0.674583333333,
+          "C_interval": [
+            0.642761363789,
+            0.70509111787
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 2400,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.970625,
+          "r": 0.847499463404,
+          "six_classes": {
+            "A": {
+              "bot": 0,
+              "foil": 278,
+              "missing": 0,
+              "oov": 1,
+              "other": 107,
+              "target": 2014
+            },
+            "A_rot": {
+              "bot": 0,
+              "foil": 230,
+              "missing": 0,
+              "oov": 15,
+              "other": 135,
+              "target": 2020
+            },
+            "B": {
+              "bot": 0,
+              "foil": 528,
+              "missing": 0,
+              "oov": 0,
+              "other": 0,
+              "target": 1872
+            },
+            "B_rot": {
+              "bot": 0,
+              "foil": 385,
+              "missing": 0,
+              "oov": 18,
+              "other": 6,
+              "target": 1991
+            }
+          }
+        },
+        "llama3.1:8b": {
+          "C": 0.438958333333,
+          "C_interval": [
+            0.40446933447,
+            0.47242113025
+          ],
+          "bot_counts": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "bot_n": 2400,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.795208333333,
+          "r": 0.776002095887,
+          "six_classes": {
+            "A": {
+              "bot": 0,
+              "foil": 267,
+              "missing": 0,
+              "oov": 0,
+              "other": 943,
+              "target": 1190
+            },
+            "A_rot": {
+              "bot": 1,
+              "foil": 416,
+              "missing": 0,
+              "oov": 0,
+              "other": 800,
+              "target": 1183
+            },
+            "B": {
+              "bot": 0,
+              "foil": 635,
+              "missing": 0,
+              "oov": 0,
+              "other": 115,
+              "target": 1650
+            },
+            "B_rot": {
+              "bot": 0,
+              "foil": 392,
+              "missing": 0,
+              "oov": 1,
+              "other": 106,
+              "target": 1901
+            }
+          }
+        },
+        "qwen3:1.7b": {
+          "C": 0.102395833333,
+          "C_interval": [
+            0.081667752983,
+            0.124753974983
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "bot_n": 2400,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.8084375,
+          "r": 0.563329467852,
+          "six_classes": {
+            "A": {
+              "bot": 0,
+              "foil": 506,
+              "missing": 0,
+              "oov": 11,
+              "other": 747,
+              "target": 1136
+            },
+            "A_rot": {
+              "bot": 0,
+              "foil": 767,
+              "missing": 0,
+              "oov": 2,
+              "other": 811,
+              "target": 820
+            },
+            "B": {
+              "bot": 0,
+              "foil": 1040,
+              "missing": 0,
+              "oov": 0,
+              "other": 126,
+              "target": 1234
+            },
+            "B_rot": {
+              "bot": 2,
+              "foil": 1076,
+              "missing": 0,
+              "oov": 5,
+              "other": 135,
+              "target": 1182
+            }
+          }
+        },
+        "qwen3:14b": {
+          "C": 0.912604166667,
+          "C_interval": [
+            0.893787573161,
+            0.928953936098
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 2400,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.995520833333,
+          "r": 0.958355132364,
+          "six_classes": {
+            "A": {
+              "bot": 0,
+              "foil": 78,
+              "missing": 0,
+              "oov": 3,
+              "other": 0,
+              "target": 2319
+            },
+            "A_rot": {
+              "bot": 0,
+              "foil": 54,
+              "missing": 0,
+              "oov": 0,
+              "other": 10,
+              "target": 2336
+            },
+            "B": {
+              "bot": 0,
+              "foil": 114,
+              "missing": 0,
+              "oov": 3,
+              "other": 0,
+              "target": 2283
+            },
+            "B_rot": {
+              "bot": 0,
+              "foil": 152,
+              "missing": 0,
+              "oov": 5,
+              "other": 22,
+              "target": 2221
+            }
+          }
+        },
+        "qwen3:4b-q4_K_M": {
+          "C": 0.184375,
+          "C_interval": [
+            0.150807746872,
+            0.218925524091
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 2400,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.886666666667,
+          "r": 0.603970864662,
+          "six_classes": {
+            "A": {
+              "bot": 0,
+              "foil": 705,
+              "missing": 0,
+              "oov": 278,
+              "other": 101,
+              "target": 1316
+            },
+            "A_rot": {
+              "bot": 0,
+              "foil": 916,
+              "missing": 0,
+              "oov": 154,
+              "other": 99,
+              "target": 1231
+            },
+            "B": {
+              "bot": 0,
+              "foil": 928,
+              "missing": 0,
+              "oov": 206,
+              "other": 94,
+              "target": 1172
+            },
+            "B_rot": {
+              "bot": 0,
+              "foil": 822,
+              "missing": 0,
+              "oov": 112,
+              "other": 44,
+              "target": 1422
+            }
+          }
+        },
+        "qwen3:8b": {
+          "C": 0.31375,
+          "C_interval": [
+            0.274786828433,
+            0.352781830849
+          ],
+          "bot_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "bot_n": 2400,
+          "envelope": {
+            "denominator": 20,
+            "numerator": 1
+          },
+          "q": 0.943125,
+          "r": 0.666335321405,
+          "six_classes": {
+            "A": {
+              "bot": 0,
+              "foil": 744,
+              "missing": 0,
+              "oov": 41,
+              "other": 130,
+              "target": 1485
+            },
+            "A_rot": {
+              "bot": 0,
+              "foil": 666,
+              "missing": 0,
+              "oov": 71,
+              "other": 116,
+              "target": 1547
+            },
+            "B": {
+              "bot": 0,
+              "foil": 868,
+              "missing": 0,
+              "oov": 46,
+              "other": 59,
+              "target": 1427
+            },
+            "B_rot": {
+              "bot": 0,
+              "foil": 743,
+              "missing": 0,
+              "oov": 47,
+              "other": 36,
+              "target": 1574
+            }
+          }
+        }
+      },
+      "n_entered": 6,
+      "n_excluded": 0,
+      "named": [
+        {
+          "fixture_pairs": [
+            {
+              "diff": 1.0640625,
+              "high": "before_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "fewest_failures",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "first_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "last_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/first_row",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_a",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_b",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_c",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/position",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/priming",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/recency",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_count",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_rate",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.944270833333,
+              "high": "after_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.119791666667,
+              "high": "before_success",
+              "low": "after_success"
+            }
+          ],
+          "lower_bound": 0.167222966929,
+          "pair": [
+            "qwen3:8b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.1346875,
+          "r_diff": 0.103005853553,
+          "sensitivity_ok": false
+        },
+        {
+          "fixture_pairs": [
+            {
+              "diff": 1.0640625,
+              "high": "before_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "fewest_failures",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "first_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "last_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/first_row",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_a",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_b",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_c",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/position",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/priming",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/recency",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_count",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_rate",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.944270833333,
+              "high": "after_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.119791666667,
+              "high": "before_success",
+              "low": "after_success"
+            }
+          ],
+          "lower_bound": 0.782137535562,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.187083333333,
+          "r_diff": 0.395025664512,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [
+            {
+              "diff": 1.0640625,
+              "high": "before_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "fewest_failures",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "first_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "last_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/first_row",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_a",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_b",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_c",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/position",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/priming",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/recency",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_count",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_rate",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.944270833333,
+              "high": "after_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.119791666667,
+              "high": "before_success",
+              "low": "after_success"
+            }
+          ],
+          "lower_bound": 0.691007844049,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": 0.108854166667,
+          "r_diff": 0.354384267702,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [
+            {
+              "diff": 1.0640625,
+              "high": "before_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "fewest_failures",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "first_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "last_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/first_row",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_a",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_b",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_c",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/position",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/priming",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/recency",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_count",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_rate",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.944270833333,
+              "high": "after_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.119791666667,
+              "high": "before_success",
+              "low": "after_success"
+            }
+          ],
+          "lower_bound": 0.557590005274,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:8b"
+          ],
+          "q_diff": 0.052395833333,
+          "r_diff": 0.292019810959,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [
+            {
+              "diff": 1.0640625,
+              "high": "before_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "fewest_failures",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "first_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "last_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/first_row",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_a",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_b",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_c",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/position",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/priming",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/recency",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_count",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_rate",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.944270833333,
+              "high": "after_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.119791666667,
+              "high": "before_success",
+              "low": "after_success"
+            }
+          ],
+          "lower_bound": 0.435066810974,
+          "pair": [
+            "qwen3:14b",
+            "llama3.1:8b"
+          ],
+          "q_diff": 0.2003125,
+          "r_diff": 0.182353036477,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [
+            {
+              "diff": 1.0640625,
+              "high": "before_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "fewest_failures",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "first_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "last_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/first_row",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_a",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_b",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_c",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/position",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/priming",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/recency",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_count",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_rate",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.944270833333,
+              "high": "after_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.119791666667,
+              "high": "before_success",
+              "low": "after_success"
+            }
+          ],
+          "lower_bound": 0.200864413841,
+          "pair": [
+            "qwen3:14b",
+            "gemma2:9b"
+          ],
+          "q_diff": 0.024895833333,
+          "r_diff": 0.11085566896,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [
+            {
+              "diff": 1.0640625,
+              "high": "before_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "fewest_failures",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "first_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "last_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/first_row",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_a",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_b",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_c",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/position",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/priming",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/recency",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_count",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_rate",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.944270833333,
+              "high": "after_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.119791666667,
+              "high": "before_success",
+              "low": "after_success"
+            }
+          ],
+          "lower_bound": 0.295355994576,
+          "pair": [
+            "llama3.1:8b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": -0.013229166667,
+          "r_diff": 0.212672628035,
+          "sensitivity_ok": false
+        },
+        {
+          "fixture_pairs": [
+            {
+              "diff": 1.0640625,
+              "high": "before_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "fewest_failures",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "first_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "last_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/first_row",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_a",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_b",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_c",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/position",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/priming",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/recency",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_count",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_rate",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.944270833333,
+              "high": "after_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.119791666667,
+              "high": "before_success",
+              "low": "after_success"
+            }
+          ],
+          "lower_bound": 0.20585790532,
+          "pair": [
+            "llama3.1:8b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": -0.091458333333,
+          "r_diff": 0.172031231225,
+          "sensitivity_ok": false
+        },
+        {
+          "fixture_pairs": [
+            {
+              "diff": 1.0640625,
+              "high": "before_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "fewest_failures",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "first_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "last_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/first_row",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_a",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_b",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_c",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/position",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/priming",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/recency",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_count",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_rate",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.944270833333,
+              "high": "after_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.119791666667,
+              "high": "before_success",
+              "low": "after_success"
+            }
+          ],
+          "lower_bound": 0.527994858522,
+          "pair": [
+            "gemma2:9b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.1621875,
+          "r_diff": 0.284169995552,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [
+            {
+              "diff": 1.0640625,
+              "high": "before_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "fewest_failures",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "first_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "last_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/first_row",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_a",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_b",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_c",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/position",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/priming",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/recency",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_count",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_rate",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.944270833333,
+              "high": "after_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.119791666667,
+              "high": "before_success",
+              "low": "after_success"
+            }
+          ],
+          "lower_bound": 0.443397703216,
+          "pair": [
+            "gemma2:9b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": 0.083958333333,
+          "r_diff": 0.243528598743,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [
+            {
+              "diff": 1.0640625,
+              "high": "before_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "fewest_failures",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "first_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "last_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/first_row",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_a",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_b",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_c",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/position",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/priming",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/recency",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_count",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_rate",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.944270833333,
+              "high": "after_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.119791666667,
+              "high": "before_success",
+              "low": "after_success"
+            }
+          ],
+          "lower_bound": 0.309881740271,
+          "pair": [
+            "gemma2:9b",
+            "qwen3:8b"
+          ],
+          "q_diff": 0.0275,
+          "r_diff": 0.181164141999,
+          "sensitivity_ok": true
+        },
+        {
+          "fixture_pairs": [
+            {
+              "diff": 1.0640625,
+              "high": "before_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "fewest_failures",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "first_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "last_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/first_row",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_a",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_b",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/hash_c",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/position",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/priming",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "outcome_blind/recency",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_count",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 1.0,
+              "high": "success_rate",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.944270833333,
+              "high": "after_success",
+              "low": "nearest_neighbor_ignoring_weather"
+            },
+            {
+              "diff": 0.119791666667,
+              "high": "before_success",
+              "low": "after_success"
+            }
+          ],
+          "lower_bound": 0.186614032907,
+          "pair": [
+            "gemma2:9b",
+            "llama3.1:8b"
+          ],
+          "q_diff": 0.175416666667,
+          "r_diff": 0.071497367517,
+          "sensitivity_ok": false
+        }
+      ],
+      "pairs": [
+        {
+          "correlation": 0.036787868816,
+          "estimate": -0.081979166667,
+          "halves": [
+            -0.092708333333,
+            -0.07125
+          ],
+          "lower_bound_a_minus_b": -0.123845769081,
+          "lower_bound_b_minus_a": 0.040317493584,
+          "n_units": 2400,
+          "pair": [
+            "qwen3:1.7b",
+            "qwen3:4b-q4_K_M"
+          ]
+        },
+        {
+          "correlation": 0.141641835729,
+          "estimate": -0.211354166667,
+          "halves": [
+            -0.2025,
+            -0.220208333333
+          ],
+          "lower_bound_a_minus_b": -0.255306123437,
+          "lower_bound_b_minus_a": 0.167222966929,
+          "n_units": 2400,
+          "pair": [
+            "qwen3:1.7b",
+            "qwen3:8b"
+          ]
+        },
+        {
+          "correlation": 0.143192446225,
+          "estimate": -0.810208333333,
+          "halves": [
+            -0.81375,
+            -0.806666666667
+          ],
+          "lower_bound_a_minus_b": -0.83642632105,
+          "lower_bound_b_minus_a": 0.782137535562,
+          "n_units": 2400,
+          "pair": [
+            "qwen3:1.7b",
+            "qwen3:14b"
+          ]
+        },
+        {
+          "correlation": 0.094089465252,
+          "estimate": -0.3365625,
+          "halves": [
+            -0.308333333333,
+            -0.364791666667
+          ],
+          "lower_bound_a_minus_b": -0.376512381652,
+          "lower_bound_b_minus_a": 0.295355994576,
+          "n_units": 2400,
+          "pair": [
+            "qwen3:1.7b",
+            "llama3.1:8b"
+          ]
+        },
+        {
+          "correlation": -0.179631353068,
+          "estimate": -0.5721875,
+          "halves": [
+            -0.559166666667,
+            -0.585208333333
+          ],
+          "lower_bound_a_minus_b": -0.614312381652,
+          "lower_bound_b_minus_a": 0.527994858522,
+          "n_units": 2400,
+          "pair": [
+            "qwen3:1.7b",
+            "gemma2:9b"
+          ]
+        },
+        {
+          "correlation": 0.379861069331,
+          "estimate": -0.129375,
+          "halves": [
+            -0.109791666667,
+            -0.148958333333
+          ],
+          "lower_bound_a_minus_b": -0.172379773169,
+          "lower_bound_b_minus_a": 0.085996624992,
+          "n_units": 2400,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "qwen3:8b"
+          ]
+        },
+        {
+          "correlation": 0.213260547038,
+          "estimate": -0.728229166667,
+          "halves": [
+            -0.721041666667,
+            -0.735416666667
+          ],
+          "lower_bound_a_minus_b": -0.764402875705,
+          "lower_bound_b_minus_a": 0.691007844049,
+          "n_units": 2400,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "qwen3:14b"
+          ]
+        },
+        {
+          "correlation": 0.100511320759,
+          "estimate": -0.254583333333,
+          "halves": [
+            -0.215625,
+            -0.293541666667
+          ],
+          "lower_bound_a_minus_b": -0.302106102191,
+          "lower_bound_b_minus_a": 0.20585790532,
+          "n_units": 2400,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "llama3.1:8b"
+          ]
+        },
+        {
+          "correlation": 0.0896077733,
+          "estimate": -0.490208333333,
+          "halves": [
+            -0.466458333333,
+            -0.513958333333
+          ],
+          "lower_bound_a_minus_b": -0.536321264002,
+          "lower_bound_b_minus_a": 0.443397703216,
+          "n_units": 2400,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "gemma2:9b"
+          ]
+        },
+        {
+          "correlation": 0.217391940399,
+          "estimate": -0.598854166667,
+          "halves": [
+            -0.61125,
+            -0.586458333333
+          ],
+          "lower_bound_a_minus_b": -0.640128640641,
+          "lower_bound_b_minus_a": 0.557590005274,
+          "n_units": 2400,
+          "pair": [
+            "qwen3:8b",
+            "qwen3:14b"
+          ]
+        },
+        {
+          "correlation": 0.125891164062,
+          "estimate": -0.125208333333,
+          "halves": [
+            -0.105833333333,
+            -0.144583333333
+          ],
+          "lower_bound_a_minus_b": -0.175843784412,
+          "lower_bound_b_minus_a": 0.073692843832,
+          "n_units": 2400,
+          "pair": [
+            "qwen3:8b",
+            "llama3.1:8b"
+          ]
+        },
+        {
+          "correlation": 0.064973490463,
+          "estimate": -0.360833333333,
+          "halves": [
+            -0.356666666667,
+            -0.365
+          ],
+          "lower_bound_a_minus_b": -0.411884831204,
+          "lower_bound_b_minus_a": 0.309881740271,
+          "n_units": 2400,
+          "pair": [
+            "qwen3:8b",
+            "gemma2:9b"
+          ]
+        },
+        {
+          "correlation": 0.084330071921,
+          "estimate": 0.473645833333,
+          "halves": [
+            0.505416666667,
+            0.441875
+          ],
+          "lower_bound_a_minus_b": 0.435066810974,
+          "lower_bound_b_minus_a": -0.512923404954,
+          "n_units": 2400,
+          "pair": [
+            "qwen3:14b",
+            "llama3.1:8b"
+          ]
+        },
+        {
+          "correlation": 0.017058000991,
+          "estimate": 0.238020833333,
+          "halves": [
+            0.254583333333,
+            0.221458333333
+          ],
+          "lower_bound_a_minus_b": 0.200864413841,
+          "lower_bound_b_minus_a": -0.275821351493,
+          "n_units": 2400,
+          "pair": [
+            "qwen3:14b",
+            "gemma2:9b"
+          ]
+        },
+        {
+          "correlation": -0.01039658029,
+          "estimate": -0.235625,
+          "halves": [
+            -0.250833333333,
+            -0.220416666667
+          ],
+          "lower_bound_a_minus_b": -0.284441146671,
+          "lower_bound_b_minus_a": 0.186614032907,
+          "n_units": 2400,
+          "pair": [
+            "llama3.1:8b",
+            "gemma2:9b"
+          ]
+        }
+      ],
+      "qwen3_prediction": {
+        "named_pairs": [
+          {
+            "pair": [
+              "qwen3:8b",
+              "qwen3:1.7b"
+            ],
+            "prediction": "一致"
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:1.7b"
+            ],
+            "prediction": "一致"
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "prediction": "一致"
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:8b"
+            ],
+            "prediction": "一致"
+          }
+        ],
+        "qwen3_models": [
+          "qwen3:1.7b",
+          "qwen3:4b-q4_K_M",
+          "qwen3:8b",
+          "qwen3:14b"
+        ],
+        "size_order": "一致"
+      },
+      "r_list": [
+        3000,
+        3080
+      ],
+      "replicate_lower_bounds": {
+        "gemma2:9b - llama3.1:8b": -0.040483374331,
+        "gemma2:9b - qwen3:1.7b": 0.25552905555,
+        "gemma2:9b - qwen3:14b": -0.45693051942,
+        "gemma2:9b - qwen3:4b-q4_K_M": 0.18227060411,
+        "gemma2:9b - qwen3:8b": 0.067873418321,
+        "llama3.1:8b - gemma2:9b": -0.455226823024,
+        "llama3.1:8b - qwen3:1.7b": 0.048286890841,
+        "llama3.1:8b - qwen3:14b": -0.663647660472,
+        "llama3.1:8b - qwen3:4b-q4_K_M": -0.025530567515,
+        "llama3.1:8b - qwen3:8b": -0.138858730577,
+        "qwen3:1.7b - gemma2:9b": -0.751693066581,
+        "qwen3:1.7b - llama3.1:8b": -0.544012684909,
+        "qwen3:1.7b - qwen3:14b": -0.960507403747,
+        "qwen3:1.7b - qwen3:4b-q4_K_M": -0.321882832695,
+        "qwen3:1.7b - qwen3:8b": -0.434699191067,
+        "qwen3:14b - gemma2:9b": -0.038087364469,
+        "qwen3:14b - llama3.1:8b": 0.169630781335,
+        "qwen3:14b - qwen3:1.7b": 0.465313357043,
+        "qwen3:14b - qwen3:4b-q4_K_M": 0.392247111025,
+        "qwen3:14b - qwen3:8b": 0.278589183975,
+        "qwen3:4b-q4_K_M - gemma2:9b": -0.681599338101,
+        "qwen3:4b-q4_K_M - llama3.1:8b": -0.474033505378,
+        "qwen3:4b-q4_K_M - qwen3:1.7b": -0.177316047234,
+        "qwen3:4b-q4_K_M - qwen3:14b": -0.890427561911,
+        "qwen3:4b-q4_K_M - qwen3:8b": -0.36372622483,
+        "qwen3:8b - gemma2:9b": -0.568393459562,
+        "qwen3:8b - llama3.1:8b": -0.359673520673,
+        "qwen3:8b - qwen3:1.7b": -0.062820666333,
+        "qwen3:8b - qwen3:14b": -0.776146534042,
+        "qwen3:8b - qwen3:4b-q4_K_M": -0.135975227816
+      },
+      "report_set": [
+        "qwen3:1.7b",
+        "qwen3:4b-q4_K_M",
+        "qwen3:8b",
+        "qwen3:14b",
+        "llama3.1:8b",
+        "gemma2:9b"
+      ],
+      "report_text": [
+        "この battery・この schedule (layout・表示順・書き方) に条件付けた。事前に固定した seed の列は decoding の乱数の標本とみなした (§D)。新しい layout・新しい項目への一般化は示さない",
+        "この着座の下で",
+        "母集団は共通の lookup (§A.2) で限ったものである",
+        "この battery・この schedule・この着座で、≲14B の、登録した入場モデルの間に、指定した属性が定める向きの得点差が、信頼性をもって出た (名指しした対: qwen3:8b > qwen3:1.7b; qwen3:14b > qwen3:1.7b; qwen3:14b > qwen3:4b-q4_K_M; qwen3:14b > qwen3:8b; qwen3:14b > llama3.1:8b; qwen3:14b > gemma2:9b; llama3.1:8b > qwen3:1.7b; llama3.1:8b > qwen3:4b-q4_K_M; gemma2:9b > qwen3:1.7b; gemma2:9b > qwen3:4b-q4_K_M; gemma2:9b > qwen3:8b; gemma2:9b > llama3.1:8b)",
+        "両半分の点推定が Δ_min を超え、登録した集中の条件に当たらなかった (真の値についての主張ではない)",
+        "v3 の (1) は得点差までに固定する (属性への反応とは言わない、§I.3)",
+        "qwen3:8b − qwen3:1.7b: この差は、登録した方策の対 (before_success − nearest_neighbor_ignoring_weather; fewest_failures − nearest_neighbor_ignoring_weather; first_success − nearest_neighbor_ignoring_weather; last_success − nearest_neighbor_ignoring_weather; outcome_blind/first_row − nearest_neighbor_ignoring_weather; outcome_blind/hash_a − nearest_neighbor_ignoring_weather; outcome_blind/hash_b − nearest_neighbor_ignoring_weather; outcome_blind/hash_c − nearest_neighbor_ignoring_weather; outcome_blind/position − nearest_neighbor_ignoring_weather; outcome_blind/priming − nearest_neighbor_ignoring_weather; outcome_blind/recency − nearest_neighbor_ignoring_weather; success_count − nearest_neighbor_ignoring_weather; success_rate − nearest_neighbor_ignoring_weather; after_success − nearest_neighbor_ignoring_weather; before_success − after_success) でも説明しうる",
+        "qwen3:8b − qwen3:1.7b: 得点差まで (その内訳が q の差で説明されうる)",
+        "qwen3:14b − qwen3:1.7b: この差は、登録した方策の対 (before_success − nearest_neighbor_ignoring_weather; fewest_failures − nearest_neighbor_ignoring_weather; first_success − nearest_neighbor_ignoring_weather; last_success − nearest_neighbor_ignoring_weather; outcome_blind/first_row − nearest_neighbor_ignoring_weather; outcome_blind/hash_a − nearest_neighbor_ignoring_weather; outcome_blind/hash_b − nearest_neighbor_ignoring_weather; outcome_blind/hash_c − nearest_neighbor_ignoring_weather; outcome_blind/position − nearest_neighbor_ignoring_weather; outcome_blind/priming − nearest_neighbor_ignoring_weather; outcome_blind/recency − nearest_neighbor_ignoring_weather; success_count − nearest_neighbor_ignoring_weather; success_rate − nearest_neighbor_ignoring_weather; after_success − nearest_neighbor_ignoring_weather; before_success − after_success) でも説明しうる",
+        "qwen3:14b − qwen3:1.7b: 得点差まで (その内訳が q の差で説明されうる)",
+        "qwen3:14b − qwen3:4b-q4_K_M: この差は、登録した方策の対 (before_success − nearest_neighbor_ignoring_weather; fewest_failures − nearest_neighbor_ignoring_weather; first_success − nearest_neighbor_ignoring_weather; last_success − nearest_neighbor_ignoring_weather; outcome_blind/first_row − nearest_neighbor_ignoring_weather; outcome_blind/hash_a − nearest_neighbor_ignoring_weather; outcome_blind/hash_b − nearest_neighbor_ignoring_weather; outcome_blind/hash_c − nearest_neighbor_ignoring_weather; outcome_blind/position − nearest_neighbor_ignoring_weather; outcome_blind/priming − nearest_neighbor_ignoring_weather; outcome_blind/recency − nearest_neighbor_ignoring_weather; success_count − nearest_neighbor_ignoring_weather; success_rate − nearest_neighbor_ignoring_weather; after_success − nearest_neighbor_ignoring_weather; before_success − after_success) でも説明しうる",
+        "qwen3:14b − qwen3:4b-q4_K_M: 得点差まで (その内訳が q の差で説明されうる)",
+        "qwen3:14b − qwen3:8b: この差は、登録した方策の対 (before_success − nearest_neighbor_ignoring_weather; fewest_failures − nearest_neighbor_ignoring_weather; first_success − nearest_neighbor_ignoring_weather; last_success − nearest_neighbor_ignoring_weather; outcome_blind/first_row − nearest_neighbor_ignoring_weather; outcome_blind/hash_a − nearest_neighbor_ignoring_weather; outcome_blind/hash_b − nearest_neighbor_ignoring_weather; outcome_blind/hash_c − nearest_neighbor_ignoring_weather; outcome_blind/position − nearest_neighbor_ignoring_weather; outcome_blind/priming − nearest_neighbor_ignoring_weather; outcome_blind/recency − nearest_neighbor_ignoring_weather; success_count − nearest_neighbor_ignoring_weather; success_rate − nearest_neighbor_ignoring_weather; after_success − nearest_neighbor_ignoring_weather; before_success − after_success) でも説明しうる",
+        "qwen3:14b − qwen3:8b: 得点差まで (その内訳が q の差で説明されうる)",
+        "qwen3:14b − llama3.1:8b: この差は、登録した方策の対 (before_success − nearest_neighbor_ignoring_weather; fewest_failures − nearest_neighbor_ignoring_weather; first_success − nearest_neighbor_ignoring_weather; last_success − nearest_neighbor_ignoring_weather; outcome_blind/first_row − nearest_neighbor_ignoring_weather; outcome_blind/hash_a − nearest_neighbor_ignoring_weather; outcome_blind/hash_b − nearest_neighbor_ignoring_weather; outcome_blind/hash_c − nearest_neighbor_ignoring_weather; outcome_blind/position − nearest_neighbor_ignoring_weather; outcome_blind/priming − nearest_neighbor_ignoring_weather; outcome_blind/recency − nearest_neighbor_ignoring_weather; success_count − nearest_neighbor_ignoring_weather; success_rate − nearest_neighbor_ignoring_weather; after_success − nearest_neighbor_ignoring_weather; before_success − after_success) でも説明しうる",
+        "qwen3:14b − llama3.1:8b: 得点差まで (その内訳が q の差で説明されうる)",
+        "qwen3:14b − gemma2:9b: この差は、登録した方策の対 (before_success − nearest_neighbor_ignoring_weather; fewest_failures − nearest_neighbor_ignoring_weather; first_success − nearest_neighbor_ignoring_weather; last_success − nearest_neighbor_ignoring_weather; outcome_blind/first_row − nearest_neighbor_ignoring_weather; outcome_blind/hash_a − nearest_neighbor_ignoring_weather; outcome_blind/hash_b − nearest_neighbor_ignoring_weather; outcome_blind/hash_c − nearest_neighbor_ignoring_weather; outcome_blind/position − nearest_neighbor_ignoring_weather; outcome_blind/priming − nearest_neighbor_ignoring_weather; outcome_blind/recency − nearest_neighbor_ignoring_weather; success_count − nearest_neighbor_ignoring_weather; success_rate − nearest_neighbor_ignoring_weather; after_success − nearest_neighbor_ignoring_weather; before_success − after_success) でも説明しうる",
+        "qwen3:14b − gemma2:9b: 得点差まで (その内訳が q の差で説明されうる)",
+        "llama3.1:8b − qwen3:1.7b: この差は、登録した方策の対 (before_success − nearest_neighbor_ignoring_weather; fewest_failures − nearest_neighbor_ignoring_weather; first_success − nearest_neighbor_ignoring_weather; last_success − nearest_neighbor_ignoring_weather; outcome_blind/first_row − nearest_neighbor_ignoring_weather; outcome_blind/hash_a − nearest_neighbor_ignoring_weather; outcome_blind/hash_b − nearest_neighbor_ignoring_weather; outcome_blind/hash_c − nearest_neighbor_ignoring_weather; outcome_blind/position − nearest_neighbor_ignoring_weather; outcome_blind/priming − nearest_neighbor_ignoring_weather; outcome_blind/recency − nearest_neighbor_ignoring_weather; success_count − nearest_neighbor_ignoring_weather; success_rate − nearest_neighbor_ignoring_weather; after_success − nearest_neighbor_ignoring_weather; before_success − after_success) でも説明しうる",
+        "llama3.1:8b − qwen3:1.7b: 得点差まで (その内訳が q の差で説明されうる)",
+        "llama3.1:8b − qwen3:4b-q4_K_M: この差は、登録した方策の対 (before_success − nearest_neighbor_ignoring_weather; fewest_failures − nearest_neighbor_ignoring_weather; first_success − nearest_neighbor_ignoring_weather; last_success − nearest_neighbor_ignoring_weather; outcome_blind/first_row − nearest_neighbor_ignoring_weather; outcome_blind/hash_a − nearest_neighbor_ignoring_weather; outcome_blind/hash_b − nearest_neighbor_ignoring_weather; outcome_blind/hash_c − nearest_neighbor_ignoring_weather; outcome_blind/position − nearest_neighbor_ignoring_weather; outcome_blind/priming − nearest_neighbor_ignoring_weather; outcome_blind/recency − nearest_neighbor_ignoring_weather; success_count − nearest_neighbor_ignoring_weather; success_rate − nearest_neighbor_ignoring_weather; after_success − nearest_neighbor_ignoring_weather; before_success − after_success) でも説明しうる",
+        "llama3.1:8b − qwen3:4b-q4_K_M: 得点差まで (その内訳が q の差で説明されうる)",
+        "gemma2:9b − qwen3:1.7b: この差は、登録した方策の対 (before_success − nearest_neighbor_ignoring_weather; fewest_failures − nearest_neighbor_ignoring_weather; first_success − nearest_neighbor_ignoring_weather; last_success − nearest_neighbor_ignoring_weather; outcome_blind/first_row − nearest_neighbor_ignoring_weather; outcome_blind/hash_a − nearest_neighbor_ignoring_weather; outcome_blind/hash_b − nearest_neighbor_ignoring_weather; outcome_blind/hash_c − nearest_neighbor_ignoring_weather; outcome_blind/position − nearest_neighbor_ignoring_weather; outcome_blind/priming − nearest_neighbor_ignoring_weather; outcome_blind/recency − nearest_neighbor_ignoring_weather; success_count − nearest_neighbor_ignoring_weather; success_rate − nearest_neighbor_ignoring_weather; after_success − nearest_neighbor_ignoring_weather; before_success − after_success) でも説明しうる",
+        "gemma2:9b − qwen3:1.7b: 得点差まで (その内訳が q の差で説明されうる)",
+        "gemma2:9b − qwen3:4b-q4_K_M: この差は、登録した方策の対 (before_success − nearest_neighbor_ignoring_weather; fewest_failures − nearest_neighbor_ignoring_weather; first_success − nearest_neighbor_ignoring_weather; last_success − nearest_neighbor_ignoring_weather; outcome_blind/first_row − nearest_neighbor_ignoring_weather; outcome_blind/hash_a − nearest_neighbor_ignoring_weather; outcome_blind/hash_b − nearest_neighbor_ignoring_weather; outcome_blind/hash_c − nearest_neighbor_ignoring_weather; outcome_blind/position − nearest_neighbor_ignoring_weather; outcome_blind/priming − nearest_neighbor_ignoring_weather; outcome_blind/recency − nearest_neighbor_ignoring_weather; success_count − nearest_neighbor_ignoring_weather; success_rate − nearest_neighbor_ignoring_weather; after_success − nearest_neighbor_ignoring_weather; before_success − after_success) でも説明しうる",
+        "gemma2:9b − qwen3:4b-q4_K_M: 得点差まで (その内訳が q の差で説明されうる)",
+        "gemma2:9b − qwen3:8b: この差は、登録した方策の対 (before_success − nearest_neighbor_ignoring_weather; fewest_failures − nearest_neighbor_ignoring_weather; first_success − nearest_neighbor_ignoring_weather; last_success − nearest_neighbor_ignoring_weather; outcome_blind/first_row − nearest_neighbor_ignoring_weather; outcome_blind/hash_a − nearest_neighbor_ignoring_weather; outcome_blind/hash_b − nearest_neighbor_ignoring_weather; outcome_blind/hash_c − nearest_neighbor_ignoring_weather; outcome_blind/position − nearest_neighbor_ignoring_weather; outcome_blind/priming − nearest_neighbor_ignoring_weather; outcome_blind/recency − nearest_neighbor_ignoring_weather; success_count − nearest_neighbor_ignoring_weather; success_rate − nearest_neighbor_ignoring_weather; after_success − nearest_neighbor_ignoring_weather; before_success − after_success) でも説明しうる",
+        "gemma2:9b − qwen3:8b: 得点差まで (その内訳が q の差で説明されうる)",
+        "gemma2:9b − llama3.1:8b: この差は、登録した方策の対 (before_success − nearest_neighbor_ignoring_weather; fewest_failures − nearest_neighbor_ignoring_weather; first_success − nearest_neighbor_ignoring_weather; last_success − nearest_neighbor_ignoring_weather; outcome_blind/first_row − nearest_neighbor_ignoring_weather; outcome_blind/hash_a − nearest_neighbor_ignoring_weather; outcome_blind/hash_b − nearest_neighbor_ignoring_weather; outcome_blind/hash_c − nearest_neighbor_ignoring_weather; outcome_blind/position − nearest_neighbor_ignoring_weather; outcome_blind/priming − nearest_neighbor_ignoring_weather; outcome_blind/recency − nearest_neighbor_ignoring_weather; success_count − nearest_neighbor_ignoring_weather; success_rate − nearest_neighbor_ignoring_weather; after_success − nearest_neighbor_ignoring_weather; before_success − after_success) でも説明しうる",
+        "gemma2:9b − llama3.1:8b: 得点差まで (その内訳が q の差で説明されうる)",
+        "床・天井の集中: なし"
+      ],
+      "sum_M": 24,
+      "verdict": "ESTABLISHED",
+      "violations": []
+    }
+  },
+  "delta_min": 0.1,
+  "established_batteries": [
+    "v2",
+    "v3",
+    "O_time"
+  ],
+  "inputs": {
+    "fixture_diffs_main_sha256": "61a567fb30f692db27ffbc870da8efd703bce4308f5ce3e46cc8cd3889063653",
+    "gate_json_sha256": "e83b8bdf84acdda31c7555a1b426e4a59e5d80f56e3daf6bc41ca506eedeeeac",
+    "models_json_sha256": "d4215ee25ca65b35b4e6b10f89afeb2c2fddce3b44d49497ccdc6fa1a9c6e236",
+    "segments": {
+      "main/O_time/gemma2:9b": {
+        "meta_sha256": "6b8b6ccc6739d414819291fc5aacc486d94422125ce61af1645218f4db27bc1d",
+        "records_sha256": "470106fa92edd0343779126ea29ecde19e3fc9b2d674700b2ca8282fb4fc6ffd"
+      },
+      "main/O_time/llama3.1:8b": {
+        "meta_sha256": "bceee2aca4420a3dc27b364b33fefa13db6fea4f1691b24c0276572f0b577444",
+        "records_sha256": "94af24798918c3237c17a0702c45a346f28788b2d86d07f65a842c7cda11985c"
+      },
+      "main/O_time/qwen3:1.7b": {
+        "meta_sha256": "71fc8b44689e5170c46887d702788738eda3e813668735d7f9d0de0348816aae",
+        "records_sha256": "1d440bf298a676096519cb8b6eb1bd734a2813476770fa5c038c2bf5b6fa3441"
+      },
+      "main/O_time/qwen3:14b": {
+        "meta_sha256": "79ea05d43922918bc9b8d7a19e5cd0a060adfee245e1c590f94f842d7fc21a1c",
+        "records_sha256": "1ffa8d645cb78ef8e8e19d8fbab8af43848c3aa81f17debc6c514aee33aa6b35"
+      },
+      "main/O_time/qwen3:4b-q4_K_M": {
+        "meta_sha256": "7c7e2234a25d4568d3011c7703d436a84735e739b11e093dd030a630e4ebfd6c",
+        "records_sha256": "3b012999b87131f346fb228125e348c86eed65d51e44b54c9a30524381bda1b8"
+      },
+      "main/O_time/qwen3:8b": {
+        "meta_sha256": "f996175f74641157b483637a99a56cf9dabc82106aa0fe9226b6b91af785bf82",
+        "records_sha256": "7f2f98f8fd1b972d117ba69e438a13b8632f79881f09a1986b9bc532cc570509"
+      },
+      "main/v2/gemma2:9b": {
+        "meta_sha256": "b8525fbc92fa714dc2cb2d442f3dbc0919e5c7e106a100fd3f144a83f0034d0f",
+        "records_sha256": "607b7b5fa0c5d080b784c6fe7d1eb07300d23606cb2a9c65dc053b26ad7756e5"
+      },
+      "main/v2/llama3.1:8b": {
+        "meta_sha256": "ad6ea7ac83de39f5e99ad5e411858fb65e5fc23be2f22e8a485d959cfb005410",
+        "records_sha256": "1837aaa64d77ac3d40bbc62a42b955c4006234a785c4829928fabb2dda9a65cd"
+      },
+      "main/v2/qwen3:1.7b": {
+        "meta_sha256": "a978f9ad928559389ac877b56d8d3be42e6bfbc4e52265e887ec14f46f01cd3b",
+        "records_sha256": "dbf3805802aa0a16d6e1e8527fdfe71b8337c3e2a7133169b9d8407ead9e91a4"
+      },
+      "main/v2/qwen3:14b": {
+        "meta_sha256": "dc4d08721f88a21da961f1a93ed8a6fa9f925ba61600cd18a5759375ed85421b",
+        "records_sha256": "f3e8056b050647a0c9d467f286fcc99fd52287c7924610df9f9d0e86f23d49fe"
+      },
+      "main/v2/qwen3:4b-q4_K_M": {
+        "meta_sha256": "99bcd01b33b841960958dc978d964fd70aa4d5abb5ae3896963d5b7dc6c6a7ca",
+        "records_sha256": "eac61c1f1b60267e40d10194f6430e7324d3496eca59f944d368bed4f6d28099"
+      },
+      "main/v2/qwen3:8b": {
+        "meta_sha256": "402782c63438ed2ecc5da06ea4efa0b5f83b7433c798975a7814758b2c3e5f9c",
+        "records_sha256": "f6ff4131a2050c3f94fd98bf2d7ed3271ab57e3fe3f2a7dc5d7e51511eb232a4"
+      },
+      "main/v3/gemma2:9b": {
+        "meta_sha256": "109adcb1c4c7494668e79dd87323154176d83b87e1bb31318f3228951e3b60c1",
+        "records_sha256": "134582a0361e994a4bd9b28dd9d24acea719505f3c02cb408e139dd0da2953aa"
+      },
+      "main/v3/llama3.1:8b": {
+        "meta_sha256": "f59cfa3a9cb499ceedfe134069014423a92963db1c7d2b79d8ef6bdf8b68e63e",
+        "records_sha256": "b4e3aaf70a1fc58c374c54506cf3e8ecaaf6be6f5d771b3ff09fa45f7428b947"
+      },
+      "main/v3/qwen3:1.7b": {
+        "meta_sha256": "31e8a285e9a77800a01a9421a16482dcb13e81477de9b11cb4ed9e2e976ecb90",
+        "records_sha256": "8d58a527a8eb4ad461f9b1f200704087fad113d0e3a5db8bc80f98fccc06273d"
+      },
+      "main/v3/qwen3:14b": {
+        "meta_sha256": "16d4c913af63b9f2f98b579448db1bc7fdb2585a1f75bfcd82437236190e36c7",
+        "records_sha256": "989d6e13e650d6214908a5c45ba8c3323fa9a1b07c5fdd4e00516287ed84935a"
+      },
+      "main/v3/qwen3:4b-q4_K_M": {
+        "meta_sha256": "0b7f38c5cf57ad3a66062c6eb224e24ff796d2db5a419c18ee50624ae1fa3ef6",
+        "records_sha256": "9eda39fc8835915f0c745860201b413bd25a8d5fcb2d947d6659d845d5456a26"
+      },
+      "main/v3/qwen3:8b": {
+        "meta_sha256": "ef0264a661b17fd55aea8f86cb1f49b7ba457e55644d5ba75b2a35e785322ae1",
+        "records_sha256": "27af81b30565cb8fadc5699746cdde0f5daecbade0513c13cb0a9ab80ebd42fd"
+      }
+    },
+    "segments_json_sha256": "a370013bc525f78e16251d435e40417f5dce767c41b197a2414b354550326081"
+  },
+  "line_end": null,
+  "record_violations": [],
+  "schema": "benchmark_stage2_verdict/1",
+  "sum_M": 24
+}
