@@ -1,0 +1,27 @@
+{
+  "attempt": 1,
+  "battery": "v2",
+  "model": "gemma2:9b",
+  "model_digest": "ff02c3702f322b9e075e9568332d96c0a7028002f1a5a056e0a6784320a4db0b",
+  "n_calls": 9600,
+  "ollama_version": "0.32.12",
+  "plan_digest": "05340cdbc522c078a330c5d25d287cad49b068f35c3ff62d6b287db04063631b",
+  "request": {
+    "options_without_seed": {
+      "num_ctx": 4096,
+      "num_predict": 32,
+      "repeat_penalty": 1.0,
+      "temperature": 0.7,
+      "top_k": 20,
+      "top_p": 0.8
+    },
+    "stream": false,
+    "think": false
+  },
+  "segment_digest": "ce0bc90ef6060c9a1041c2bdf5c028e03d50d1db16b2d0332e94238c348b5ca4",
+  "stage": "main",
+  "started_at": "2026-11-28T14:06:11.652871+00:00",
+  "template": "<start_of_turn>user\n{{ if .System }}{{ .System }} {{ end }}{{ .Prompt }}<end_of_turn>\n<start_of_turn>model\n{{ .Response }}<end_of_turn>\n",
+  "template_segment_sha256": "9060f67384e18ae8d04585e31948789b9f059c9807c3f20f242ed3de7c8fa047",
+  "template_sha256": "109037bec39c0becc8221222ae23557559bc594290945a2c4221ab4f303b8871"
+}
