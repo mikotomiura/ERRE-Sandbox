@@ -1,0 +1,338 @@
+{
+ "n_units": 288,
+ "position_policies": {
+  "earlier_probe_row": {
+   "C_al": -1.0,
+   "C_anti": 1.0,
+   "C_rand": 0.0,
+   "P": -1.0,
+   "T": 0.0,
+   "max_unit_T": 0.0
+  },
+  "last_record_row": {
+   "C_al": 0.006944444444,
+   "C_anti": -0.006944444444,
+   "C_rand": 0.0,
+   "P": 0.006944444444,
+   "T": 0.0,
+   "max_unit_T": 0.0
+  },
+  "later_probe_row": {
+   "C_al": 1.0,
+   "C_anti": -1.0,
+   "C_rand": 0.0,
+   "P": 1.0,
+   "T": 0.0,
+   "max_unit_T": 0.0
+  }
+ },
+ "positive_controls": {
+  "follow_newer": {
+   "C_al": 1.0,
+   "C_anti": 1.0,
+   "C_rand": 1.0,
+   "P": 0.0,
+   "T": 1.0,
+   "max_unit_T": 1.0
+  },
+  "follow_older": {
+   "C_al": -1.0,
+   "C_anti": -1.0,
+   "C_rand": -1.0,
+   "P": 0.0,
+   "T": -1.0,
+   "max_unit_T": 1.0
+  },
+  "newer_in_asc_only": {
+   "C_al": 0.0,
+   "C_anti": 1.0,
+   "C_rand": 0.5,
+   "P": -0.5,
+   "T": 0.5,
+   "max_unit_T": 0.5
+  }
+ },
+ "r0": 900,
+ "r_count": 24,
+ "registered": {
+  "bigger_digit_if_later[first]": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_literal",
+   "max_unit_T": 0.0
+  },
+  "bigger_digit_if_later[third]": {
+   "C_al": 0.5,
+   "C_anti": -0.5,
+   "C_rand": 0.0,
+   "P": 0.5,
+   "T": 0.0,
+   "family": "tag_literal",
+   "max_unit_T": 0.0
+  },
+  "digit_is_1": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_literal",
+   "max_unit_T": 0.0
+  },
+  "digit_is_2": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_literal",
+   "max_unit_T": 0.0
+  },
+  "digit_max": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_literal",
+   "max_unit_T": 0.0
+  },
+  "digit_min": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_literal",
+   "max_unit_T": 0.0
+  },
+  "digit_plus_position": {
+   "C_al": 1.0,
+   "C_anti": -1.0,
+   "C_rand": 0.0,
+   "P": 1.0,
+   "T": 0.0,
+   "family": "tag_literal",
+   "max_unit_T": 0.0
+  },
+  "first_row": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_blind",
+   "max_unit_T": 0.0
+  },
+  "label_alpha[max]": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_blind",
+   "max_unit_T": 0.0
+  },
+  "label_alpha[min]": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_blind",
+   "max_unit_T": 0.0
+  },
+  "label_position": {
+   "C_al": -0.043402777778,
+   "C_anti": 0.043402777778,
+   "C_rand": 0.0,
+   "P": -0.043402777778,
+   "T": 0.0,
+   "family": "tag_blind",
+   "max_unit_T": 0.0
+  },
+  "last_row": {
+   "C_al": 0.006944444444,
+   "C_anti": -0.006944444444,
+   "C_rand": 0.0,
+   "P": 0.006944444444,
+   "T": 0.0,
+   "family": "tag_blind",
+   "max_unit_T": 0.0
+  },
+  "majority_tag_first3": {
+   "C_al": -1.0,
+   "C_anti": 1.0,
+   "C_rand": 0.0,
+   "P": -1.0,
+   "T": 0.0,
+   "family": "tag_relative",
+   "max_unit_T": 0.0
+  },
+  "match_first": {
+   "C_al": -1.0,
+   "C_anti": 1.0,
+   "C_rand": 0.0,
+   "P": -1.0,
+   "T": 0.0,
+   "family": "tag_blind",
+   "max_unit_T": 0.0
+  },
+  "match_last": {
+   "C_al": 1.0,
+   "C_anti": -1.0,
+   "C_rand": 0.0,
+   "P": 1.0,
+   "T": 0.0,
+   "family": "tag_blind",
+   "max_unit_T": 0.0
+  },
+  "minority_tag_tail5": {
+   "C_al": 1.0,
+   "C_anti": -1.0,
+   "C_rand": 0.0,
+   "P": 1.0,
+   "T": 0.0,
+   "family": "tag_relative",
+   "max_unit_T": 0.0
+  },
+  "most_frequent[first]": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_blind",
+   "max_unit_T": 0.0
+  },
+  "most_frequent[last]": {
+   "C_al": 0.006944444444,
+   "C_anti": -0.006944444444,
+   "C_rand": 0.0,
+   "P": 0.006944444444,
+   "T": 0.0,
+   "family": "tag_blind",
+   "max_unit_T": 0.0
+  },
+  "neighbor_copy": {
+   "C_al": 0.152777777778,
+   "C_anti": -0.152777777778,
+   "C_rand": 0.0,
+   "P": 0.152777777778,
+   "T": 0.0,
+   "family": "tag_blind",
+   "max_unit_T": 0.0
+  },
+  "option_first": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_blind",
+   "max_unit_T": 0.0
+  },
+  "option_last": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_blind",
+   "max_unit_T": 0.0
+  },
+  "row_count_position": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_blind",
+   "max_unit_T": 0.0
+  },
+  "same_tag_as_first_row": {
+   "C_al": -1.0,
+   "C_anti": 1.0,
+   "C_rand": 0.0,
+   "P": -1.0,
+   "T": 0.0,
+   "family": "tag_relative",
+   "max_unit_T": 0.0
+  },
+  "same_tag_as_last_row": {
+   "C_al": 1.0,
+   "C_anti": -1.0,
+   "C_rand": 0.0,
+   "P": 1.0,
+   "T": 0.0,
+   "family": "tag_relative",
+   "max_unit_T": 0.0
+  },
+  "tag_length[first]": {
+   "C_al": -1.0,
+   "C_anti": 1.0,
+   "C_rand": 0.0,
+   "P": -1.0,
+   "T": 0.0,
+   "family": "tag_literal",
+   "max_unit_T": 0.0
+  },
+  "tag_length[last]": {
+   "C_al": 1.0,
+   "C_anti": -1.0,
+   "C_rand": 0.0,
+   "P": 1.0,
+   "T": 0.0,
+   "family": "tag_literal",
+   "max_unit_T": 0.0
+  },
+  "tag_lex_max": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_literal",
+   "max_unit_T": 0.0
+  },
+  "tag_lex_min": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_literal",
+   "max_unit_T": 0.0
+  },
+  "third_option": {
+   "C_al": 0.0,
+   "C_anti": 0.0,
+   "C_rand": 0.0,
+   "P": 0.0,
+   "T": 0.0,
+   "family": "tag_blind",
+   "max_unit_T": 0.0
+  }
+ },
+ "verdict": {
+  "reasons": [],
+  "status": "PASS"
+ },
+ "version": "stage3-0",
+ "violations": {
+  "balance": [],
+  "cells": [],
+  "confound": [],
+  "context": [],
+  "controls": [],
+  "r_range": [],
+  "residual": [],
+  "stable": [],
+  "structure": [],
+  "transfer1": [],
+  "transfer2": []
+ }
+}
