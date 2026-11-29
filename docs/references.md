@@ -82,6 +82,10 @@
 | [69] | DOI:10.1098/rsos.180448 | Hardwicke, T. E., Mathur, M. B., MacDonald, K., Nilsonne, G., Banks, G. C., Kidwell, M. C., Hofelich Mohr, A., Clayton, E., Yoon, E. J., Henry Tessler, M., Lenne, R. L., Altman, S., Long, B. & Frank, M. C. — *Data availability, reusability, and analytic reproducibility: evaluating the impact of a mandatory open data policy at the journal Cognition* | Royal Society Open Science, 5(8), 180448, 2018 | collapsed-decision-space/manuscript/refs.json (論文02 §6.3、共有データだけでは報告値の再現性は保証されない) | active |
 | [70] | DOI:10.1098/rsos.201494 | Hardwicke, T. E., Bohn, M., MacDonald, K., Hembacher, E., Nuijten, M. B., Peloquin, B. N., deMayo, B. E., Long, B., Yoon, E. J. & Frank, M. C. — *Analytic reproducibility in articles receiving open data badges at the journal Psychological Science: an observational study* | Royal Society Open Science, 8(1), 201494, 2021 | collapsed-decision-space/manuscript/refs.json (論文02 §6.3、共有データだけでは報告値の再現性は保証されない) | active |
 | [71] | DOI:10.1093/jrsssb/qkad009 | Waudby-Smith, I. & Ramdas, A. — *Estimating means of bounded random variables by betting* | Journal of the Royal Statistical Society Series B (Statistical Methodology), 86(1), 1–27, 2024 (印刷版 2024-02-08・オンライン公開 2023-02-16。Crossref の published-print・published-online で確認。OpenAlex の publication_year は 2023) | experiments/20261126-benchmark-stage2-discriminability/prereg.md §D (有界の平均の betting による区間の系譜。予測可能な λ は条件付き平均が一定の族の上で成り立つので、異質な単位平均の帰無では固定 λ の混合を使う) | active |
+| [72] | arXiv:2506.14448 | Wang, J., Guo, Z., Ma, W. & Zhang, M. — *How Far Can LLMs Improve from Experience? Measuring Test-Time Learning Ability in LLMs with Human Comparison* | arXiv:2506.14448, 2025 (v2 の本文に venue の記載なし) | docs/literature/20261129-in-context-record-benchmarks.md (判別性 gate BL-6、規則だけの方針と経験由来の方針の比較。対の設計・≲14B の open モデルなし) | active |
+| [73] | arXiv:2603.12271 | Qiao, B., Guo, S., Yang, X., Li, K., Zhou, W., Hu, S. & Song, Y. — *Diagnosing Retrieval Bias Under Multiple In-Context Knowledge Updates in Large Language Models* | arXiv:2603.12271, 2026 (v1 の本文に venue の記載なし) | docs/literature/20261129-in-context-record-benchmarks.md (判別性 gate BL-6、複数回の更新で最新の想起が落ちる。≲14B の 3 モデルの差を記述。最新は常に列の末尾で位置と時期が交絡) | active |
+| [74] | arXiv:2510.13878 | Lim, J., Damerla, A., Jiang, A. & Le, N. — *TextBandit: Evaluating Probabilistic Reasoning in LLMs Through Language-Only Decision Tasks* | arXiv:2510.13878, 2025 (v1 の本文に venue の記載なし) | docs/literature/20261129-in-context-record-benchmarks.md (判別性 gate BL-6、文章の成否だけの bandit。≲14B の 4 モデルの差を記述。良い腕の位置が固定) | active |
+| [75] | arXiv:2507.05257 | Hu, Y., Wang, Y. & McAuley, J. — *Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions* | ICLR 2026 (arXiv:2507.05257 v4 の表紙 "Published as a conference paper at ICLR 2026"。年は venue の年) | docs/literature/20261129-in-context-record-benchmarks.md (判別性 gate BL-6、MemoryAgentBench の FactConsolidation。新しい方に従う指示と番号つき。≲14B の open な生成モデルなし) | active |
 
 ## 追加・撤回ルール
 
@@ -233,3 +237,9 @@
   - [66] の著者: arXiv の PDF (v5) の表紙の 25 人。[65]〜[67] は preprint で、年は最初の版の年。
   - 本文は arXiv の PDF ([65]〜[67])、PsyArXiv の著者版 ([68])、Europe PMC の全文 XML ([69] [70]) で読み、論文02 §6.3 の
     引き方と照合した。
+
+- **[72]〜[75] — 2026-11-29 確認 (判別性 gate BL-6 の全文精読)**:
+  登録の時点で中央書誌の最大は [71]、全 branch でも [72] 以降の登録は無く、4 本の arXiv ID はどの既存の行とも重ならない。
+  書誌 (題・著者の並び・版) は arXiv の PDF の表紙と版の印字から写した (v2・v1・v1・v4)。外への要求に連絡先は付けていない。
+  年は最初の版の年。ただし [75] は表紙に会議名があるので venue の年 (ICLR 2026) で書く。
+  - [72] の venue: 段 0 の調査で挙がった "EMNLP 2025" は、abs page にも本文 (v2) にも記載がないので書かない。
