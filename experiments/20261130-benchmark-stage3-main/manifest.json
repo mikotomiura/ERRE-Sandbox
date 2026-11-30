@@ -1,0 +1,28 @@
+{
+ "files": {
+  "experiments/20261126-benchmark-stage2-discriminability/manifest_main.json": "f719c7048324ab79321ea0c23d5e7280ab35b2e7635e973f386a5a7116151bfa",
+  "experiments/20261126-benchmark-stage2-discriminability/results/pilot/gate.json": "e83b8bdf84acdda31c7555a1b426e4a59e5d80f56e3daf6bc41ca506eedeeeac",
+  "experiments/20261130-benchmark-stage3-main/results/fixture_diffs.json": "3a89e1d49f7357c3c2d228f0a9bf85b705d2e57a2eb77ff34953182ce946512f",
+  "experiments/20261130-benchmark-stage3-main/results/sketch.json": "c3b98d42eccbc28f36b4a494a784a981deef4b5cc421c12d867a52811a3e04dd",
+  "experiments/20261130-benchmark-stage3-order/results/order_table.json": "acec38d5e3d59f460b126f0f9c32e3feaa92d109a22e6114c03592ed52dd3a2a",
+  "scripts/benchmark_stage1_reanalysis.py": "1a7d698636142609303d184a3ba67b20436e54cf6b36bac937e137f5c77ae1b9",
+  "scripts/benchmark_stage2_sim.py": "b74ca4cf21a068bb6d28133a702930e29dee6739906adee494e11acdbe434694",
+  "scripts/benchmark_stage2_stats.py": "2bb7766ec45b36fb519af12d4a32d7ac3921b3e93011f3f1e9017041d68402b1",
+  "scripts/benchmark_stage3_manifest.py": "81aa0111c8cae802b1e3566552cf3284912b0369116c9413189f5883eefdaab3",
+  "scripts/benchmark_stage3_order.py": "a6a77f67bf60ad07525e68e8e850462f83f2abd180bb45e77e2025ce61cba2ad",
+  "scripts/benchmark_stage3_sim.py": "03dd7281ce59795b22b9a8b0ca990144779b2f777ef57d13f46771e38d7ac329",
+  "scripts/benchmark_stage3_stats.py": "3ad1f82c2e9e3a25faee89152039f5ebb6b1ab8e06c7d951b3fa731416178eea",
+  "scripts/o_time_probe_battery.py": "58198695cfdf6b27e82778f0c387fa2c4ea1eed5cdbe14a8b04a54314757f970",
+  "scripts/o_time_probe_fixtures.py": "99d266093dbf91e2d28814dba9dc8e42a2e3519078c6e336769ba42a6563f9d8",
+  "scripts/o_time_probe_pilot_gate.py": "5983e0dc792544ba007e410ce29dc0b1265abb066abe99e09d4e99572fbf71c4",
+  "scripts/o_time_probe_scorer.py": "e11357155966e3c0880bb610b2f6bc3df7fd9cc28ee93367c2f7e6511ddf54c4",
+  "tests/test_benchmark_stage3_prereg/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "tests/test_benchmark_stage3_prereg/conftest.py": "117b24711e16f00adeaa9a2efb0778dcee6e85d6c9b3fa5df5464fcc2c586fb6",
+  "tests/test_benchmark_stage3_prereg/test_manifest.py": "c9428d1dfeee9e72509652343f98b670a46b817bd3c4113f8463e410b9436525",
+  "tests/test_benchmark_stage3_prereg/test_sim.py": "8e5c611c899db530e58566e53d2a8c0b9e0172ec1bcadac1df5ecf2bf66cc571",
+  "tests/test_benchmark_stage3_prereg/test_stats.py": "d163b039dec1d4c35a61fb616bce45d41e7ec48050215c54878fde7914987696"
+ },
+ "prereg_body_sha256": "076f2ba250827c4fa6215b28d4cf1891b3e02ee1427b56ad3e9ac6c940d5d486",
+ "prereg_sha256": "4bb855f8697c36ba71529079eb0d63d2ba64916c49b88b3ecf1dcb1a0df4f45e",
+ "stage": "pilot"
+}
