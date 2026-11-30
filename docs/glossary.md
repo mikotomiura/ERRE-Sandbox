@@ -146,6 +146,20 @@ G1 の後段 (`.steering/20260908-paper01-scope-condition/`) で使う語。
 | deflation 検定 | deflation test (Stage 1) | 「内部の崩落は gold 41 項目・有効ペア 25 の**小標本効果**である」という**最も deflating な対立仮説**を、外部 gold を内部と同じ形へ縮小抽出して先に潰す工程。**都合の良い仮説から測らないための順序規律** | requirement.md |
 | 被覆損失 | coverage loss (CL) | `mean over engaged items of (rarity_LAO − rarity_full)` — LAO が実際にスコアをどれだけ動かしたか。**媒介量として報告するだけで、条件 C の定義には使わない** (使うと「LAO がスコアを大きく動かすと崩落する」という恒等式的主張に落ちる) | design-final §Stage 2 |
 
+## 判別性 gate (ベンチマーク化) 用語
+
+段 0〜2 の scoping ADR (`.steering/20261126-benchmark-discriminability-scoping/design-final.md`) と
+段 3 の scoping ADR (`.steering/20261130-benchmark-stage3-scoping/design-final.md`) で使う語 (BL-5)。
+**固定した schedule の上の得点の比較の語彙であって、能力 (時間推論など) を主張する語彙ではない**。
+
+| 用語 (日本語) | 用語 (英語) | 定義 | 関連 |
+|---|---|---|---|
+| 判別性 | discriminability | 同じ battery・同じ割付の上で、登録したモデルの対の間に、事前に定めた最小幅 Δ_min を超える得点差が、同時区間と split-half で信頼性をもって出ること。結論は 3 分類 ((1) 確立 / (2) 較正した否定 / (3) 決着しない) | 段 2 prereg §F |
+| 入場条件 | entry condition | 比較する母集団を限る条件。O_time の M0 (lookup の陽性対照) が凍結の PASS 規則を通り、pilot の ⊥ 率が登録の上限の内であること。**形式の検査ではなく、構成概念に近い能力で選別している**ことを明記する | 段 2 prereg §A・段 3-2 prereg §A |
+| 交絡版 | confounded version | 記録の提示の位置と時期を揃えた並び (新しい記録が末尾)。Qiao et al. [73] の交絡の形を自前の生成器の中で作り直したもので、[73] の再現ではない | 段 3 ADR §1 |
+| 揃え / 逆揃え | aligned / anti-aligned order | O_time の記録の 12 行を、単位ごとの基準順を日で安定分割して並べたもの。揃え = 古い日のブロック → 新しい日のブロック (時系列の log)、逆揃え = 2 ブロックを交換 (新しい順の feed)。日の中の順は両方で同じ | 段 3-0 (`scripts/benchmark_stage3_order.py`) |
+| 提示順による得点の変化 | order effect on the score (P) | P(m) = (C_al(m) − C_anti(m)) / 2。両順の等重み平均 T = (C_al + C_anti) / 2 と組で使い、モデル対の得点差の変化は Δ(a, b) = P(a) − P(b)。**q の変化でも生じるので「位置への依存」とは呼ばない** | 段 3 ADR §1 |
+
 ## 略語
 
 | 略語 | 正式名称 | 意味 |
