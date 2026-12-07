@@ -295,6 +295,7 @@ CLOSED_CHAIN_DIRS: Final[frozenset[str]] = frozenset(
         "test_closed_loop_v5_driver",
         "test_benchmark_stage2_driver",
         "test_benchmark_stage3_driver",
+        "test_benchmark_stage3_freeze",
     }
 )
 CLOSED_CHAIN_MODES: Final[tuple[str, ...]] = ("include", "exclude", "only")
