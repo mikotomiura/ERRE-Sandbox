@@ -295,6 +295,7 @@ CLOSED_CHAIN_DIRS: Final[frozenset[str]] = frozenset(
         "test_closed_loop_v5_driver",
         "test_benchmark_stage2_driver",
         "test_benchmark_stage3_driver",
+        "test_benchmark_stage3_freeze",
     }
 )
 CLOSED_CHAIN_MODES: Final[tuple[str, ...]] = ("include", "exclude", "only")
@@ -344,3 +345,111 @@ def pytest_addoption(parser: pytest.Parser) -> None:
 
 def pytest_ignore_collect(collection_path: Path, config: pytest.Config) -> bool | None:
     return closed_chain_ignored(collection_path, config.getoption("closed_chains"))
+
+
+# 判別性 gate 段 3-2 の第 2 段の凍結 (2026-12-07、user 裁定):
+# 第 1 段で封印した ``test_committed_manifest_verifies`` は実 repo の prereg が
+# PILOT-FROZEN であることを要求し、status を FROZEN にした後は設計どおり必ず
+# 落ちる (封印のため test 側は編集できない)。prereg が FROZEN で第 2 段の封印
+# (manifest_main.json) が在るときだけこの 1 件を外す。代替は
+# tests/test_benchmark_stage3_freeze/test_freeze.py の
+# ``test_committed_stage1_check_fails_only_on_the_status_line`` (第 1 段の照合の
+# 違反が status 行とその全体 sha の 2 件ちょうど = 本文と封印したファイルは不変)
+# と ``test_committed_manifest_main_verifies``。
+_STAGE3_PREREG: Final = (
+    _TESTS_ROOT.parent / "experiments" / "20261130-benchmark-stage3-main" / "prereg.md"
+)
+# 対象は file の絶対 path と test 名の完全一致で選ぶ (後方一致にしない、Codex LOW-5)
+_STAGE3_STAGE1_TEST_FILE: Final = (
+    _TESTS_ROOT / "test_benchmark_stage3_prereg" / "test_manifest.py"
+)
+_STAGE3_STAGE1_TEST_NAME: Final[str] = "test_committed_manifest_verifies"
+_STAGE3_STAGE1_TEST_RESOLVED: Final = _STAGE3_STAGE1_TEST_FILE.resolve()
+
+
+def _is_stage3_stage1_test(item: Any) -> bool:
+    path = getattr(item, "path", None)
+    return (
+        path is not None
+        and Path(path).resolve() == _STAGE3_STAGE1_TEST_RESOLVED
+        and getattr(item, "name", None) == _STAGE3_STAGE1_TEST_NAME
+    )
+
+
+def _stage3_frozen() -> bool:
+    try:
+        lines = _STAGE3_PREREG.read_text(encoding="utf-8").split("\n")
+    except OSError:
+        return False
+    status = next((ln for ln in lines if ln.startswith("- status: ")), None)
+    return status == "- status: **FROZEN**"
+
+
+_STAGE3_MANIFEST_MAIN: Final = _STAGE3_PREREG.parent / "manifest_main.json"
+
+
+def stage3_stage1_test_deselected() -> bool:
+    """FROZEN で、かつ第 2 段の封印が在るときだけ外す.
+
+    封印が無ければ第 1 段の test は走って落ちる。
+    """
+    return _stage3_frozen() and _STAGE3_MANIFEST_MAIN.is_file()
+
+
+def pytest_collection_modifyitems(
+    config: pytest.Config, items: list[pytest.Item]
+) -> None:
+    if not stage3_stage1_test_deselected():
+        return
+    keep, drop = [], []
+    for item in items:
+        (drop if _is_stage3_stage1_test(item) else keep).append(item)
+    if drop:
+        config.hook.pytest_deselected(items=drop)
+        items[:] = keep
+
+
+# 証明書が束ねる ``tests/test_benchmark_stage3_driver/test_cli.py`` の
+# ``test_scorer_main_write_fixtures_and_verdict`` は、tmp の gate・models.json で
+# scorer の CLI を回し「第 2 段の封印が無い → INVALID」を確かめる。scorer は封印を
+# 既定で repo の ``manifest_main.json`` から読むので、第 2 段の封印を置いた後は
+# 理由が sha の不一致に変わり落ちる (Codex HIGH-2、封印のため test は編集できない)。
+# この 1 件だけ、scorer の封印の既定の path を tmp の存在しない path に向け、
+# 元の意図 (封印の欠けを検出する) のまま走らせる。
+_STAGE3_CLI_TEST_FILE: Final = (
+    _TESTS_ROOT / "test_benchmark_stage3_driver" / "test_cli.py"
+)
+_STAGE3_CLI_TEST_NAME: Final[str] = "test_scorer_main_write_fixtures_and_verdict"
+_STAGE3_CLI_TEST_RESOLVED: Final = _STAGE3_CLI_TEST_FILE.resolve()
+
+
+def _is_stage3_cli_test(item: Any) -> bool:
+    path = getattr(item, "path", None)
+    return (
+        path is not None
+        and Path(path).resolve() == _STAGE3_CLI_TEST_RESOLVED
+        and getattr(item, "name", None) == _STAGE3_CLI_TEST_NAME
+    )
+
+
+@pytest.fixture(autouse=True)
+def _stage3_cli_test_reads_no_seal(
+    request: pytest.FixtureRequest, tmp_path_factory: pytest.TempPathFactory
+) -> None:
+    if not _is_stage3_cli_test(request.node):
+        return
+    absent = tmp_path_factory.mktemp("no-seal") / "manifest_main.json"
+    redirect_stage3_scorer_seal(request.getfixturevalue("monkeypatch"), absent)
+
+
+def redirect_stage3_scorer_seal(monkeypatch: pytest.MonkeyPatch, seal: Path) -> None:
+    """scorer の ``score`` が既定で読む封印の path を ``seal`` に向ける.
+
+    monkeypatch なので test ごとに戻る。
+    """
+    from scripts import benchmark_stage3_scorer as sc
+
+    kw = dict(sc.score.__kwdefaults__ or {})
+    assert "seal_path" in kw, "scorer.score lost its seal_path keyword"
+    kw["seal_path"] = seal
+    monkeypatch.setattr(sc.score, "__kwdefaults__", kw)

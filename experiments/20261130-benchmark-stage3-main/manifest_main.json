@@ -1,0 +1,41 @@
+{
+ "R": 204,
+ "certificate_sha256": "0f13555feb9687104bcd3c0d5b6039400367f9d950507aa07d14e88f6e130361",
+ "entrants": [
+  "qwen3:1.7b",
+  "qwen3:4b-q4_K_M",
+  "qwen3:8b",
+  "qwen3:14b",
+  "llama3.1:8b",
+  "gemma2:9b"
+ ],
+ "external_sha256": {
+  "scripts/benchmark_stage2_manifest.py": "d2db3c1e9de0760fd22314e308905571a6004dd8a79153bb7fe1e537341d57ef",
+  "scripts/generalization_probe_battery.py": "104b3bc6b25af7ec021fa5594de37bc71bff966629fa5ac298c18a5bf5ebea8d",
+  "scripts/generalization_probe_fixtures.py": "d6cdad2002869e6177f7df31b63aba2aa66e96682a3cc1edbecfd0fe8f810ea6",
+  "scripts/generalization_probe_pilot_gate.py": "31a334be30a5f12e8f360875fb5770a833da08bd69c0f91e4922ad4332bb5f09",
+  "scripts/generalization_probe_scorer.py": "b3e21c27053ba523d0bdfece0cce7147f752d50e6149b357ecde6efe0ba7c264",
+  "scripts/skill_experience_battery.py": "9867bb96009793879473d68d3557ad1daf03721bfbed53fbb37d26217432e027",
+  "scripts/skill_experience_scorer.py": "94041105894767ddc16171c2d80639a1e1d3a980e6833b307f684519e574875d",
+  "scripts/skill_lever_battery.py": "9fa2927da0d9f87641f6866e655703f8d0cb4f2c652dcc25520a51388173c0d1",
+  "scripts/skill_lever_scorer.py": "245af4299b67c79b9712bbd914df329f84feb5b66c4cfba952bea18e6bcd4db4",
+  "scripts/stage_b_battery.py": "382070d0f8d4595c17f86282092e89d3bc1fc0996a69ad31442e221a4a0059e8",
+  "scripts/stage_b_scorer.py": "1b970d7c06e4f85bbdfb41c9ba202149d02c9d796276c66ea6f98fbca48350a2"
+ },
+ "files": {
+  "scripts/benchmark_stage3_freeze.py": "d89cd15410f6caac1b6c89a2d3599e4bd3034a295cfef4ea60b8932fc4480ccc",
+  "tests/test_benchmark_stage3_freeze/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "tests/test_benchmark_stage3_freeze/conftest.py": "c487f33749b9671484c7b3f5bf9679f27bd7a317d02d1440ea71c286c8cca478",
+  "tests/test_benchmark_stage3_freeze/test_deselect.py": "4e3ebc86b569f1213f4366a732305f035121e7009f241d060488f1c06c0a3319",
+  "tests/test_benchmark_stage3_freeze/test_freeze.py": "210090347004789da6c30cc3ccb38d57d6c754922816017282d9a1b9d502d104"
+ },
+ "fixture_diffs_main_sha256": "b11bdcec67346a8749a564f2076e359566616f8aba56c2353248a92544c33b1a",
+ "gate_sha256": "d5337707dca2c719d8fba2476f91ad93c38748f614494938fe5cabb82459a8c3",
+ "models_json_sha256": "d4215ee25ca65b35b4e6b10f89afeb2c2fddce3b44d49497ccdc6fa1a9c6e236",
+ "n_pairs_over_delta_min": 237,
+ "preflight": [],
+ "prereg_sha256": "36c503e24bb832df1023962a46a5dcab2190ccdd41ca32944c0b173c2a9d95d4",
+ "sketch_sha256": "c3b98d42eccbc28f36b4a494a784a981deef4b5cc421c12d867a52811a3e04dd",
+ "stage": "main",
+ "stage1_manifest_sha256": "43c3c090f7a494916bae3957588615ce63152ac885b21135319414250d4dddac"
+}
