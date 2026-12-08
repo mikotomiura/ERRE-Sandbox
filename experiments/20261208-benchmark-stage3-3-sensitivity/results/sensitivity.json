@@ -1,0 +1,3302 @@
+{
+  "experiment1_stage2": {
+    "O_time": {
+      "K": 120,
+      "R": 138,
+      "level": 0.0004166666666666667,
+      "n_item_types": 12,
+      "n_units": 1656,
+      "named": [
+        {
+          "delta": 0.292723429952,
+          "item_type_diffs": [
+            0.268115942029,
+            0.31884057971,
+            0.240942028986,
+            0.329710144928,
+            0.255434782609,
+            0.244565217391,
+            0.391304347826,
+            0.380434782609,
+            0.16847826087,
+            0.31884057971,
+            0.271739130435,
+            0.324275362319
+          ],
+          "item_type_diffs_min": 0.16847826087,
+          "item_type_over_delta_min": 12,
+          "item_type_positive": 12,
+          "lower_bound_item_type": -1.027521688123,
+          "lower_bound_item_type_if_constant": -1.027189588235,
+          "lower_bound_replicate": 0.122396056011,
+          "lower_bound_unit": 0.246809751705,
+          "n_types_needed_if_constant": 119,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.242300724638,
+          "r_diff": 0.145809204929,
+          "sensitivity_ok": false,
+          "six_classes": {
+            "qwen3:1.7b": {
+              "AB": {
+                "bot": 0,
+                "foil": 601,
+                "missing": 0,
+                "oov": 0,
+                "other": 448,
+                "target": 607
+              },
+              "BA": {
+                "bot": 0,
+                "foil": 605,
+                "missing": 0,
+                "oov": 0,
+                "other": 435,
+                "target": 616
+              },
+              "CD": {
+                "bot": 0,
+                "foil": 612,
+                "missing": 0,
+                "oov": 0,
+                "other": 375,
+                "target": 669
+              },
+              "DC": {
+                "bot": 0,
+                "foil": 643,
+                "missing": 0,
+                "oov": 0,
+                "other": 386,
+                "target": 627
+              }
+            },
+            "qwen3:14b": {
+              "AB": {
+                "bot": 0,
+                "foil": 712,
+                "missing": 0,
+                "oov": 0,
+                "other": 6,
+                "target": 938
+              },
+              "BA": {
+                "bot": 0,
+                "foil": 474,
+                "missing": 0,
+                "oov": 0,
+                "other": 2,
+                "target": 1180
+              },
+              "CD": {
+                "bot": 0,
+                "foil": 544,
+                "missing": 0,
+                "oov": 0,
+                "other": 21,
+                "target": 1091
+              },
+              "DC": {
+                "bot": 0,
+                "foil": 564,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 1082
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.161835748792,
+          "item_type_diffs": [
+            0.188405797101,
+            0.164855072464,
+            0.05615942029,
+            0.246376811594,
+            0.123188405797,
+            0.097826086957,
+            0.278985507246,
+            0.166666666667,
+            0.08152173913,
+            0.228260869565,
+            0.150362318841,
+            0.159420289855
+          ],
+          "item_type_diffs_min": 0.05615942029,
+          "item_type_over_delta_min": 9,
+          "item_type_positive": 12,
+          "lower_bound_item_type": -1.0831182778,
+          "lower_bound_item_type_if_constant": -1.08272568009,
+          "lower_bound_replicate": 0.000525515282,
+          "lower_bound_unit": 0.111465021718,
+          "n_types_needed_if_constant": 360,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": 0.051026570048,
+          "r_diff": 0.077596961044,
+          "sensitivity_ok": false,
+          "six_classes": {
+            "qwen3:14b": {
+              "AB": {
+                "bot": 0,
+                "foil": 712,
+                "missing": 0,
+                "oov": 0,
+                "other": 6,
+                "target": 938
+              },
+              "BA": {
+                "bot": 0,
+                "foil": 474,
+                "missing": 0,
+                "oov": 0,
+                "other": 2,
+                "target": 1180
+              },
+              "CD": {
+                "bot": 0,
+                "foil": 544,
+                "missing": 0,
+                "oov": 0,
+                "other": 21,
+                "target": 1091
+              },
+              "DC": {
+                "bot": 0,
+                "foil": 564,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 1082
+              }
+            },
+            "qwen3:4b-q4_K_M": {
+              "AB": {
+                "bot": 0,
+                "foil": 692,
+                "missing": 0,
+                "oov": 0,
+                "other": 141,
+                "target": 823
+              },
+              "BA": {
+                "bot": 0,
+                "foil": 593,
+                "missing": 0,
+                "oov": 0,
+                "other": 153,
+                "target": 910
+              },
+              "CD": {
+                "bot": 0,
+                "foil": 750,
+                "missing": 0,
+                "oov": 0,
+                "other": 42,
+                "target": 864
+              },
+              "DC": {
+                "bot": 0,
+                "foil": 626,
+                "missing": 0,
+                "oov": 0,
+                "other": 41,
+                "target": 989
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.199275362319,
+          "item_type_diffs": [
+            0.211956521739,
+            0.235507246377,
+            0.094202898551,
+            0.251811594203,
+            0.143115942029,
+            0.130434782609,
+            0.219202898551,
+            0.298913043478,
+            0.108695652174,
+            0.289855072464,
+            0.19384057971,
+            0.213768115942
+          ],
+          "item_type_diffs_min": 0.094202898551,
+          "item_type_over_delta_min": 11,
+          "item_type_positive": 12,
+          "lower_bound_item_type": -1.067234124766,
+          "lower_bound_item_type_if_constant": -1.066839923711,
+          "lower_bound_replicate": 0.036018666578,
+          "lower_bound_unit": 0.150119411289,
+          "n_types_needed_if_constant": 226,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:8b"
+          ],
+          "q_diff": 0.024456521739,
+          "r_diff": 0.098931268147,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "qwen3:14b": {
+              "AB": {
+                "bot": 0,
+                "foil": 712,
+                "missing": 0,
+                "oov": 0,
+                "other": 6,
+                "target": 938
+              },
+              "BA": {
+                "bot": 0,
+                "foil": 474,
+                "missing": 0,
+                "oov": 0,
+                "other": 2,
+                "target": 1180
+              },
+              "CD": {
+                "bot": 0,
+                "foil": 544,
+                "missing": 0,
+                "oov": 0,
+                "other": 21,
+                "target": 1091
+              },
+              "DC": {
+                "bot": 0,
+                "foil": 564,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 1082
+              }
+            },
+            "qwen3:8b": {
+              "AB": {
+                "bot": 0,
+                "foil": 754,
+                "missing": 0,
+                "oov": 0,
+                "other": 61,
+                "target": 841
+              },
+              "BA": {
+                "bot": 0,
+                "foil": 672,
+                "missing": 0,
+                "oov": 0,
+                "other": 56,
+                "target": 928
+              },
+              "CD": {
+                "bot": 0,
+                "foil": 732,
+                "missing": 0,
+                "oov": 0,
+                "other": 46,
+                "target": 878
+              },
+              "DC": {
+                "bot": 0,
+                "foil": 715,
+                "missing": 0,
+                "oov": 0,
+                "other": 38,
+                "target": 903
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.240187198068,
+          "item_type_diffs": [
+            0.224637681159,
+            0.268115942029,
+            0.226449275362,
+            0.240942028986,
+            0.195652173913,
+            0.19384057971,
+            0.313405797101,
+            0.353260869565,
+            0.139492753623,
+            0.213768115942,
+            0.280797101449,
+            0.231884057971
+          ],
+          "item_type_diffs_min": 0.139492753623,
+          "item_type_over_delta_min": 12,
+          "item_type_positive": 12,
+          "lower_bound_item_type": -1.049756799488,
+          "lower_bound_item_type_if_constant": -1.04948089154,
+          "lower_bound_replicate": 0.072321947568,
+          "lower_bound_unit": 0.187851237935,
+          "n_types_needed_if_constant": 162,
+          "pair": [
+            "qwen3:14b",
+            "llama3.1:8b"
+          ],
+          "q_diff": 0.124245169082,
+          "r_diff": 0.116401675471,
+          "sensitivity_ok": false,
+          "six_classes": {
+            "llama3.1:8b": {
+              "AB": {
+                "bot": 0,
+                "foil": 632,
+                "missing": 0,
+                "oov": 0,
+                "other": 224,
+                "target": 800
+              },
+              "BA": {
+                "bot": 0,
+                "foil": 716,
+                "missing": 0,
+                "oov": 0,
+                "other": 205,
+                "target": 735
+              },
+              "CD": {
+                "bot": 0,
+                "foil": 666,
+                "missing": 0,
+                "oov": 0,
+                "other": 213,
+                "target": 777
+              },
+              "DC": {
+                "bot": 0,
+                "foil": 664,
+                "missing": 0,
+                "oov": 0,
+                "other": 220,
+                "target": 772
+              }
+            },
+            "qwen3:14b": {
+              "AB": {
+                "bot": 0,
+                "foil": 712,
+                "missing": 0,
+                "oov": 0,
+                "other": 6,
+                "target": 938
+              },
+              "BA": {
+                "bot": 0,
+                "foil": 474,
+                "missing": 0,
+                "oov": 0,
+                "other": 2,
+                "target": 1180
+              },
+              "CD": {
+                "bot": 0,
+                "foil": 544,
+                "missing": 0,
+                "oov": 0,
+                "other": 21,
+                "target": 1091
+              },
+              "DC": {
+                "bot": 0,
+                "foil": 564,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 1082
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.169535024155,
+          "item_type_diffs": [
+            0.179347826087,
+            0.259057971014,
+            0.083333333333,
+            0.210144927536,
+            0.132246376812,
+            0.119565217391,
+            0.260869565217,
+            0.253623188406,
+            0.007246376812,
+            0.213768115942,
+            0.186594202899,
+            0.128623188406
+          ],
+          "item_type_diffs_min": 0.007246376812,
+          "item_type_over_delta_min": 10,
+          "item_type_positive": 12,
+          "lower_bound_item_type": -1.079996682666,
+          "lower_bound_item_type_if_constant": -1.079458851157,
+          "lower_bound_replicate": 0.007894185474,
+          "lower_bound_unit": 0.116887364095,
+          "n_types_needed_if_constant": 320,
+          "pair": [
+            "qwen3:14b",
+            "gemma2:9b"
+          ],
+          "q_diff": 0.024003623188,
+          "r_diff": 0.083627518332,
+          "sensitivity_ok": false,
+          "six_classes": {
+            "gemma2:9b": {
+              "AB": {
+                "bot": 0,
+                "foil": 759,
+                "missing": 0,
+                "oov": 0,
+                "other": 50,
+                "target": 847
+              },
+              "BA": {
+                "bot": 0,
+                "foil": 646,
+                "missing": 0,
+                "oov": 0,
+                "other": 63,
+                "target": 947
+              },
+              "CD": {
+                "bot": 0,
+                "foil": 687,
+                "missing": 0,
+                "oov": 0,
+                "other": 44,
+                "target": 925
+              },
+              "DC": {
+                "bot": 0,
+                "foil": 684,
+                "missing": 0,
+                "oov": 0,
+                "other": 41,
+                "target": 931
+              }
+            },
+            "qwen3:14b": {
+              "AB": {
+                "bot": 0,
+                "foil": 712,
+                "missing": 0,
+                "oov": 0,
+                "other": 6,
+                "target": 938
+              },
+              "BA": {
+                "bot": 0,
+                "foil": 474,
+                "missing": 0,
+                "oov": 0,
+                "other": 2,
+                "target": 1180
+              },
+              "CD": {
+                "bot": 0,
+                "foil": 544,
+                "missing": 0,
+                "oov": 0,
+                "other": 21,
+                "target": 1091
+              },
+              "DC": {
+                "bot": 0,
+                "foil": 564,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 1082
+              }
+            }
+          }
+        }
+      ],
+      "named_over_delta_min": {
+        "item_type": 0,
+        "of": 5,
+        "replicate": 1,
+        "unit": 5
+      }
+    },
+    "v2": {
+      "K": 120,
+      "R": 32,
+      "level": 0.0004166666666666667,
+      "n_item_types": 6,
+      "n_units": 1920,
+      "named": [
+        {
+          "delta": 0.245833333333,
+          "item_type_diffs": [
+            -0.325,
+            0.3703125,
+            0.53359375,
+            0.18515625,
+            0.15625,
+            0.5546875
+          ],
+          "item_type_diffs_min": -0.325,
+          "item_type_over_delta_min": 5,
+          "item_type_positive": 5,
+          "lower_bound_item_type": -1.59012848789,
+          "lower_bound_item_type_if_constant": -1.586241181014,
+          "lower_bound_replicate": -0.384912973933,
+          "lower_bound_unit": 0.185274645043,
+          "n_types_needed_if_constant": 156,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.071875,
+          "r_diff": 0.117810566337,
+          "sensitivity_ok": false,
+          "six_classes": {
+            "qwen3:1.7b": {
+              "A": {
+                "bot": 5,
+                "foil": 355,
+                "missing": 0,
+                "oov": 0,
+                "other": 360,
+                "target": 1200
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 502,
+                "missing": 0,
+                "oov": 0,
+                "other": 535,
+                "target": 883
+              },
+              "B": {
+                "bot": 0,
+                "foil": 463,
+                "missing": 0,
+                "oov": 0,
+                "other": 96,
+                "target": 1361
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 624,
+                "missing": 0,
+                "oov": 0,
+                "other": 168,
+                "target": 1128
+              }
+            },
+            "qwen3:4b-q4_K_M": {
+              "A": {
+                "bot": 0,
+                "foil": 160,
+                "missing": 0,
+                "oov": 135,
+                "other": 21,
+                "target": 1604
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 405,
+                "missing": 0,
+                "oov": 189,
+                "other": 0,
+                "target": 1326
+              },
+              "B": {
+                "bot": 0,
+                "foil": 229,
+                "missing": 0,
+                "oov": 148,
+                "other": 24,
+                "target": 1519
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 482,
+                "missing": 0,
+                "oov": 92,
+                "other": 3,
+                "target": 1343
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.437630208333,
+          "item_type_diffs": [
+            0.2390625,
+            0.63515625,
+            0.4125,
+            0.309375,
+            0.49453125,
+            0.53515625
+          ],
+          "item_type_diffs_min": 0.2390625,
+          "item_type_over_delta_min": 6,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.551576142611,
+          "lower_bound_item_type_if_constant": -1.550905678905,
+          "lower_bound_replicate": -0.240954023961,
+          "lower_bound_unit": 0.391829099071,
+          "n_types_needed_if_constant": 70,
+          "pair": [
+            "qwen3:8b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.123828125,
+          "r_diff": 0.199373745401,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "qwen3:1.7b": {
+              "A": {
+                "bot": 5,
+                "foil": 355,
+                "missing": 0,
+                "oov": 0,
+                "other": 360,
+                "target": 1200
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 502,
+                "missing": 0,
+                "oov": 0,
+                "other": 535,
+                "target": 883
+              },
+              "B": {
+                "bot": 0,
+                "foil": 463,
+                "missing": 0,
+                "oov": 0,
+                "other": 96,
+                "target": 1361
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 624,
+                "missing": 0,
+                "oov": 0,
+                "other": 168,
+                "target": 1128
+              }
+            },
+            "qwen3:8b": {
+              "A": {
+                "bot": 0,
+                "foil": 120,
+                "missing": 0,
+                "oov": 10,
+                "other": 113,
+                "target": 1677
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 201,
+                "missing": 0,
+                "oov": 0,
+                "other": 70,
+                "target": 1649
+              },
+              "B": {
+                "bot": 0,
+                "foil": 200,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 1710
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 218,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 1692
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.191796875,
+          "item_type_diffs": [
+            0.5640625,
+            0.26484375,
+            -0.12109375,
+            0.12421875,
+            0.33828125,
+            -0.01953125
+          ],
+          "item_type_diffs_min": -0.12109375,
+          "item_type_over_delta_min": 4,
+          "item_type_positive": 4,
+          "lower_bound_item_type": -1.59832396261,
+          "lower_bound_item_type_if_constant": -1.596196532932,
+          "lower_bound_replicate": -0.420736327486,
+          "lower_bound_unit": 0.144669878224,
+          "n_types_needed_if_constant": 244,
+          "pair": [
+            "qwen3:8b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": 0.051953125,
+          "r_diff": 0.081563179063,
+          "sensitivity_ok": false,
+          "six_classes": {
+            "qwen3:4b-q4_K_M": {
+              "A": {
+                "bot": 0,
+                "foil": 160,
+                "missing": 0,
+                "oov": 135,
+                "other": 21,
+                "target": 1604
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 405,
+                "missing": 0,
+                "oov": 189,
+                "other": 0,
+                "target": 1326
+              },
+              "B": {
+                "bot": 0,
+                "foil": 229,
+                "missing": 0,
+                "oov": 148,
+                "other": 24,
+                "target": 1519
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 482,
+                "missing": 0,
+                "oov": 92,
+                "other": 3,
+                "target": 1343
+              }
+            },
+            "qwen3:8b": {
+              "A": {
+                "bot": 0,
+                "foil": 120,
+                "missing": 0,
+                "oov": 10,
+                "other": 113,
+                "target": 1677
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 201,
+                "missing": 0,
+                "oov": 0,
+                "other": 70,
+                "target": 1649
+              },
+              "B": {
+                "bot": 0,
+                "foil": 200,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 1710
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 218,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 1692
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.647395833333,
+          "item_type_diffs": [
+            0.4890625,
+            0.65390625,
+            0.6671875,
+            0.6640625,
+            0.75859375,
+            0.6515625
+          ],
+          "item_type_diffs_min": 0.4890625,
+          "item_type_over_delta_min": 6,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.51248018258,
+          "lower_bound_item_type_if_constant": -1.512259722424,
+          "lower_bound_replicate": -0.088420703063,
+          "lower_bound_unit": 0.612181588553,
+          "n_types_needed_if_constant": 45,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.150520833333,
+          "r_diff": 0.293650153532,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "qwen3:1.7b": {
+              "A": {
+                "bot": 5,
+                "foil": 355,
+                "missing": 0,
+                "oov": 0,
+                "other": 360,
+                "target": 1200
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 502,
+                "missing": 0,
+                "oov": 0,
+                "other": 535,
+                "target": 883
+              },
+              "B": {
+                "bot": 0,
+                "foil": 463,
+                "missing": 0,
+                "oov": 0,
+                "other": 96,
+                "target": 1361
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 624,
+                "missing": 0,
+                "oov": 0,
+                "other": 168,
+                "target": 1128
+              }
+            },
+            "qwen3:14b": {
+              "A": {
+                "bot": 0,
+                "foil": 0,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1920
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 10,
+                "missing": 0,
+                "oov": 8,
+                "other": 0,
+                "target": 1902
+              },
+              "B": {
+                "bot": 0,
+                "foil": 6,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1914
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 20,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1900
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.4015625,
+          "item_type_diffs": [
+            0.8140625,
+            0.28359375,
+            0.13359375,
+            0.47890625,
+            0.60234375,
+            0.096875
+          ],
+          "item_type_diffs_min": 0.096875,
+          "item_type_over_delta_min": 5,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.559987092207,
+          "lower_bound_item_type_if_constant": -1.55755057645,
+          "lower_bound_replicate": -0.267041905591,
+          "lower_bound_unit": 0.357320201018,
+          "n_types_needed_if_constant": 78,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": 0.078645833333,
+          "r_diff": 0.175839587195,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "qwen3:14b": {
+              "A": {
+                "bot": 0,
+                "foil": 0,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1920
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 10,
+                "missing": 0,
+                "oov": 8,
+                "other": 0,
+                "target": 1902
+              },
+              "B": {
+                "bot": 0,
+                "foil": 6,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1914
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 20,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1900
+              }
+            },
+            "qwen3:4b-q4_K_M": {
+              "A": {
+                "bot": 0,
+                "foil": 160,
+                "missing": 0,
+                "oov": 135,
+                "other": 21,
+                "target": 1604
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 405,
+                "missing": 0,
+                "oov": 189,
+                "other": 0,
+                "target": 1326
+              },
+              "B": {
+                "bot": 0,
+                "foil": 229,
+                "missing": 0,
+                "oov": 148,
+                "other": 24,
+                "target": 1519
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 482,
+                "missing": 0,
+                "oov": 92,
+                "other": 3,
+                "target": 1343
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.209765625,
+          "item_type_diffs": [
+            0.25,
+            0.01875,
+            0.2546875,
+            0.3546875,
+            0.2640625,
+            0.11640625
+          ],
+          "item_type_diffs_min": 0.01875,
+          "item_type_over_delta_min": 5,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.593390864429,
+          "lower_bound_item_type_if_constant": -1.592886078559,
+          "lower_bound_replicate": -0.404040676403,
+          "lower_bound_unit": 0.174722944947,
+          "n_types_needed_if_constant": 205,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:8b"
+          ],
+          "q_diff": 0.026692708333,
+          "r_diff": 0.094276408132,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "qwen3:14b": {
+              "A": {
+                "bot": 0,
+                "foil": 0,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1920
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 10,
+                "missing": 0,
+                "oov": 8,
+                "other": 0,
+                "target": 1902
+              },
+              "B": {
+                "bot": 0,
+                "foil": 6,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1914
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 20,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1900
+              }
+            },
+            "qwen3:8b": {
+              "A": {
+                "bot": 0,
+                "foil": 120,
+                "missing": 0,
+                "oov": 10,
+                "other": 113,
+                "target": 1677
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 201,
+                "missing": 0,
+                "oov": 0,
+                "other": 70,
+                "target": 1649
+              },
+              "B": {
+                "bot": 0,
+                "foil": 200,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 1710
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 218,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 1692
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.634635416667,
+          "item_type_diffs": [
+            0.46640625,
+            0.684375,
+            0.6953125,
+            0.6484375,
+            0.66328125,
+            0.65
+          ],
+          "item_type_diffs_min": 0.46640625,
+          "item_type_over_delta_min": 6,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.514820725302,
+          "lower_bound_item_type_if_constant": -1.514610624805,
+          "lower_bound_replicate": -0.098009669343,
+          "lower_bound_unit": 0.600430600313,
+          "n_types_needed_if_constant": 46,
+          "pair": [
+            "llama3.1:8b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.145052083333,
+          "r_diff": 0.289954599104,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "llama3.1:8b": {
+              "A": {
+                "bot": 0,
+                "foil": 15,
+                "missing": 0,
+                "oov": 22,
+                "other": 8,
+                "target": 1875
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 22,
+                "missing": 0,
+                "oov": 1,
+                "other": 14,
+                "target": 1883
+              },
+              "B": {
+                "bot": 0,
+                "foil": 10,
+                "missing": 0,
+                "oov": 5,
+                "other": 0,
+                "target": 1905
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 17,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1903
+              }
+            },
+            "qwen3:1.7b": {
+              "A": {
+                "bot": 5,
+                "foil": 355,
+                "missing": 0,
+                "oov": 0,
+                "other": 360,
+                "target": 1200
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 502,
+                "missing": 0,
+                "oov": 0,
+                "other": 535,
+                "target": 883
+              },
+              "B": {
+                "bot": 0,
+                "foil": 463,
+                "missing": 0,
+                "oov": 0,
+                "other": 96,
+                "target": 1361
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 624,
+                "missing": 0,
+                "oov": 0,
+                "other": 168,
+                "target": 1128
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.388802083333,
+          "item_type_diffs": [
+            0.79140625,
+            0.3140625,
+            0.16171875,
+            0.46328125,
+            0.50703125,
+            0.0953125
+          ],
+          "item_type_diffs_min": 0.0953125,
+          "item_type_over_delta_min": 5,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.561907343383,
+          "lower_bound_item_type_if_constant": -1.559901478831,
+          "lower_bound_replicate": -0.276257988505,
+          "lower_bound_unit": 0.344960500145,
+          "n_types_needed_if_constant": 81,
+          "pair": [
+            "llama3.1:8b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": 0.073177083333,
+          "r_diff": 0.172144032766,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "llama3.1:8b": {
+              "A": {
+                "bot": 0,
+                "foil": 15,
+                "missing": 0,
+                "oov": 22,
+                "other": 8,
+                "target": 1875
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 22,
+                "missing": 0,
+                "oov": 1,
+                "other": 14,
+                "target": 1883
+              },
+              "B": {
+                "bot": 0,
+                "foil": 10,
+                "missing": 0,
+                "oov": 5,
+                "other": 0,
+                "target": 1905
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 17,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1903
+              }
+            },
+            "qwen3:4b-q4_K_M": {
+              "A": {
+                "bot": 0,
+                "foil": 160,
+                "missing": 0,
+                "oov": 135,
+                "other": 21,
+                "target": 1604
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 405,
+                "missing": 0,
+                "oov": 189,
+                "other": 0,
+                "target": 1326
+              },
+              "B": {
+                "bot": 0,
+                "foil": 229,
+                "missing": 0,
+                "oov": 148,
+                "other": 24,
+                "target": 1519
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 482,
+                "missing": 0,
+                "oov": 92,
+                "other": 3,
+                "target": 1343
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.197005208333,
+          "item_type_diffs": [
+            0.22734375,
+            0.04921875,
+            0.2828125,
+            0.3390625,
+            0.16875,
+            0.11484375
+          ],
+          "item_type_diffs_min": 0.04921875,
+          "item_type_over_delta_min": 5,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.595633654771,
+          "lower_bound_item_type_if_constant": -1.59523698094,
+          "lower_bound_replicate": -0.413451007536,
+          "lower_bound_unit": 0.161463719591,
+          "n_types_needed_if_constant": 231,
+          "pair": [
+            "llama3.1:8b",
+            "qwen3:8b"
+          ],
+          "q_diff": 0.021223958333,
+          "r_diff": 0.090580853703,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "llama3.1:8b": {
+              "A": {
+                "bot": 0,
+                "foil": 15,
+                "missing": 0,
+                "oov": 22,
+                "other": 8,
+                "target": 1875
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 22,
+                "missing": 0,
+                "oov": 1,
+                "other": 14,
+                "target": 1883
+              },
+              "B": {
+                "bot": 0,
+                "foil": 10,
+                "missing": 0,
+                "oov": 5,
+                "other": 0,
+                "target": 1905
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 17,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1903
+              }
+            },
+            "qwen3:8b": {
+              "A": {
+                "bot": 0,
+                "foil": 120,
+                "missing": 0,
+                "oov": 10,
+                "other": 113,
+                "target": 1677
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 201,
+                "missing": 0,
+                "oov": 0,
+                "other": 70,
+                "target": 1649
+              },
+              "B": {
+                "bot": 0,
+                "foil": 200,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 1710
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 218,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 1692
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.539192708333,
+          "item_type_diffs": [
+            0.48671875,
+            0.64921875,
+            0.5828125,
+            0.18828125,
+            0.67890625,
+            0.64921875
+          ],
+          "item_type_diffs_min": 0.18828125,
+          "item_type_over_delta_min": 6,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.533273626821,
+          "lower_bound_item_type_if_constant": -1.53219441506,
+          "lower_bound_replicate": -0.168077021093,
+          "lower_bound_unit": 0.495073230132,
+          "n_types_needed_if_constant": 55,
+          "pair": [
+            "gemma2:9b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.135026041667,
+          "r_diff": 0.246442634115,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "gemma2:9b": {
+              "A": {
+                "bot": 0,
+                "foil": 36,
+                "missing": 0,
+                "oov": 0,
+                "other": 37,
+                "target": 1847
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 41,
+                "missing": 0,
+                "oov": 24,
+                "other": 66,
+                "target": 1789
+              },
+              "B": {
+                "bot": 0,
+                "foil": 204,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1716
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 111,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1809
+              }
+            },
+            "qwen3:1.7b": {
+              "A": {
+                "bot": 5,
+                "foil": 355,
+                "missing": 0,
+                "oov": 0,
+                "other": 360,
+                "target": 1200
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 502,
+                "missing": 0,
+                "oov": 0,
+                "other": 535,
+                "target": 883
+              },
+              "B": {
+                "bot": 0,
+                "foil": 463,
+                "missing": 0,
+                "oov": 0,
+                "other": 96,
+                "target": 1361
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 624,
+                "missing": 0,
+                "oov": 0,
+                "other": 168,
+                "target": 1128
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.293359375,
+          "item_type_diffs": [
+            0.81171875,
+            0.27890625,
+            0.04921875,
+            0.003125,
+            0.52265625,
+            0.09453125
+          ],
+          "item_type_diffs_min": 0.003125,
+          "item_type_over_delta_min": 3,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.58063260799,
+          "lower_bound_item_type_if_constant": -1.577485269086,
+          "lower_bound_replicate": -0.345857615706,
+          "lower_bound_unit": 0.243961339265,
+          "n_types_needed_if_constant": 119,
+          "pair": [
+            "gemma2:9b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": 0.063151041667,
+          "r_diff": 0.128632067777,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "gemma2:9b": {
+              "A": {
+                "bot": 0,
+                "foil": 36,
+                "missing": 0,
+                "oov": 0,
+                "other": 37,
+                "target": 1847
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 41,
+                "missing": 0,
+                "oov": 24,
+                "other": 66,
+                "target": 1789
+              },
+              "B": {
+                "bot": 0,
+                "foil": 204,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1716
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 111,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1809
+              }
+            },
+            "qwen3:4b-q4_K_M": {
+              "A": {
+                "bot": 0,
+                "foil": 160,
+                "missing": 0,
+                "oov": 135,
+                "other": 21,
+                "target": 1604
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 405,
+                "missing": 0,
+                "oov": 189,
+                "other": 0,
+                "target": 1326
+              },
+              "B": {
+                "bot": 0,
+                "foil": 229,
+                "missing": 0,
+                "oov": 148,
+                "other": 24,
+                "target": 1519
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 482,
+                "missing": 0,
+                "oov": 92,
+                "other": 3,
+                "target": 1343
+              }
+            }
+          }
+        }
+      ],
+      "named_over_delta_min": {
+        "item_type": 0,
+        "of": 11,
+        "replicate": 0,
+        "unit": 11
+      }
+    },
+    "v3": {
+      "K": 120,
+      "R": 80,
+      "level": 0.0004166666666666667,
+      "n_item_types": 6,
+      "n_units": 2400,
+      "named": [
+        {
+          "delta": 0.211354166667,
+          "item_type_diffs": [
+            0.081875,
+            0.29625,
+            0.085,
+            0.0225,
+            0.321875,
+            0.460625
+          ],
+          "item_type_diffs_min": 0.0225,
+          "item_type_over_delta_min": 3,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.593601675967,
+          "lower_bound_item_type_if_constant": -1.592593415201,
+          "lower_bound_replicate": -0.062820666333,
+          "lower_bound_unit": 0.167222966929,
+          "n_types_needed_if_constant": 202,
+          "pair": [
+            "qwen3:8b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.1346875,
+          "r_diff": 0.103005853553,
+          "sensitivity_ok": false,
+          "six_classes": {
+            "qwen3:1.7b": {
+              "A": {
+                "bot": 0,
+                "foil": 506,
+                "missing": 0,
+                "oov": 11,
+                "other": 747,
+                "target": 1136
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 767,
+                "missing": 0,
+                "oov": 2,
+                "other": 811,
+                "target": 820
+              },
+              "B": {
+                "bot": 0,
+                "foil": 1040,
+                "missing": 0,
+                "oov": 0,
+                "other": 126,
+                "target": 1234
+              },
+              "B_rot": {
+                "bot": 2,
+                "foil": 1076,
+                "missing": 0,
+                "oov": 5,
+                "other": 135,
+                "target": 1182
+              }
+            },
+            "qwen3:8b": {
+              "A": {
+                "bot": 0,
+                "foil": 744,
+                "missing": 0,
+                "oov": 41,
+                "other": 130,
+                "target": 1485
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 666,
+                "missing": 0,
+                "oov": 71,
+                "other": 116,
+                "target": 1547
+              },
+              "B": {
+                "bot": 0,
+                "foil": 868,
+                "missing": 0,
+                "oov": 46,
+                "other": 59,
+                "target": 1427
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 743,
+                "missing": 0,
+                "oov": 47,
+                "other": 36,
+                "target": 1574
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.810208333333,
+          "item_type_diffs": [
+            0.72125,
+            0.849375,
+            0.714375,
+            0.703125,
+            0.94,
+            0.933125
+          ],
+          "item_type_diffs_min": 0.703125,
+          "item_type_over_delta_min": 6,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.482594416869,
+          "lower_bound_item_type_if_constant": -1.482264127152,
+          "lower_bound_replicate": 0.465313357043,
+          "lower_bound_unit": 0.782137535562,
+          "n_types_needed_if_constant": 36,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.187083333333,
+          "r_diff": 0.395025664512,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "qwen3:1.7b": {
+              "A": {
+                "bot": 0,
+                "foil": 506,
+                "missing": 0,
+                "oov": 11,
+                "other": 747,
+                "target": 1136
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 767,
+                "missing": 0,
+                "oov": 2,
+                "other": 811,
+                "target": 820
+              },
+              "B": {
+                "bot": 0,
+                "foil": 1040,
+                "missing": 0,
+                "oov": 0,
+                "other": 126,
+                "target": 1234
+              },
+              "B_rot": {
+                "bot": 2,
+                "foil": 1076,
+                "missing": 0,
+                "oov": 5,
+                "other": 135,
+                "target": 1182
+              }
+            },
+            "qwen3:14b": {
+              "A": {
+                "bot": 0,
+                "foil": 78,
+                "missing": 0,
+                "oov": 3,
+                "other": 0,
+                "target": 2319
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 54,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 2336
+              },
+              "B": {
+                "bot": 0,
+                "foil": 114,
+                "missing": 0,
+                "oov": 3,
+                "other": 0,
+                "target": 2283
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 152,
+                "missing": 0,
+                "oov": 5,
+                "other": 22,
+                "target": 2221
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.728229166667,
+          "item_type_diffs": [
+            0.84875,
+            0.7425,
+            0.75125,
+            0.8775,
+            0.58625,
+            0.563125
+          ],
+          "item_type_diffs_min": 0.563125,
+          "item_type_over_delta_min": 6,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.497838776221,
+          "lower_bound_item_type_if_constant": -1.497367475507,
+          "lower_bound_replicate": 0.392247111025,
+          "lower_bound_unit": 0.691007844049,
+          "n_types_needed_if_constant": 40,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": 0.108854166667,
+          "r_diff": 0.354384267702,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "qwen3:14b": {
+              "A": {
+                "bot": 0,
+                "foil": 78,
+                "missing": 0,
+                "oov": 3,
+                "other": 0,
+                "target": 2319
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 54,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 2336
+              },
+              "B": {
+                "bot": 0,
+                "foil": 114,
+                "missing": 0,
+                "oov": 3,
+                "other": 0,
+                "target": 2283
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 152,
+                "missing": 0,
+                "oov": 5,
+                "other": 22,
+                "target": 2221
+              }
+            },
+            "qwen3:4b-q4_K_M": {
+              "A": {
+                "bot": 0,
+                "foil": 705,
+                "missing": 0,
+                "oov": 278,
+                "other": 101,
+                "target": 1316
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 916,
+                "missing": 0,
+                "oov": 154,
+                "other": 99,
+                "target": 1231
+              },
+              "B": {
+                "bot": 0,
+                "foil": 928,
+                "missing": 0,
+                "oov": 206,
+                "other": 94,
+                "target": 1172
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 822,
+                "missing": 0,
+                "oov": 112,
+                "other": 44,
+                "target": 1422
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.598854166667,
+          "item_type_diffs": [
+            0.639375,
+            0.553125,
+            0.629375,
+            0.680625,
+            0.618125,
+            0.4725
+          ],
+          "item_type_diffs_min": 0.4725,
+          "item_type_over_delta_min": 6,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.521365040678,
+          "lower_bound_item_type_if_constant": -1.52120274699,
+          "lower_bound_replicate": 0.278589183975,
+          "lower_bound_unit": 0.557590005274,
+          "n_types_needed_if_constant": 49,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:8b"
+          ],
+          "q_diff": 0.052395833333,
+          "r_diff": 0.292019810959,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "qwen3:14b": {
+              "A": {
+                "bot": 0,
+                "foil": 78,
+                "missing": 0,
+                "oov": 3,
+                "other": 0,
+                "target": 2319
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 54,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 2336
+              },
+              "B": {
+                "bot": 0,
+                "foil": 114,
+                "missing": 0,
+                "oov": 3,
+                "other": 0,
+                "target": 2283
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 152,
+                "missing": 0,
+                "oov": 5,
+                "other": 22,
+                "target": 2221
+              }
+            },
+            "qwen3:8b": {
+              "A": {
+                "bot": 0,
+                "foil": 744,
+                "missing": 0,
+                "oov": 41,
+                "other": 130,
+                "target": 1485
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 666,
+                "missing": 0,
+                "oov": 71,
+                "other": 116,
+                "target": 1547
+              },
+              "B": {
+                "bot": 0,
+                "foil": 868,
+                "missing": 0,
+                "oov": 46,
+                "other": 59,
+                "target": 1427
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 743,
+                "missing": 0,
+                "oov": 47,
+                "other": 36,
+                "target": 1574
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.473645833333,
+          "item_type_diffs": [
+            0.516875,
+            0.3925,
+            0.426875,
+            0.478125,
+            0.564375,
+            0.463125
+          ],
+          "item_type_diffs_min": 0.3925,
+          "item_type_over_delta_min": 6,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.544385532217,
+          "lower_bound_item_type_if_constant": -1.54427037688,
+          "lower_bound_replicate": 0.169630781335,
+          "lower_bound_unit": 0.435066810974,
+          "n_types_needed_if_constant": 64,
+          "pair": [
+            "qwen3:14b",
+            "llama3.1:8b"
+          ],
+          "q_diff": 0.2003125,
+          "r_diff": 0.182353036477,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "llama3.1:8b": {
+              "A": {
+                "bot": 0,
+                "foil": 267,
+                "missing": 0,
+                "oov": 0,
+                "other": 943,
+                "target": 1190
+              },
+              "A_rot": {
+                "bot": 1,
+                "foil": 416,
+                "missing": 0,
+                "oov": 0,
+                "other": 800,
+                "target": 1183
+              },
+              "B": {
+                "bot": 0,
+                "foil": 635,
+                "missing": 0,
+                "oov": 0,
+                "other": 115,
+                "target": 1650
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 392,
+                "missing": 0,
+                "oov": 1,
+                "other": 106,
+                "target": 1901
+              }
+            },
+            "qwen3:14b": {
+              "A": {
+                "bot": 0,
+                "foil": 78,
+                "missing": 0,
+                "oov": 3,
+                "other": 0,
+                "target": 2319
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 54,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 2336
+              },
+              "B": {
+                "bot": 0,
+                "foil": 114,
+                "missing": 0,
+                "oov": 3,
+                "other": 0,
+                "target": 2283
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 152,
+                "missing": 0,
+                "oov": 5,
+                "other": 22,
+                "target": 2221
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.238020833333,
+          "item_type_diffs": [
+            0.15625,
+            0.1225,
+            0.275,
+            0.658125,
+            0.13625,
+            0.08
+          ],
+          "item_type_diffs_min": 0.08,
+          "item_type_over_delta_min": 5,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.589130205338,
+          "lower_bound_item_type_if_constant": -1.587680509002,
+          "lower_bound_replicate": -0.038087364469,
+          "lower_bound_unit": 0.200864413841,
+          "n_types_needed_if_constant": 164,
+          "pair": [
+            "qwen3:14b",
+            "gemma2:9b"
+          ],
+          "q_diff": 0.024895833333,
+          "r_diff": 0.11085566896,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "gemma2:9b": {
+              "A": {
+                "bot": 0,
+                "foil": 278,
+                "missing": 0,
+                "oov": 1,
+                "other": 107,
+                "target": 2014
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 230,
+                "missing": 0,
+                "oov": 15,
+                "other": 135,
+                "target": 2020
+              },
+              "B": {
+                "bot": 0,
+                "foil": 528,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1872
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 385,
+                "missing": 0,
+                "oov": 18,
+                "other": 6,
+                "target": 1991
+              }
+            },
+            "qwen3:14b": {
+              "A": {
+                "bot": 0,
+                "foil": 78,
+                "missing": 0,
+                "oov": 3,
+                "other": 0,
+                "target": 2319
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 54,
+                "missing": 0,
+                "oov": 0,
+                "other": 10,
+                "target": 2336
+              },
+              "B": {
+                "bot": 0,
+                "foil": 114,
+                "missing": 0,
+                "oov": 3,
+                "other": 0,
+                "target": 2283
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 152,
+                "missing": 0,
+                "oov": 5,
+                "other": 22,
+                "target": 2221
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.3365625,
+          "item_type_diffs": [
+            0.204375,
+            0.456875,
+            0.2875,
+            0.225,
+            0.375625,
+            0.47
+          ],
+          "item_type_diffs_min": 0.204375,
+          "item_type_over_delta_min": 6,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.569950725705,
+          "lower_bound_item_type_if_constant": -1.569525785312,
+          "lower_bound_replicate": 0.048286890841,
+          "lower_bound_unit": 0.295355994576,
+          "n_types_needed_if_constant": 98,
+          "pair": [
+            "llama3.1:8b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": -0.013229166667,
+          "r_diff": 0.212672628035,
+          "sensitivity_ok": false,
+          "six_classes": {
+            "llama3.1:8b": {
+              "A": {
+                "bot": 0,
+                "foil": 267,
+                "missing": 0,
+                "oov": 0,
+                "other": 943,
+                "target": 1190
+              },
+              "A_rot": {
+                "bot": 1,
+                "foil": 416,
+                "missing": 0,
+                "oov": 0,
+                "other": 800,
+                "target": 1183
+              },
+              "B": {
+                "bot": 0,
+                "foil": 635,
+                "missing": 0,
+                "oov": 0,
+                "other": 115,
+                "target": 1650
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 392,
+                "missing": 0,
+                "oov": 1,
+                "other": 106,
+                "target": 1901
+              }
+            },
+            "qwen3:1.7b": {
+              "A": {
+                "bot": 0,
+                "foil": 506,
+                "missing": 0,
+                "oov": 11,
+                "other": 747,
+                "target": 1136
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 767,
+                "missing": 0,
+                "oov": 2,
+                "other": 811,
+                "target": 820
+              },
+              "B": {
+                "bot": 0,
+                "foil": 1040,
+                "missing": 0,
+                "oov": 0,
+                "other": 126,
+                "target": 1234
+              },
+              "B_rot": {
+                "bot": 2,
+                "foil": 1076,
+                "missing": 0,
+                "oov": 5,
+                "other": 135,
+                "target": 1182
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.254583333333,
+          "item_type_diffs": [
+            0.331875,
+            0.35,
+            0.324375,
+            0.399375,
+            0.021875,
+            0.1
+          ],
+          "item_type_diffs_min": 0.021875,
+          "item_type_over_delta_min": 4,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.585446234783,
+          "lower_bound_item_type_if_constant": -1.584629133667,
+          "lower_bound_replicate": -0.025530567515,
+          "lower_bound_unit": 0.20585790532,
+          "n_types_needed_if_constant": 147,
+          "pair": [
+            "llama3.1:8b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": -0.091458333333,
+          "r_diff": 0.172031231225,
+          "sensitivity_ok": false,
+          "six_classes": {
+            "llama3.1:8b": {
+              "A": {
+                "bot": 0,
+                "foil": 267,
+                "missing": 0,
+                "oov": 0,
+                "other": 943,
+                "target": 1190
+              },
+              "A_rot": {
+                "bot": 1,
+                "foil": 416,
+                "missing": 0,
+                "oov": 0,
+                "other": 800,
+                "target": 1183
+              },
+              "B": {
+                "bot": 0,
+                "foil": 635,
+                "missing": 0,
+                "oov": 0,
+                "other": 115,
+                "target": 1650
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 392,
+                "missing": 0,
+                "oov": 1,
+                "other": 106,
+                "target": 1901
+              }
+            },
+            "qwen3:4b-q4_K_M": {
+              "A": {
+                "bot": 0,
+                "foil": 705,
+                "missing": 0,
+                "oov": 278,
+                "other": 101,
+                "target": 1316
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 916,
+                "missing": 0,
+                "oov": 154,
+                "other": 99,
+                "target": 1231
+              },
+              "B": {
+                "bot": 0,
+                "foil": 928,
+                "missing": 0,
+                "oov": 206,
+                "other": 94,
+                "target": 1172
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 822,
+                "missing": 0,
+                "oov": 112,
+                "other": 44,
+                "target": 1422
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.5721875,
+          "item_type_diffs": [
+            0.565,
+            0.726875,
+            0.439375,
+            0.045,
+            0.80375,
+            0.853125
+          ],
+          "item_type_diffs_min": 0.045,
+          "item_type_over_delta_min": 5,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.528955436063,
+          "lower_bound_item_type_if_constant": -1.52611565319,
+          "lower_bound_replicate": 0.25552905555,
+          "lower_bound_unit": 0.527994858522,
+          "n_types_needed_if_constant": 52,
+          "pair": [
+            "gemma2:9b",
+            "qwen3:1.7b"
+          ],
+          "q_diff": 0.1621875,
+          "r_diff": 0.284169995552,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "gemma2:9b": {
+              "A": {
+                "bot": 0,
+                "foil": 278,
+                "missing": 0,
+                "oov": 1,
+                "other": 107,
+                "target": 2014
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 230,
+                "missing": 0,
+                "oov": 15,
+                "other": 135,
+                "target": 2020
+              },
+              "B": {
+                "bot": 0,
+                "foil": 528,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1872
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 385,
+                "missing": 0,
+                "oov": 18,
+                "other": 6,
+                "target": 1991
+              }
+            },
+            "qwen3:1.7b": {
+              "A": {
+                "bot": 0,
+                "foil": 506,
+                "missing": 0,
+                "oov": 11,
+                "other": 747,
+                "target": 1136
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 767,
+                "missing": 0,
+                "oov": 2,
+                "other": 811,
+                "target": 820
+              },
+              "B": {
+                "bot": 0,
+                "foil": 1040,
+                "missing": 0,
+                "oov": 0,
+                "other": 126,
+                "target": 1234
+              },
+              "B_rot": {
+                "bot": 2,
+                "foil": 1076,
+                "missing": 0,
+                "oov": 5,
+                "other": 135,
+                "target": 1182
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.490208333333,
+          "item_type_diffs": [
+            0.6925,
+            0.62,
+            0.47625,
+            0.219375,
+            0.45,
+            0.483125
+          ],
+          "item_type_diffs_min": 0.219375,
+          "item_type_over_delta_min": 6,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.542039208831,
+          "lower_bound_item_type_if_constant": -1.541219001545,
+          "lower_bound_replicate": 0.18227060411,
+          "lower_bound_unit": 0.443397703216,
+          "n_types_needed_if_constant": 62,
+          "pair": [
+            "gemma2:9b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "q_diff": 0.083958333333,
+          "r_diff": 0.243528598743,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "gemma2:9b": {
+              "A": {
+                "bot": 0,
+                "foil": 278,
+                "missing": 0,
+                "oov": 1,
+                "other": 107,
+                "target": 2014
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 230,
+                "missing": 0,
+                "oov": 15,
+                "other": 135,
+                "target": 2020
+              },
+              "B": {
+                "bot": 0,
+                "foil": 528,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1872
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 385,
+                "missing": 0,
+                "oov": 18,
+                "other": 6,
+                "target": 1991
+              }
+            },
+            "qwen3:4b-q4_K_M": {
+              "A": {
+                "bot": 0,
+                "foil": 705,
+                "missing": 0,
+                "oov": 278,
+                "other": 101,
+                "target": 1316
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 916,
+                "missing": 0,
+                "oov": 154,
+                "other": 99,
+                "target": 1231
+              },
+              "B": {
+                "bot": 0,
+                "foil": 928,
+                "missing": 0,
+                "oov": 206,
+                "other": 94,
+                "target": 1172
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 822,
+                "missing": 0,
+                "oov": 112,
+                "other": 44,
+                "target": 1422
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.360833333333,
+          "item_type_diffs": [
+            0.483125,
+            0.430625,
+            0.354375,
+            0.0225,
+            0.481875,
+            0.3925
+          ],
+          "item_type_diffs_min": 0.0225,
+          "item_type_over_delta_min": 5,
+          "item_type_positive": 6,
+          "lower_bound_item_type": -1.566077249763,
+          "lower_bound_item_type_if_constant": -1.565054273029,
+          "lower_bound_replicate": 0.067873418321,
+          "lower_bound_unit": 0.309881740271,
+          "n_types_needed_if_constant": 89,
+          "pair": [
+            "gemma2:9b",
+            "qwen3:8b"
+          ],
+          "q_diff": 0.0275,
+          "r_diff": 0.181164141999,
+          "sensitivity_ok": true,
+          "six_classes": {
+            "gemma2:9b": {
+              "A": {
+                "bot": 0,
+                "foil": 278,
+                "missing": 0,
+                "oov": 1,
+                "other": 107,
+                "target": 2014
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 230,
+                "missing": 0,
+                "oov": 15,
+                "other": 135,
+                "target": 2020
+              },
+              "B": {
+                "bot": 0,
+                "foil": 528,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1872
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 385,
+                "missing": 0,
+                "oov": 18,
+                "other": 6,
+                "target": 1991
+              }
+            },
+            "qwen3:8b": {
+              "A": {
+                "bot": 0,
+                "foil": 744,
+                "missing": 0,
+                "oov": 41,
+                "other": 130,
+                "target": 1485
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 666,
+                "missing": 0,
+                "oov": 71,
+                "other": 116,
+                "target": 1547
+              },
+              "B": {
+                "bot": 0,
+                "foil": 868,
+                "missing": 0,
+                "oov": 46,
+                "other": 59,
+                "target": 1427
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 743,
+                "missing": 0,
+                "oov": 47,
+                "other": 36,
+                "target": 1574
+              }
+            }
+          }
+        },
+        {
+          "delta": 0.235625,
+          "item_type_diffs": [
+            0.360625,
+            0.27,
+            0.151875,
+            -0.18,
+            0.428125,
+            0.383125
+          ],
+          "item_type_diffs_min": -0.18,
+          "item_type_over_delta_min": 5,
+          "item_type_positive": 5,
+          "lower_bound_item_type": -1.589976068454,
+          "lower_bound_item_type_if_constant": -1.588121902918,
+          "lower_bound_replicate": -0.040483374331,
+          "lower_bound_unit": 0.186614032907,
+          "n_types_needed_if_constant": 167,
+          "pair": [
+            "gemma2:9b",
+            "llama3.1:8b"
+          ],
+          "q_diff": 0.175416666667,
+          "r_diff": 0.071497367517,
+          "sensitivity_ok": false,
+          "six_classes": {
+            "gemma2:9b": {
+              "A": {
+                "bot": 0,
+                "foil": 278,
+                "missing": 0,
+                "oov": 1,
+                "other": 107,
+                "target": 2014
+              },
+              "A_rot": {
+                "bot": 0,
+                "foil": 230,
+                "missing": 0,
+                "oov": 15,
+                "other": 135,
+                "target": 2020
+              },
+              "B": {
+                "bot": 0,
+                "foil": 528,
+                "missing": 0,
+                "oov": 0,
+                "other": 0,
+                "target": 1872
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 385,
+                "missing": 0,
+                "oov": 18,
+                "other": 6,
+                "target": 1991
+              }
+            },
+            "llama3.1:8b": {
+              "A": {
+                "bot": 0,
+                "foil": 267,
+                "missing": 0,
+                "oov": 0,
+                "other": 943,
+                "target": 1190
+              },
+              "A_rot": {
+                "bot": 1,
+                "foil": 416,
+                "missing": 0,
+                "oov": 0,
+                "other": 800,
+                "target": 1183
+              },
+              "B": {
+                "bot": 0,
+                "foil": 635,
+                "missing": 0,
+                "oov": 0,
+                "other": 115,
+                "target": 1650
+              },
+              "B_rot": {
+                "bot": 0,
+                "foil": 392,
+                "missing": 0,
+                "oov": 1,
+                "other": 106,
+                "target": 1901
+              }
+            }
+          }
+        }
+      ],
+      "named_over_delta_min": {
+        "item_type": 0,
+        "of": 12,
+        "replicate": 6,
+        "unit": 12
+      }
+    }
+  },
+  "experiment2_stage3": {
+    "K": 30,
+    "R": 204,
+    "level": 0.0016666666666666668,
+    "models": {
+      "gemma2:9b": {
+        "C_al": 0.340379901961,
+        "C_al_interval": [
+          0.304970822792,
+          0.375415920811
+        ],
+        "C_anti": -0.061887254902,
+        "C_anti_interval": [
+          -0.097765492999,
+          -0.026025101576
+        ],
+        "P": 0.201133578431,
+        "P_interval": [
+          0.168266639812,
+          0.23387036142
+        ],
+        "T": 0.139246323529,
+        "T_interval": [
+          0.125896941579,
+          0.153248076899
+        ]
+      },
+      "llama3.1:8b": {
+        "C_al": 0.040645424837,
+        "C_al_interval": [
+          0.011849154276,
+          0.069508988047
+        ],
+        "C_anti": 0.111519607843,
+        "C_anti_interval": [
+          0.079937316189,
+          0.143226169397
+        ],
+        "P": -0.035437091503,
+        "P_interval": [
+          -0.061083856606,
+          -0.009885366702
+        ],
+        "T": 0.07608251634,
+        "T_interval": [
+          0.059988216712,
+          0.092330955948
+        ]
+      },
+      "qwen3:1.7b": {
+        "C_al": -0.012969771242,
+        "C_al_interval": [
+          -0.036123062612,
+          0.0099373698
+        ],
+        "C_anti": 0.025837418301,
+        "C_anti_interval": [
+          0.002083562082,
+          0.049930679207
+        ],
+        "P": -0.019403594771,
+        "P_interval": [
+          -0.041451681125,
+          0.00231142956
+        ],
+        "T": 0.006433823529,
+        "T_interval": [
+          -0.002019981383,
+          0.015016381789
+        ]
+      },
+      "qwen3:14b": {
+        "C_al": 0.722732843137,
+        "C_al_interval": [
+          0.691417096053,
+          0.752202740001
+        ],
+        "C_anti": -0.127348856209,
+        "C_anti_interval": [
+          -0.174655062872,
+          -0.079546130912
+        ],
+        "P": 0.425040849673,
+        "P_interval": [
+          0.390371042964,
+          0.458837729148
+        ],
+        "T": 0.297691993464,
+        "T_interval": [
+          0.277625301848,
+          0.318429676009
+        ]
+      },
+      "qwen3:4b-q4_K_M": {
+        "C_al": 0.412581699346,
+        "C_al_interval": [
+          0.377886709691,
+          0.446770436581
+        ],
+        "C_anti": 0.029105392157,
+        "C_anti_interval": [
+          -0.00588539995,
+          0.064213260156
+        ],
+        "P": 0.191738153595,
+        "P_interval": [
+          0.160762800414,
+          0.222416769827
+        ],
+        "T": 0.220843545752,
+        "T_interval": [
+          0.205132271286,
+          0.237149066215
+        ]
+      },
+      "qwen3:8b": {
+        "C_al": 0.376633986928,
+        "C_al_interval": [
+          0.341477014363,
+          0.411355089633
+        ],
+        "C_anti": -0.133986928105,
+        "C_anti_interval": [
+          -0.170527850306,
+          -0.097237083529
+        ],
+        "P": 0.255310457516,
+        "P_interval": [
+          0.221841424579,
+          0.288507160802
+        ],
+        "T": 0.121323529412,
+        "T_interval": [
+          0.108611127778,
+          0.134687300764
+        ]
+      }
+    },
+    "n_item_types": 12,
+    "n_units": 2448,
+    "named": [
+      {
+        "delta": 0.211141748366,
+        "diff_C_al": 0.425551470588,
+        "diff_C_anti": 0.003267973856,
+        "diff_T": 0.214409722223,
+        "item_type_diffs": [
+          0.064950980392,
+          0.455882352941,
+          0.1875,
+          0.188725490196,
+          0.330269607843,
+          -0.045955882353,
+          -0.027573529412,
+          0.332107843137,
+          0.414215686275,
+          0.03737745098,
+          0.332720588235,
+          0.263480392157
+        ],
+        "item_type_diffs_min": -0.045955882353,
+        "item_type_over_delta_min": 8,
+        "item_type_positive": 10,
+        "lower_bound_item_type": -0.945247167751,
+        "lower_bound_item_type_if_constant": -0.942395821881,
+        "lower_bound_replicate": 0.110784775272,
+        "lower_bound_unit": 0.163916495208,
+        "n_types_needed_if_constant": 174,
+        "pair": [
+          "qwen3:4b-q4_K_M",
+          "qwen3:1.7b"
+        ]
+      },
+      {
+        "delta": 0.227175245098,
+        "diff_C_al": 0.371936274509,
+        "diff_C_anti": -0.082414215686,
+        "diff_T": 0.144761029412,
+        "item_type_diffs": [
+          0.203431372549,
+          0.484068627451,
+          0.129901960784,
+          0.185049019608,
+          0.370710784314,
+          0.038602941176,
+          0.055759803922,
+          0.308210784314,
+          0.3125,
+          -0.004901960784,
+          0.370710784314,
+          0.272058823529
+        ],
+        "item_type_diffs_min": -0.004901960784,
+        "item_type_over_delta_min": 9,
+        "item_type_positive": 11,
+        "lower_bound_item_type": -0.936929814278,
+        "lower_bound_item_type_if_constant": -0.934726891046,
+        "lower_bound_replicate": 0.125971589338,
+        "lower_bound_unit": 0.179904636159,
+        "n_types_needed_if_constant": 153,
+        "pair": [
+          "qwen3:4b-q4_K_M",
+          "llama3.1:8b"
+        ]
+      },
+      {
+        "delta": 0.274714052288,
+        "diff_C_al": 0.38960375817,
+        "diff_C_anti": -0.159824346406,
+        "diff_T": 0.114889705883,
+        "item_type_diffs": [
+          0.040441176471,
+          0.414828431373,
+          0.504901960784,
+          0.211397058824,
+          0.398284313725,
+          0.022058823529,
+          0.098039215686,
+          0.345588235294,
+          0.604779411765,
+          0.0625,
+          0.337009803922,
+          0.256740196078
+        ],
+        "item_type_diffs_min": 0.022058823529,
+        "item_type_over_delta_min": 8,
+        "item_type_positive": 12,
+        "lower_bound_item_type": -0.915410431707,
+        "lower_bound_item_type_if_constant": -0.911988755355,
+        "lower_bound_replicate": 0.171758104164,
+        "lower_bound_unit": 0.224641952111,
+        "n_types_needed_if_constant": 113,
+        "pair": [
+          "qwen3:8b",
+          "qwen3:1.7b"
+        ]
+      },
+      {
+        "delta": 0.29074754902,
+        "diff_C_al": 0.335988562091,
+        "diff_C_anti": -0.245506535948,
+        "diff_T": 0.045241013072,
+        "item_type_diffs": [
+          0.178921568627,
+          0.443014705882,
+          0.447303921569,
+          0.207720588235,
+          0.438725490196,
+          0.106617647059,
+          0.18137254902,
+          0.321691176471,
+          0.50306372549,
+          0.020220588235,
+          0.375,
+          0.265318627451
+        ],
+        "item_type_diffs_min": 0.020220588235,
+        "item_type_over_delta_min": 11,
+        "item_type_positive": 12,
+        "lower_bound_item_type": -0.90654762291,
+        "lower_bound_item_type_if_constant": -0.90431982452,
+        "lower_bound_replicate": 0.186398538505,
+        "lower_bound_unit": 0.238552455432,
+        "n_types_needed_if_constant": 104,
+        "pair": [
+          "qwen3:8b",
+          "llama3.1:8b"
+        ]
+      },
+      {
+        "delta": 0.444444444444,
+        "diff_C_al": 0.735702614379,
+        "diff_C_anti": -0.15318627451,
+        "diff_T": 0.291258169935,
+        "item_type_diffs": [
+          0.322303921569,
+          0.386642156863,
+          0.577818627451,
+          0.470588235294,
+          0.507352941176,
+          0.388480392157,
+          0.391544117647,
+          0.463235294118,
+          0.458946078431,
+          0.433210784314,
+          0.490196078431,
+          0.443014705882
+        ],
+        "item_type_diffs_min": 0.322303921569,
+        "item_type_over_delta_min": 12,
+        "item_type_positive": 12,
+        "lower_bound_item_type": -0.831194275236,
+        "lower_bound_item_type_if_constant": -0.830805551234,
+        "lower_bound_replicate": 0.333990918307,
+        "lower_bound_unit": 0.392120357849,
+        "n_types_needed_if_constant": 59,
+        "pair": [
+          "qwen3:14b",
+          "qwen3:1.7b"
+        ]
+      },
+      {
+        "delta": 0.233302696078,
+        "diff_C_al": 0.310151143791,
+        "diff_C_anti": -0.156454248366,
+        "diff_T": 0.076848447712,
+        "item_type_diffs": [
+          0.257352941176,
+          -0.069240196078,
+          0.390318627451,
+          0.281862745098,
+          0.177083333333,
+          0.43443627451,
+          0.419117647059,
+          0.13112745098,
+          0.044730392157,
+          0.395833333333,
+          0.157475490196,
+          0.179534313725
+        ],
+        "item_type_diffs_min": -0.069240196078,
+        "item_type_over_delta_min": 10,
+        "item_type_positive": 11,
+        "lower_bound_item_type": -0.934239275893,
+        "lower_bound_item_type_if_constant": -0.931796089453,
+        "lower_bound_replicate": 0.13261936806,
+        "lower_bound_unit": 0.185856068726,
+        "n_types_needed_if_constant": 146,
+        "pair": [
+          "qwen3:14b",
+          "qwen3:4b-q4_K_M"
+        ]
+      },
+      {
+        "delta": 0.169730392157,
+        "diff_C_al": 0.346098856209,
+        "diff_C_anti": 0.006638071896,
+        "diff_T": 0.176368464052,
+        "item_type_diffs": [
+          0.281862745098,
+          -0.02818627451,
+          0.072916666667,
+          0.259191176471,
+          0.109068627451,
+          0.366421568627,
+          0.293504901961,
+          0.117647058824,
+          -0.145833333333,
+          0.370710784314,
+          0.15318627451,
+          0.186274509804
+        ],
+        "item_type_diffs_min": -0.145833333333,
+        "item_type_over_delta_min": 9,
+        "item_type_positive": 10,
+        "lower_bound_item_type": -0.964666881544,
+        "lower_bound_item_type_if_constant": -0.962203155979,
+        "lower_bound_replicate": 0.071525383279,
+        "lower_bound_unit": 0.12013749299,
+        "n_types_needed_if_constant": 275,
+        "pair": [
+          "qwen3:14b",
+          "qwen3:8b"
+        ]
+      },
+      {
+        "delta": 0.460477941176,
+        "diff_C_al": 0.6820874183,
+        "diff_C_anti": -0.238868464052,
+        "diff_T": 0.221609477124,
+        "item_type_diffs": [
+          0.460784313725,
+          0.414828431373,
+          0.520220588235,
+          0.466911764706,
+          0.547794117647,
+          0.473039215686,
+          0.47487745098,
+          0.439338235294,
+          0.357230392157,
+          0.390931372549,
+          0.52818627451,
+          0.451593137255
+        ],
+        "item_type_diffs_min": 0.357230392157,
+        "item_type_over_delta_min": 12,
+        "item_type_positive": 12,
+        "lower_bound_item_type": -0.823405875308,
+        "lower_bound_item_type_if_constant": -0.823136620399,
+        "lower_bound_replicate": 0.350361874992,
+        "lower_bound_unit": 0.411861834279,
+        "n_types_needed_if_constant": 57,
+        "pair": [
+          "qwen3:14b",
+          "llama3.1:8b"
+        ]
+      },
+      {
+        "delta": 0.223907271242,
+        "diff_C_al": 0.382352941176,
+        "diff_C_anti": -0.065461601307,
+        "diff_T": 0.158445669935,
+        "item_type_diffs": [
+          0.138480392157,
+          0.198529411765,
+          0.19056372549,
+          0.124387254902,
+          0.380514705882,
+          0.324754901961,
+          0.28431372549,
+          0.224264705882,
+          0.049632352941,
+          0.197303921569,
+          0.241421568627,
+          0.332720588235
+        ],
+        "item_type_diffs_min": 0.049632352941,
+        "item_type_over_delta_min": 11,
+        "item_type_positive": 12,
+        "lower_bound_item_type": -0.937163404298,
+        "lower_bound_item_type_if_constant": -0.936289985229,
+        "lower_bound_replicate": 0.123652791552,
+        "lower_bound_unit": 0.178222834295,
+        "n_types_needed_if_constant": 157,
+        "pair": [
+          "qwen3:14b",
+          "gemma2:9b"
+        ]
+      },
+      {
+        "delta": 0.220537173203,
+        "diff_C_al": 0.353349673203,
+        "diff_C_anti": -0.087724673203,
+        "diff_T": 0.1328125,
+        "item_type_diffs": [
+          0.183823529412,
+          0.188112745098,
+          0.387254901961,
+          0.346200980392,
+          0.126838235294,
+          0.063725490196,
+          0.107230392157,
+          0.238970588235,
+          0.40931372549,
+          0.235906862745,
+          0.248774509804,
+          0.110294117647
+        ],
+        "item_type_diffs_min": 0.063725490196,
+        "item_type_over_delta_min": 11,
+        "item_type_positive": 12,
+        "lower_bound_item_type": -0.939115283634,
+        "lower_bound_item_type_if_constant": -0.937901926105,
+        "lower_bound_replicate": 0.11928158206,
+        "lower_bound_unit": 0.170594204461,
+        "n_types_needed_if_constant": 161,
+        "pair": [
+          "gemma2:9b",
+          "qwen3:1.7b"
+        ]
+      },
+      {
+        "delta": 0.236570669935,
+        "diff_C_al": 0.299734477124,
+        "diff_C_anti": -0.173406862745,
+        "diff_T": 0.063163807189,
+        "item_type_diffs": [
+          0.322303921569,
+          0.216299019608,
+          0.329656862745,
+          0.342524509804,
+          0.167279411765,
+          0.148284313725,
+          0.19056372549,
+          0.215073529412,
+          0.307598039216,
+          0.19362745098,
+          0.286764705882,
+          0.11887254902
+        ],
+        "item_type_diffs_min": 0.11887254902,
+        "item_type_over_delta_min": 12,
+        "item_type_positive": 12,
+        "lower_bound_item_type": -0.930801775039,
+        "lower_bound_item_type_if_constant": -0.93023299527,
+        "lower_bound_replicate": 0.135286606947,
+        "lower_bound_unit": 0.187775288863,
+        "n_types_needed_if_constant": 143,
+        "pair": [
+          "gemma2:9b",
+          "llama3.1:8b"
+        ]
+      }
+    ],
+    "named_diff_C_anti_negative": 9,
+    "named_over_delta_min": {
+      "item_type": 0,
+      "of": 11,
+      "replicate": 10,
+      "unit": 11
+    }
+  },
+  "inputs": {
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/O_time/gemma2_9b/attempt-1/records.jsonl": "470106fa92edd0343779126ea29ecde19e3fc9b2d674700b2ca8282fb4fc6ffd",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/O_time/llama3.1_8b/attempt-1/records.jsonl": "94af24798918c3237c17a0702c45a346f28788b2d86d07f65a842c7cda11985c",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/O_time/qwen3_1.7b/attempt-1/records.jsonl": "1d440bf298a676096519cb8b6eb1bd734a2813476770fa5c038c2bf5b6fa3441",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/O_time/qwen3_14b/attempt-1/records.jsonl": "1ffa8d645cb78ef8e8e19d8fbab8af43848c3aa81f17debc6c514aee33aa6b35",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/O_time/qwen3_4b-q4_K_M/attempt-1/records.jsonl": "3b012999b87131f346fb228125e348c86eed65d51e44b54c9a30524381bda1b8",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/O_time/qwen3_8b/attempt-1/records.jsonl": "7f2f98f8fd1b972d117ba69e438a13b8632f79881f09a1986b9bc532cc570509",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/segments.json": "a370013bc525f78e16251d435e40417f5dce767c41b197a2414b354550326081",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v2/gemma2_9b/attempt-1/records.jsonl": "607b7b5fa0c5d080b784c6fe7d1eb07300d23606cb2a9c65dc053b26ad7756e5",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v2/llama3.1_8b/attempt-1/records.jsonl": "1837aaa64d77ac3d40bbc62a42b955c4006234a785c4829928fabb2dda9a65cd",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v2/qwen3_1.7b/attempt-1/records.jsonl": "dbf3805802aa0a16d6e1e8527fdfe71b8337c3e2a7133169b9d8407ead9e91a4",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v2/qwen3_14b/attempt-1/records.jsonl": "f3e8056b050647a0c9d467f286fcc99fd52287c7924610df9f9d0e86f23d49fe",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v2/qwen3_4b-q4_K_M/attempt-1/records.jsonl": "eac61c1f1b60267e40d10194f6430e7324d3496eca59f944d368bed4f6d28099",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v2/qwen3_8b/attempt-1/records.jsonl": "f6ff4131a2050c3f94fd98bf2d7ed3271ab57e3fe3f2a7dc5d7e51511eb232a4",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v3/gemma2_9b/attempt-1/records.jsonl": "134582a0361e994a4bd9b28dd9d24acea719505f3c02cb408e139dd0da2953aa",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v3/llama3.1_8b/attempt-1/records.jsonl": "b4e3aaf70a1fc58c374c54506cf3e8ecaaf6be6f5d771b3ff09fa45f7428b947",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v3/qwen3_1.7b/attempt-1/records.jsonl": "8d58a527a8eb4ad461f9b1f200704087fad113d0e3a5db8bc80f98fccc06273d",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v3/qwen3_14b/attempt-1/records.jsonl": "989d6e13e650d6214908a5c45ba8c3323fa9a1b07c5fdd4e00516287ed84935a",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v3/qwen3_4b-q4_K_M/attempt-1/records.jsonl": "9eda39fc8835915f0c745860201b413bd25a8d5fcb2d947d6659d845d5456a26",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v3/qwen3_8b/attempt-1/records.jsonl": "27af81b30565cb8fadc5699746cdde0f5daecbade0513c13cb0a9ab80ebd42fd",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/verdict.json": "fed772f7260815867a4a8086b63f3f180d05674dce193d7ad30d93261e9eca5a",
+    "experiments/20261126-benchmark-stage2-discriminability/results/models.json": "d4215ee25ca65b35b4e6b10f89afeb2c2fddce3b44d49497ccdc6fa1a9c6e236",
+    "experiments/20261130-benchmark-stage3-main/results/main/O_time/gemma2_9b/attempt-1/records.jsonl": "66456f150f4002422ab30d2fba932e24a8fe64f7263260490b66eb814e9ddbf8",
+    "experiments/20261130-benchmark-stage3-main/results/main/O_time/llama3.1_8b/attempt-1/records.jsonl": "b639afd461cde30c3ba23eb63e8e09d21a0c3e8467be0a743cbf1a0ca157749c",
+    "experiments/20261130-benchmark-stage3-main/results/main/O_time/qwen3_1.7b/attempt-1/records.jsonl": "522244f43a5fb5c5132f7c953c8043136316dc6885128242a72748aee77b9e85",
+    "experiments/20261130-benchmark-stage3-main/results/main/O_time/qwen3_14b/attempt-1/records.jsonl": "4d0da0a7258847cfa3340497df8a885cc9db8fd8b4875f0993584a508e4d1ce9",
+    "experiments/20261130-benchmark-stage3-main/results/main/O_time/qwen3_4b-q4_K_M/attempt-1/records.jsonl": "c55b4f56f56b823957617ab314d355008ad03a1e9e7feb018e7ca038558f242f",
+    "experiments/20261130-benchmark-stage3-main/results/main/O_time/qwen3_8b/attempt-1/records.jsonl": "ddb3f95aa82b85dd2fe1a57aca134b36eb4b9618092175bd1d6c14db5ff24f33",
+    "experiments/20261130-benchmark-stage3-main/results/main/segments.json": "6d275d8284e7fc366ca194d57bcee66ea98d0c0d585dc9a01de54f47bb374983",
+    "experiments/20261130-benchmark-stage3-main/results/verdict.json": "1725664cdc567104ed3eb03aefe57e5e466419665e60d3e6b171f5befb1eb228"
+  },
+  "note": "記述 (感度分析)。段 2・段 3-2 の判定は変えない。",
+  "schema": "benchmark_stage3_3_sensitivity/1"
+}

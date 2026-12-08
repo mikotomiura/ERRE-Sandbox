@@ -149,3 +149,83 @@ baseline の得点・対の正答率・事前に決めた閾値。
 
 ## 6. 次に読むべき論文は?
 [98] の pure-order 対照 (本研究の揃え・逆揃えに近い)。
+
+---
+
+> **追記 (2026-12-08、外枠 r3 の §2 の追加、round-2 の X22)**: [101]〜[112] を append。書誌と照合は `docs/references.md` の備考 ([101]〜[112])。
+> (G) の [109] は外枠の実験 2 に最も近い先例で、(A)・(B)・(E) の「新しさの上限」を狭める (下の (G) の 5)。
+
+# (F) 測定の妥当性 — [101] [102] [103] [104]
+
+## 1. それはどんなもの?
+測りたい概念 (構成概念) と、それを測る手順 (操作化) を分けて論じる測定論。[101] は背景概念・体系化した概念・測定器・測定の 4 水準を立て、
+[104] はそれを生成 AI の評価に当てる ("These levels are linked by four processes: systematization, operationalization, application, and interrogation.")。
+[102] は測定モデルを公平性の議論に持ち込み、construct reliability と construct validity を道具として示す。[103] は LLM benchmark 445 本をレビューし、
+構成概念妥当性の実践を推奨としてまとめる ("a systematic review of 445 articles from leading ML and NLP conferences")。
+
+## 2. 先行研究と比べてどこがすごい?
+benchmark の得点を「能力」と読む前に、何を測っているかを体系化した概念として書き出すことを求める。
+
+## 3. 技術・手法の肝は?
+体系化 (何を測るかを明示の定義に絞る) と操作化 (測定器を作る) を分け、それぞれの妥当性を別に問う。
+
+## 4. どうやって有効だと検証した?
+[103] は文献の体系的なレビュー。[101] [102] [104] は概念の枠組み (実験ではない)。
+
+## 5. 議論はある?
+本研究の §1 の「測る概念 (体系化)」と「含まないもの」は、この枠組みの体系化の段に当たる。対の設計は、位置・label の傾向という操作化の側の
+ずれの一部を設計で 0 にするが、構成概念妥当性の全体 (収束・弁別の証拠) は示していない。
+
+## 6. 次に読むべき論文は?
+[103] の推奨の checklist。
+
+# (G) 時間・日付の推論の評価 — [105] [106] [107] [108] [109] [110]
+
+## 1. それはどんなもの?
+LLM の時間の推論を測る benchmark。[106] は 10 課題の多肢選択、[107] は 3 水準の階層、[108] は time-time / time-event / event-event の 3 水準。
+[105] は合成の時間推論で事実の並び順を要因にし、並び順で性能が大きく動くと報告する
+("our observations reveal a significant impact of fact order on LLM performance"、"performance is consistently lowest when facts are presented in a shuffled order")。
+[110] は既知の事実の年代順の整列を問う。[109] は文章と数値の証拠の衝突で、新しい方の源が常に正解の条件 (明示の timestamp つき) を、提示順 (正解の源が先 / 後) と交差させる。
+
+## 2. 先行研究と比べてどこがすごい?
+[105] [109] は合成で要因を統制し、並び・提示順を独立の条件として操作する。
+
+## 3. 技術・手法の肝は?
+[109]: 潜在の軌跡から 2 つの証拠を作り、片方だけを正解に揃え、新しさ・信頼度・出所・様式を別々に振る。提示順は全条件で 2 通り。
+
+## 4. どうやって有効だと検証した?
+[109] は Qwen3 1.7B〜14B・gemma-2-9b・Llama-3-8B・Mistral-7B を含む open-weight の instruction モデルで、条件ごとの正答率を比べる
+("performance is generally higher when the most recent source is presented later in the prompt"、"Gemma exhibits the most consistent behaviour, maintaining high accuracy regardless of evidence order")。
+
+## 5. 議論はある?
+- [109] は本研究の実験 2 (揃え・逆揃え) に最も近い: 新しさと提示の位置を交差させ、≲14B の同じ族のモデルで、新しい方が後ろのとき正答が高いと報告する。
+  したがって「新しさと位置を交差させると ≲14B のモデルの結果が動く」こと自体は既知である。
+- 本研究との違い: [109] は条件ごとの正答率の記述で、(1) 属性だけを入れ替えた対で位置・label の方策を 0 にする設計、(2) 方策の列挙、
+  (3) モデル対の符号付きの差の事前登録の判定、は持たない (本文で確かめた範囲)。新しさの源は常に正解で、新しさに従う方策と正答が区別されない。
+- [105] の並び順の効果は事実の並べ方 (乱順・時刻順など) で、本研究の揃え・逆揃え (新しい日の記録の位置) とは操作が違う。
+
+## 6. 次に読むべき論文は?
+[109] の付録の表 (モデルごと・提示順ごとの正答率)。
+
+# (H) 評価の手順と報告の標準化 — [111] [112] [67]
+
+## 1. それはどんなもの?
+評価の手順を揃え、報告の仕方を標準化する研究。[112] (HELM) は LM の適用の仕方を揃えて同じ scenario で比べる
+("the strategy for adapting an LM to a scenario should be controlled for")。[111] は単一の指示 template による評価の脆さを測り、複数 prompt の評価を求める
+("analyze the brittleness introduced by single-prompt evaluations")。[67] は lm-evaluation-harness の経験から再現可能な評価の手順を述べる。
+
+## 2. 先行研究と比べてどこがすごい?
+[111] は 20 の LLM・650 万 instance で単一 template の評価が順位を変えることを示す。
+
+## 3. 技術・手法の肝は?
+template の言い換えの集合を作り、モデルの順位の安定性を測る ([111])。
+
+## 4. どうやって有効だと検証した?
+大規模な再評価 ([111] [112])。
+
+## 5. 議論はある?
+本研究の報告の推奨 (両順を測り C_al・C_anti・T と並び別の q・r を併記) は、[111] の「単一の template で比べない」を、template でなく記録の並びに当てたもの。
+推奨の根拠は 1 課題 (O_time) の観測で、[111] のような多課題の検証はしていない。
+
+## 6. 次に読むべき論文は?
+[67] の報告の checklist。
