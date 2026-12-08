@@ -207,12 +207,13 @@ LLM の時間の推論を測る benchmark。[106] は 10 課題の多肢選択�
 ## 6. 次に読むべき論文は?
 [109] の付録の表 (モデルごと・提示順ごとの正答率)。
 
-# (H) 評価の手順と報告の標準化 — [111] [112] [67]
+# (H) 評価の手順と報告の標準化 — [111] [112] [67] [113]
 
 ## 1. それはどんなもの?
 評価の手順を揃え、報告の仕方を標準化する研究。[112] (HELM) は LM の適用の仕方を揃えて同じ scenario で比べる
 ("the strategy for adapting an LM to a scenario should be controlled for")。[111] は単一の指示 template による評価の脆さを測り、複数 prompt の評価を求める
 ("analyze the brittleness introduced by single-prompt evaluations")。[67] は lm-evaluation-harness の経験から再現可能な評価の手順を述べる。
+[113] (BetterBench) は benchmark の設計と報告の基準を挙げる ("How benchmark score should or shouldn't be interpreted or used is described"・"Metric floors and ceilings are included")。
 
 ## 2. 先行研究と比べてどこがすごい?
 [111] は 20 の LLM・650 万 instance で単一 template の評価が順位を変えることを示す。

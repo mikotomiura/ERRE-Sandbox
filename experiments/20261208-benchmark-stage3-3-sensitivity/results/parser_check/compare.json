@@ -1,0 +1,32 @@
+{
+  "agree": 102,
+  "disagree": {
+    "stage2/v2/qwen3:1.7b/4400": {
+      "main": "talk_peer",
+      "parser": null
+    },
+    "stage2/v2/qwen3:1.7b/4845": {
+      "main": "sit_quiet",
+      "parser": null
+    },
+    "stage2/v2/qwen3:1.7b/4864": {
+      "main": "sit_quiet",
+      "parser": null
+    },
+    "stage2/v2/qwen3:1.7b/6736": {
+      "main": "sit_quiet",
+      "parser": null
+    },
+    "stage2/v2/qwen3:1.7b/7725": {
+      "main": "sit_quiet",
+      "parser": null
+    },
+    "stage2/v3/llama3.1:8b/4798": {
+      "main": "read_book",
+      "parser": null
+    }
+  },
+  "n": 108,
+  "n_bot_in_sample": 8,
+  "reader": "main (LLM)。人の読みではない"
+}

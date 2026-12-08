@@ -123,6 +123,7 @@
 | [110] | arXiv:2511.14214 | Wongchamcharoen, P. K. & Glasserman, P. — *Do Large Language Models (LLMs) Understand Chronology?* | arXiv:2511.14214 (v2), 2025 | docs/literature/20261208-paper04-related-work.md (論文04 §2.7、既知の事実の年代順の整列) | active |
 | [111] | arXiv:2401.00595 | Mizrahi, M., Kaplan, G., Malkin, D., Dror, R., Shahaf, D. & Stanovsky, G. — *State of What Art? A Call for Multi-Prompt LLM Evaluation* | arXiv:2401.00595 (v3), 2023 (TACL, 12, 933–949, 2024) | docs/literature/20261208-paper04-related-work.md (論文04 §2.8、単一の指示 template の評価の脆さ・複数 prompt の評価) | active |
 | [112] | arXiv:2211.09110 | Liang, P., Bommasani, R., Lee, T., Tsipras, D. et al. (50 名) — *Holistic Evaluation of Language Models* | arXiv:2211.09110 (v2), 2022 (TMLR 2023) | docs/literature/20261208-paper04-related-work.md (論文04 §2.8、LM の適用の仕方を揃えて同じ scenario で比べる標準化 (HELM)) | active |
+| [113] | arXiv:2411.12990 | Reuel, A., Hardy, A., Smith, C., Lamparth, M., Hardy, M. & Kochenderfer, M. J. — *BetterBench: Assessing AI Benchmarks, Uncovering Issues, and Establishing Best Practices* | arXiv:2411.12990 (v1), 2024 (NeurIPS 2024 Datasets and Benchmarks, DOI:10.52202/079017-0685) | docs/literature/20261208-paper04-related-work.md (論文04 §2.8、benchmark の設計と報告の基準: 得点の読み方と用途・床と天井と人間とランダムの水準・関連 benchmark との違い) | active |
 
 ## 追加・撤回ルール
 
@@ -305,3 +306,5 @@
   - [101] は本文を読んでいない (無料の版を確かめていない)。引くのは [104] が述べる 4 水準の枠組みの出典としてだけ。
   - 本文の照合: 外枠 §2 で特徴を述べる箇所の文 17 個を、arXiv の PDF のテキストへの文字列照合で確かめた (17 件すべて一致)。
     照合の表は `.steering/20261208-paper04-outline-r3/refs-verification.md` (ローカル)。
+  - [113] (2026-12-08 追加、外枠 r4 の §2.8): arXiv の PDF (v1) の表紙で題・著者の並び (6 名) を確かめ、OpenAlex (DOI 10.52202/079017-0685、2024・Anka Reuel・is_oa true) で venue を確かめた。
+    登録の時点で全 branch の最大は [112]。引く箇所 ("How benchmark score should or shouldn't be interpreted or used is described"・"Metric floors and ceilings are included") は本文で照合した。
