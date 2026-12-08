@@ -25,7 +25,11 @@ param(
     [switch]$Verify,
 
     # 移送先の root (move-out.ps1 の -Destination と同じ既定)
-    [string]$MovedRoot = 'C:\ERRE-Papers'
+    [string]$MovedRoot = 'C:\ERRE-Papers',
+
+    # 対象の論文番号だけを回す (例: -Only 04)。空 = 全部。
+    # 対象外の論文には写しも runner の生成もしない (04 だけを回して 01 の repo に差分を作らない)。
+    [string[]]$Only = @()
 )
 
 $ErrorActionPreference = 'Stop'
@@ -37,6 +41,14 @@ $MovedMap = @{
     '01-scorer-circularity'    = 'anchor-recognition-not-novelty'
     '02-collapsed-decision-space'          = 'collapsed-decision-space'
     '03-two-plane-determinism' = 'erre-paper-03-two-plane-determinism'
+    '04-score-gap'             = 'what-a-score-gap-licenses'
+}
+
+# -Only が空なら全部、そうでなければ先頭の番号 ("04-score-gap" の "04") が一覧にあるときだけ真
+function Test-Wanted {
+    param([string]$Top)
+    if ($Only.Count -eq 0) { return $true }
+    return $Only -contains $Top.Split('-')[0]
 }
 
 # 相対パス "01-scorer-circularity/data/raw/x.json" を実在する宛先へ解決する。
@@ -66,6 +78,8 @@ function Copy-Artifact {
     param([string]$From, [string]$To, [string]$Note)
 
     $src = Join-Path $RepoRoot $From
+
+    if (-not (Test-Wanted $To.Split('/')[0])) { return }
 
     if (-not (Test-Path $src)) {
         Write-Host "  [SKIP] $From (存在しない)" -ForegroundColor Yellow
@@ -190,6 +204,7 @@ foreach ($p in @('01-scorer-circularity', '02-collapsed-decision-space')) {
 Write-Host "`n=== apparatus 閉包 (01 / 02) ===" -ForegroundColor Cyan
 foreach ($pair in @(@('01', '01-scorer-circularity'), @('02', '02-collapsed-decision-space'))) {
     $num = $pair[0]; $paperDir = $pair[1]
+    if (-not (Test-Wanted $num)) { continue }
     $listing = & python (Join-Path $PaperRoot '_closure.py') $num
     if ($LASTEXITCODE -ne 0) {
         Write-Host "  [SKIP] paper $num の閉包計算に失敗" -ForegroundColor Yellow
@@ -205,7 +220,7 @@ foreach ($pair in @(@('01', '01-scorer-circularity'), @('02', '02-collapsed-deci
 }
 
 # --- paper repo 基準の runner を生成する (コピーではないので data-hashes には載せない) ---
-if (-not $Verify) {
+if (-not $Verify -and (Test-Wanted '01')) {
     $runner = @'
 #!/usr/bin/env bash
 # M13-ES4 scorer offline diagnostic — このリポジトリ単体で動く 1 コマンド再現 (CPU only)。
@@ -313,6 +328,35 @@ exit "${PIPESTATUS[0]}"
     }
 }
 
+# --- 04 score gap (論文04: 判別性 gate 段 2・段 3-2 と見た後の感度) ---
+# 本文の数値の一次。生の records (results/main/<battery>/) は大きいので写さない (公開の段で DOI を決める)。
+Write-Host "`n=== 04 score gap ===" -ForegroundColor Cyan
+Copy-Artifact 'experiments/20261126-benchmark-stage2-discriminability/results/main/verdict.json' '04-score-gap/data/raw/exp1-verdict.json' '実験 1 (段 2 本走) の verdict。H1〜H3'
+Copy-Artifact 'experiments/20261126-benchmark-stage2-discriminability/results/models.json'       '04-score-gap/data/raw/exp1-models.json' '実験 1 のモデルの来歴'
+Copy-Artifact 'experiments/20261126-benchmark-stage2-discriminability/results/sketch.json'      '04-score-gap/data/raw/exp1-sketch.json' '実験 1 の事前の模擬 (見取り図)'
+Copy-Artifact 'experiments/20261130-benchmark-stage3-main/results/verdict.json'                 '04-score-gap/data/raw/exp2-verdict.json' '実験 2 (段 3-2 本走) の verdict。H4・H5'
+Copy-Artifact 'experiments/20261130-benchmark-stage3-main/results/sketch.json'                  '04-score-gap/data/raw/exp2-sketch.json' '実験 2 の事前の模擬 (見取り図、1,056 セル)'
+Copy-Artifact 'experiments/20261130-benchmark-stage3-main/results/pilot/gate.json'              '04-score-gap/data/raw/exp2-pilot-gate.json' '実験 2 の null pilot の gate (注入模型の反復数)'
+Copy-Artifact 'experiments/20261208-benchmark-stage3-3-sensitivity/results/sensitivity.json'     '04-score-gap/data/raw/sensitivity.json' '解析単位の感度と q/r の寄与 (見た後)'
+Copy-Artifact 'experiments/20261208-benchmark-stage3-3-sensitivity/results/followup.json'        '04-score-gap/data/raw/followup.json' 'replicate 内の相関と SD (見た後)'
+foreach ($f in @('blind.json', 'compare.json', 'key.json', 'main_reading.json', 'shapes.json')) {
+    Copy-Artifact "experiments/20261208-benchmark-stage3-3-sensitivity/results/parser_check/$f" "04-score-gap/data/raw/parser_check/$f" 'parser の照合 (main の読み、見た後)'
+}
+# 各 segment の meta.json (decode の設定・Ollama の版・model digest)。chat template の全文を含むので、
+# 公開の前に template の再配布の条件を確かめる (外枠の「確認待ち」)。
+foreach ($pair in @(@('exp1', 'experiments/20261126-benchmark-stage2-discriminability/results/main'),
+                    @('exp2', 'experiments/20261130-benchmark-stage3-main/results/main'))) {
+    $base = Join-Path $RepoRoot $pair[1]
+    if (-not (Test-Path $base)) { continue }
+    foreach ($m in Get-ChildItem -Path $base -Recurse -Filter 'meta.json' | Sort-Object FullName) {
+        $rel = $m.FullName.Substring($base.Length + 1).Replace('\', '/')
+        Copy-Artifact "$($pair[1])/$rel" "04-score-gap/data/raw/meta/$($pair[0])/$rel" 'segment の meta (decode・版・digest)'
+    }
+}
+foreach ($f in @('LICENSE', 'LICENSE-MIT')) {
+    Copy-Artifact $f "04-score-gap/$f" 'コードの license (Apache-2.0 OR MIT)'
+}
+
 # --- Verify モードは集計だけ出して終わる (何も書かない) ---
 if ($Verify) {
     $total = $script:VerifyOk + $script:VerifyDrift + $script:VerifyMissing
@@ -340,7 +384,9 @@ if (-not $WhatIfPreference -and $script:HashRows.Count -gt 0) {
         '| 移送先 | 元のパス | SHA-256 | サイズ | 備考 |',
         '|---|---|---|---|---|'
     ) + $script:HashRows
-    $outPath = Join-Path $PaperRoot 'data-hashes.md'
+    # -Only のときは全体の表を上書きしない (対象の番号ごとの表に書く)
+    $hashName = if ($Only.Count -eq 0) { 'data-hashes.md' } else { "data-hashes-$($Only -join '-').md" }
+    $outPath = Join-Path $PaperRoot $hashName
     $out | Set-Content -Path $outPath -Encoding utf8
     Write-Host "`n[OK] $outPath を生成 ($($script:HashRows.Count) 件)" -ForegroundColor Green
     Write-Host "     → 各論文の data/data.md に該当行を転記すること" -ForegroundColor DarkGray
