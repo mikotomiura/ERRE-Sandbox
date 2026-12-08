@@ -1,0 +1,25 @@
+{
+  "cost_8b_h_total_float": 17.70848403742284,
+  "cost_8b_s": {
+    "initial": "63750",
+    "replay": "0",
+    "resend": "625/1152",
+    "retry": "0"
+  },
+  "cost_8b_s_float": {
+    "initial": 63750.0,
+    "replay": 0.0,
+    "resend": 0.5425347222222222,
+    "retry": 0.0
+  },
+  "cost_8b_s_total": "73440625/1152",
+  "elapsed_wall_s": 34106.35900000017,
+  "sends": {
+    "initial": 117504,
+    "replay": 0,
+    "resend": 1,
+    "retry": 0
+  },
+  "sends_total": 117505,
+  "stage": "main"
+}
