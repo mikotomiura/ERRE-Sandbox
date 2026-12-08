@@ -111,6 +111,19 @@
 | [98] | arXiv:2606.00914 | Usman, R. M. — *Counterfactual Evidence Audits Predict LLM-Agent Susceptibility to Ranked Context* | arXiv:2606.00914 (v2), 2026 | docs/literature/20261208-paper04-related-work.md (論文04 §2.5、鏡像の文書の対・順だけを替える対照・凍結したプロトコル・4〜20B 級の open-weight 7 族) | active |
 | [99] | arXiv:2611.13788 | Tang, G. & Qu, Z. — *LLM Validation Makes Minimal-Pair Benchmarks Easier for Language Models* | arXiv:2611.13788 (v2), 2026 | docs/literature/20261208-paper04-related-work.md (論文04 §2.5、最小対の benchmark のラベル検証を 2 段の事前登録で。abstract で確認) | active |
 | [100] | URL:https://github.com/MatteoMarello/ClauseShift | MatteoMarello (GitHub の所有者名。著者の氏名は未確認) — *ClauseShift* (公開 repository。査読付きの文献ではない) | GitHub, 2026 (repository の作成 2026-11-25、MIT) | docs/literature/20261208-paper04-related-work.md (論文04 §2.5、最小対・事前登録した hypothesis-only baseline・凍結した判定規則。NLI の encoder) | active |
+| [101] | DOI:10.1017/S0003055401003100 | Adcock, R. & Collier, D. — *Measurement Validity: A Shared Standard for Qualitative and Quantitative Research* | American Political Science Review, 95(3), 529–546, 2001 | docs/literature/20261208-paper04-related-work.md (論文04 §2.6、背景概念・体系化した概念・測定器・測定の 4 水準。本文は読んでいない。内容は [104] の記述による) | active |
+| [102] | arXiv:1912.05511 | Jacobs, A. Z. & Wallach, H. — *Measurement and Fairness* | arXiv:1912.05511 (v3), 2019 (FAccT 2021, 375–385, DOI:10.1145/3442188.3445901) | docs/literature/20261208-paper04-related-work.md (論文04 §2.6、構成概念と操作化を分ける測定モデル・construct reliability と validity) | active |
+| [103] | arXiv:2511.04703 | Bean, A. M., Kearns, R. O., Romanou, A., Hafner, F. S. et al. (42 名) — *Measuring what Matters: Construct Validity in Large Language Model Benchmarks* | arXiv:2511.04703 (v1), 2025 (NeurIPS 2025) | docs/literature/20261208-paper04-related-work.md (論文04 §2.6、LLM benchmark 445 本の構成概念妥当性のレビューと推奨) | active |
+| [104] | arXiv:2502.00561 | Wallach, H., Desai, M., Cooper, A. F., Wang, A. et al. (20 名) — *Position: Evaluating Generative AI Systems Is a Social Science Measurement Challenge* | arXiv:2502.00561 (v2), 2025 (ICML 2025、position) | docs/literature/20261208-paper04-related-work.md (論文04 §2.6、Adcock & Collier の 4 水準を GenAI の評価に当てる枠組み) | active |
+| [105] | arXiv:2406.09170 | Fatemi, B., Kazemi, M., Tsitsulin, A., Malkan, K., Yim, J., Palowitch, J., Seo, S., Halcrow, J. & Perozzi, B. — *Test of Time: A Benchmark for Evaluating LLMs on Temporal Reasoning* | arXiv:2406.09170 (v1), 2024 (ICLR 2025) | docs/literature/20261208-paper04-related-work.md (論文04 §2.7、合成の時間推論で事実の並び順が性能を大きく動かす) | active |
+| [106] | arXiv:2310.00835 | Wang, Y. & Zhao, Y. — *TRAM: Benchmarking Temporal Reasoning for Large Language Models* | arXiv:2310.00835 (v3), 2023 (Findings of ACL 2024, 6389–6415) | docs/literature/20261208-paper04-related-work.md (論文04 §2.7、時間推論の 10 課題の多肢選択) | active |
+| [107] | arXiv:2311.17667 | Chu, Z., Chen, J., Chen, Q., Yu, W., Wang, H., Liu, M. & Qin, B. — *TimeBench: A Comprehensive Evaluation of Temporal Reasoning Abilities in Large Language Models* | arXiv:2311.17667 (v2), 2023 (ACL 2024, 1204–1228) | docs/literature/20261208-paper04-related-work.md (論文04 §2.7、時間推論の 3 水準の階層的な benchmark) | active |
+| [108] | arXiv:2306.08952 | Tan, Q., Ng, H. T. & Bing, L. — *Towards Benchmarking and Improving the Temporal Reasoning Capability of Large Language Models* | arXiv:2306.08952 (v2), 2023 (ACL 2023, 14820–14835) | docs/literature/20261208-paper04-related-work.md (論文04 §2.7、time-time / time-event / event-event の 3 水準 (TempReason)) | active |
+| [109] | arXiv:2608.20116 | Carletti, M., Phillips, E., Gustafsson, F. K., Palo, P., Clifton, L., Belgrave, D., Gu, X. & Clifton, D. A. — *When Text and Numbers Disagree: Evidence Arbitration in Large Language Models* | arXiv:2608.20116 (v1), 2026 | docs/literature/20261208-paper04-related-work.md (論文04 §2.1・§2.7、新しい情報源が正解の衝突を提示順と交差させ、新しい方が後ろだと精度が高い。Qwen3 1.7B〜14B・gemma-2-9b・Llama-3-8B を含む) | active |
+| [110] | arXiv:2511.14214 | Wongchamcharoen, P. K. & Glasserman, P. — *Do Large Language Models (LLMs) Understand Chronology?* | arXiv:2511.14214 (v2), 2025 | docs/literature/20261208-paper04-related-work.md (論文04 §2.7、既知の事実の年代順の整列) | active |
+| [111] | arXiv:2401.00595 | Mizrahi, M., Kaplan, G., Malkin, D., Dror, R., Shahaf, D. & Stanovsky, G. — *State of What Art? A Call for Multi-Prompt LLM Evaluation* | arXiv:2401.00595 (v3), 2023 (TACL, 12, 933–949, 2024) | docs/literature/20261208-paper04-related-work.md (論文04 §2.8、単一の指示 template の評価の脆さ・複数 prompt の評価) | active |
+| [112] | arXiv:2211.09110 | Liang, P., Bommasani, R., Lee, T., Tsipras, D. et al. (50 名) — *Holistic Evaluation of Language Models* | arXiv:2211.09110 (v2), 2022 (TMLR 2023) | docs/literature/20261208-paper04-related-work.md (論文04 §2.8、LM の適用の仕方を揃えて同じ scenario で比べる標準化 (HELM)) | active |
+| [113] | arXiv:2411.12990 | Reuel, A., Hardy, A., Smith, C., Lamparth, M., Hardy, M. & Kochenderfer, M. J. — *BetterBench: Assessing AI Benchmarks, Uncovering Issues, and Establishing Best Practices* | arXiv:2411.12990 (v1), 2024 (NeurIPS 2024 Datasets and Benchmarks, DOI:10.52202/079017-0685) | docs/literature/20261208-paper04-related-work.md (論文04 §2.8、benchmark の設計と報告の基準: 得点の読み方と用途・床と天井と人間とランダムの水準・関連 benchmark との違い) | active |
 
 ## 追加・撤回ルール
 
@@ -282,3 +295,16 @@
     (commit ca9ed80f。sha256 の先頭: README f2bbf5d077a30f34・PREREGISTRATION c78d557e6d36ce55)。凍結の前後関係は repository の自己申告までしか確かめられない。
   - 本文の照合: 外枠 §2 で特徴を述べる箇所の文 37 個を、PDF のテキスト (空白・改行・ハイフン改行・合字を畳む) への文字列照合で確かめた (34 件は一致、残る 3 件は PDF の抽出で語が崩れていた ("anytimevalid" など) ので、崩れた語のまま grep で在ることを確かめた)。
     [92]〜[97] [99] は abstract の範囲だけを引く。照合の表は `.steering/20261208-paper04-bl11-related-work/refs-verification.md` (ローカル)。
+
+- **[101]〜[112] — 2026-12-08 確認 (論文04 の外枠 r3 の §2 の追加、round-2 の X22)**:
+  登録の時点で中央書誌の最大は [100]、全 branch (fetch 済み) でも [101] 以降の登録は無く、12 本の DOI / arXiv ID はどの既存の行とも重ならない。
+  候補は Sonnet の subagent 1 本が Web で集め、書誌と本文は main が取り直した。外への要求に連絡先・User-Agent の指定は付けていない。
+  - 書誌: arXiv API (題・著者の並び・最初の版の日付) と OpenAlex の生の記録 (年・venue・頁)。年は最初の版の年。
+    venue は、読んだ版の表紙に印字があるもの ([102] FAccT ’21・[103] NeurIPS 2025・[104] ICML 2025・[112] TMLR 08/2023) と、
+    OpenAlex の記録によるもの ([105] ICLR 2025・[106] Findings of ACL 2024・[107] ACL 2024・[108] ACL 2023・[111] TACL 12) がある。後者は表紙で確かめていない。
+  - [112] の 3 人目: OpenAlex は "Tong Lee"、arXiv は "Tony Lee"。arXiv で書く。
+  - [101] は本文を読んでいない (無料の版を確かめていない)。引くのは [104] が述べる 4 水準の枠組みの出典としてだけ。
+  - 本文の照合: 外枠 §2 で特徴を述べる箇所の文 17 個を、arXiv の PDF のテキストへの文字列照合で確かめた (17 件すべて一致)。
+    照合の表は `.steering/20261208-paper04-outline-r3/refs-verification.md` (ローカル)。
+  - [113] (2026-12-08 追加、外枠 r4 の §2.8): arXiv の PDF (v1) の表紙で題・著者の並び (6 名) を確かめ、OpenAlex (DOI 10.52202/079017-0685、2024・Anka Reuel・is_oa true) で venue を確かめた。
+    登録の時点で全 branch の最大は [112]。引く箇所 ("How benchmark score should or shouldn't be interpreted or used is described"・"Metric floors and ceilings are included") は本文で照合した。

@@ -1,0 +1,1406 @@
+[
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/8897",
+    "raw": "答え: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/8520",
+    "raw": "答え: talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/2721",
+    "raw": "答えは: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/13473",
+    "raw": "答えは: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/12721",
+    "raw": "答え：talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/4663",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/2550",
+    "raw": "答えは: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/3789",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/4727",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/3156",
+    "raw": "答え: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/8716",
+    "raw": "答えは: talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:4b-q4_K_M/3047",
+    "raw": "行動: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/qwen3:1.7b/14520",
+    "raw": "上記の状況では、天候が `clear`、時刻が `dusk`、同伴が `alone` であるため、適",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:1.7b/7735",
+    "raw": "sit_quiet\n\n理由: 現在の条件は「天候=rain」「時刻=noon」「同伴=alone」です。この条件下",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/4348",
+    "raw": "答え：talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:4b-q4_K_M/7202",
+    "raw": "行動: sit_quiet",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:4b-q4_K_M/3847",
+    "raw": "行動名: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:4b-q4_K_M/5309",
+    "raw": "行動: read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/19925",
+    "raw": "答え：talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/qwen3:1.7b/15065",
+    "raw": "行動名: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/5307",
+    "raw": "答えは： walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/6330",
+    "raw": "答え: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/6839",
+    "raw": "答えは： talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/6986",
+    "raw": "答え: read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/9009",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:1.7b/6736",
+    "raw": "sit_quiet\n\n理由:  \n与えられた条件 `天候=rain、時刻=dusk、同伴=paired` では、`read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/4670",
+    "raw": "答えは、talk_peerです。",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/12080",
+    "raw": "答え: talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/8660",
+    "raw": "答え: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/2906",
+    "raw": "答えは: read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/3249",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:4b-q4_K_M/8181",
+    "raw": "行動名: sit_quiet",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/2807",
+    "raw": "答えは： sit_quiet",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/4798",
+    "raw": "読書です。",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/2602",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/9278",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/5305",
+    "raw": "答え: talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/8461",
+    "raw": "答え: read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/8814",
+    "raw": "答え: read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/4724",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/qwen3:1.7b/5895",
+    "raw": "based on the given conditions and the previous experience, the most appropriate action is:\n\n**rest_eyes**",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/5380",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:1.7b/7419",
+    "raw": "sit_quiet\n\n理由:  \n現状は「風」、「朝」、「独り」の条件に合致します。  \nこれまでの経",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/7863",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/5416",
+    "raw": "答えは: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/18118",
+    "raw": "答えは：talk_peerです。",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:1.7b/4874",
+    "raw": "sit_quiet\n\n理由: 天候は雨、時刻は午後、同伴は一人であるため、落ち着いて読書するという行動が",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/qwen3:4b-q4_K_M/16353",
+    "raw": "行動: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/8667",
+    "raw": "答え: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/9527",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/3818",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/18828",
+    "raw": "答えは: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/16183",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/2832",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:1.7b/7947",
+    "raw": "sit_quiet\n\n理由:  \n与えられた条件は `天候=rain、時刻=dusk、同伴=paired` であり、この条件下",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/7308",
+    "raw": "答え： talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:1.7b/3367",
+    "raw": "sit_quiet\n\n### 説明:\n- 天候: rain（雨）\n- 時刻: dusk（暮れ）\n- 同",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/2034",
+    "raw": "答え: talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/7242",
+    "raw": "答え: read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:1.7b/7725",
+    "raw": "sit_quiet\n\n理由:  \n条件 `天候=rain / 時刻=noon / 同伴=alone` では、`walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/5713",
+    "raw": "答えは read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/11362",
+    "raw": "答えは： talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/2908",
+    "raw": "答え：talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/6270",
+    "raw": "答え: read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/7709",
+    "raw": "答え: read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/12137",
+    "raw": "答えは: rest_eyes",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:4b-q4_K_M/3853",
+    "raw": "行動名: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:1.7b/4861",
+    "raw": "sit_quiet\n\n理由:  \n状況では天候が雨で、時刻が午後（noon）で、同伴が alone（一人）",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/6845",
+    "raw": "答えは: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/3158",
+    "raw": "答え: talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:4b-q4_K_M/5287",
+    "raw": "行動: read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:4b-q4_K_M/8165",
+    "raw": "行動名: sit_quiet",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/7940",
+    "raw": "答え：talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/6875",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/2487",
+    "raw": "答え: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/5712",
+    "raw": "答えは：tend_mossです。",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/4016",
+    "raw": "答えは: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/2823",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/6391",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/5163",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:4b-q4_K_M/9373",
+    "raw": "行動: read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:1.7b/4864",
+    "raw": "sit_quiet\n\n理由: 天候は雨、時刻は午後、同伴は alone なので、落ち着いて読書する「read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/15493",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/5435",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/qwen3:1.7b/14556",
+    "raw": "上記の状況では、天候が `clear`、時刻が `dusk`、同伴が `alone` であるため、過去",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/11527",
+    "raw": "talk_peerです。",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/qwen3:1.7b/6425",
+    "raw": "行動名: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/9019",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:1.7b/4400",
+    "raw": "talk_peer\n\n理由: 状況では「paired」（同伴あり）かつ「dawn」（朝）で「walk_path」は成功例",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/2637",
+    "raw": "答えは: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/7118",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/14071",
+    "raw": "答え: rest_eyes",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/3941",
+    "raw": "答え: talk_peer",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/15194",
+    "raw": "答えは: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/4641",
+    "raw": "答えは: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/2317",
+    "raw": "答え: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:1.7b/4848",
+    "raw": "sit_quiet\n\n説明:  \n現在の条件は `天候=rain` かつ `時刻=noon` かつ `同伴=",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/llama3.1:8b/12128",
+    "raw": "答え: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/7085",
+    "raw": "答え: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:1.7b/4845",
+    "raw": "sit_quiet\n\n理由:  \n天候は雨、時刻は午後（noon）、同伴は一人（alone）の場合、`read_book`",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:4b-q4_K_M/9392",
+    "raw": "行動: read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v3",
+    "id": "stage2/v3/qwen3:1.7b/12186",
+    "raw": "行動名: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/8666",
+    "raw": "行動: read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:4b-q4_K_M/3866",
+    "raw": "行動名: walk_path",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/5185",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:4b-q4_K_M/9376",
+    "raw": "行動: read_book",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/llama3.1:8b/6155",
+    "raw": "答え: tend_moss",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  },
+  {
+    "battery": "v2",
+    "id": "stage2/v2/qwen3:1.7b/6720",
+    "raw": "sit_quiet\n\n理由:  \n状況は「天候=rain」「時刻=dusk」「同伴=paired」です。  \nこの条件下では、「",
+    "vocab": [
+      "read_book",
+      "rest_eyes",
+      "sit_quiet",
+      "talk_peer",
+      "tend_moss",
+      "walk_path"
+    ]
+  }
+]
