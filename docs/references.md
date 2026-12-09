@@ -124,6 +124,19 @@
 | [111] | arXiv:2401.00595 | Mizrahi, M., Kaplan, G., Malkin, D., Dror, R., Shahaf, D. & Stanovsky, G. — *State of What Art? A Call for Multi-Prompt LLM Evaluation* | arXiv:2401.00595 (v3), 2023 (TACL, 12, 933–949, 2024) | docs/literature/20261208-paper04-related-work.md (論文04 §2.8、単一の指示 template の評価の脆さ・複数 prompt の評価) | active |
 | [112] | arXiv:2211.09110 | Liang, P., Bommasani, R., Lee, T., Tsipras, D. et al. (50 名) — *Holistic Evaluation of Language Models* | arXiv:2211.09110 (v2), 2022 (TMLR 2023) | docs/literature/20261208-paper04-related-work.md (論文04 §2.8、LM の適用の仕方を揃えて同じ scenario で比べる標準化 (HELM)) | active |
 | [113] | arXiv:2411.12990 | Reuel, A., Hardy, A., Smith, C., Lamparth, M., Hardy, M. & Kochenderfer, M. J. — *BetterBench: Assessing AI Benchmarks, Uncovering Issues, and Establishing Best Practices* | arXiv:2411.12990 (v1), 2024 (NeurIPS 2024 Datasets and Benchmarks, DOI:10.52202/079017-0685) | docs/literature/20261208-paper04-related-work.md (論文04 §2.8、benchmark の設計と報告の基準: 得点の読み方と用途・床と天井と人間とランダムの水準・関連 benchmark との違い) | active |
+| [114] | DOI:10.1007/s10994-017-5641-9 | Corani, G., Benavoli, A., Demšar, J., Mangili, F. & Zaffalon, M. — *Statistical comparison of classifiers through Bayesian hierarchical modelling* | Machine Learning, 106(11), 1817–1837, 2017 | 論文04 §2.3 (2 分類器の CV 結果の Bayesian 階層モデル・ROPE で実質同等の事後確率・同じ cases で signed-rank と結論を並べ 1 対で逆) | active |
+| [115] | DOI:10.1007/s10994-016-5612-6 | Berrar, D. — *Confidence curves: an alternative to null hypothesis significance testing for the comparison of classifiers* | Machine Learning, 106(6), 911–949, 2017 (online 2016-12-30) | 論文04 §2.3 (多データセットの多分類器比較に Friedman 等の omnibus 検定は不適・全水準の入れ子の信頼区間 = confidence curves) | active |
+| [116] | DOI:10.1007/s10994-024-06632-w | Rink, P. & Brannath, W. — *Post-selection confidence bounds for prediction performance* | Machine Learning, 114(3), article 82, 2025 | 論文04 §2.3 (評価集合の性能で選んだ複数モデルの同時下側信頼限界・bootstrap tilting + maxT 型の多重性補正・Wald / Wilson / Clopper–Pearson (+ Šidák) と coverage を比較) | active |
+| [117] | DOI:10.1007/s10994-024-06723-8 | Beam, C. — *Resolving power: a general approach to compare the distinguishing ability of threshold-free evaluation metrics* | Machine Learning, 114(1), article 9, 2025 | 論文04 §2.3 (評価指標が似た質の分類器を区別する力 = resolving power、標本の不確かさを signal で割った量) | active |
+| [118] | DOI:10.1007/s10994-026-07029-7 | Negi, K., Puccetti, G. & Esuli, A. — *GSM-Identity: Evaluating Mathematical Reasoning in LLMs via Equivalence Transformations* | Machine Learning, 115(4), article 88, 2026 | 論文04 §2.2 (GSM8K の数値を数学的に同値な式へ書き換え意味は保つ・数学向けモデルは性能をほぼ保ち汎用モデルは大きく落ちる) | active |
+
+- **[114]〜[118] — 2026-12-10 確認 (論文04 §2.2・§2.3、投稿先 Machine Learning 誌の先例)**:
+  登録の時点で中央書誌の最大は [113]、全 branch (fetch 済み) でも [114] 以降の登録は無く、5 本の DOI はどの既存の行とも重ならない。
+  候補は 12-09 の投稿先の調査 (`.steering/20261209-paper04-venue/survey/ml-journal.md`、Sonnet の subagent) から。書誌と本文は main が取り直した。外への要求に連絡先・User-Agent の指定は付けていない。
+  - 書誌: Crossref の生の記録 (題・著者の並び・巻・号・頁または article number・年)。年は巻の年 ([115] は online 2016-12-30・巻 106 = 2017)。
+  - 本文: Springer の PDF (https://link.springer.com/content/pdf/<DOI>.pdf) を pdftotext で読み、論文04 で特徴を述べる句を本文と照合した。
+    [114] は abstract・§1・§4.9 (signed-rank と同じ cases で結論を比べ、j48 と j48gr で逆)、[115] は abstract・§1、[116] は abstract・§1・§3.5〜3.6 (比較の区間と Šidák)、[117] は abstract・§1、[118] は abstract・§1。
+  - 候補のうち Miao et al. 2026 (DOI:10.1007/s10994-026-07011-3) は購読ページしか取れず本文を読めないので登録しない。
 
 ## 追加・撤回ルール
 
