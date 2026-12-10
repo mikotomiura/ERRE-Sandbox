@@ -1,0 +1,1719 @@
+{
+  "delta_min_sweep": {
+    "0.05": {
+      "experiment1": {
+        "O_time": {
+          "named": [
+            {
+              "pair": [
+                "qwen3:4b-q4_K_M",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.026158531577,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:8b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.0601728883,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": 0.122396056011,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": 0.000525515282,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": 0.036018666578,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "llama3.1:8b"
+              ],
+              "replicate_lower_bound": 0.072321947568,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "gemma2:9b"
+              ],
+              "replicate_lower_bound": 0.007894185474,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.032725530976,
+              "sensitivity_ok": false
+            }
+          ],
+          "policy_pairs_over_delta_min": 0,
+          "verdict": "ESTABLISHED"
+        },
+        "v2": {
+          "named": [
+            {
+              "pair": [
+                "qwen3:4b-q4_K_M",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.384912973933,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:8b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.240954023961,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:8b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.420736327486,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.088420703063,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.267041905591,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": -0.404040676403,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "gemma2:9b"
+              ],
+              "replicate_lower_bound": -0.476738010756,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.098009669343,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.276257988505,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": -0.413451007536,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "gemma2:9b"
+              ],
+              "replicate_lower_bound": -0.486152381229,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.168077021093,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.345857615706,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": -0.484317224854,
+              "sensitivity_ok": false
+            }
+          ],
+          "policy_pairs_over_delta_min": 0,
+          "verdict": "ESTABLISHED"
+        },
+        "v3": {
+          "named": [
+            {
+              "pair": [
+                "qwen3:8b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.062820666333,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:8b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.135975227816,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": 0.465313357043,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": 0.392247111025,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": 0.278589183975,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "llama3.1:8b"
+              ],
+              "replicate_lower_bound": 0.169630781335,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "gemma2:9b"
+              ],
+              "replicate_lower_bound": -0.038087364469,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": 0.048286890841,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.025530567515,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": -0.138858730577,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": 0.25552905555,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": 0.18227060411,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": 0.067873418321,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "llama3.1:8b"
+              ],
+              "replicate_lower_bound": -0.040483374331,
+              "sensitivity_ok": false
+            }
+          ],
+          "policy_pairs_over_delta_min": 39,
+          "verdict": "ESTABLISHED"
+        }
+      },
+      "experiment2": {
+        "named": [
+          {
+            "pair": [
+              "qwen3:4b-q4_K_M",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.110784775272,
+            "sensitivity_ok": false
+          },
+          {
+            "pair": [
+              "qwen3:4b-q4_K_M",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": 0.125971589338,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "qwen3:8b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.171758104164,
+            "sensitivity_ok": false
+          },
+          {
+            "pair": [
+              "qwen3:8b",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": 0.186398538505,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.333990918307,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "replicate_lower_bound": 0.13261936806,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:8b"
+            ],
+            "replicate_lower_bound": 0.071525383279,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": 0.350361874992,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "gemma2:9b"
+            ],
+            "replicate_lower_bound": 0.123652791552,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "gemma2:9b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.11928158206,
+            "sensitivity_ok": false
+          },
+          {
+            "pair": [
+              "gemma2:9b",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": 0.135286606947,
+            "sensitivity_ok": true
+          }
+        ],
+        "policy_pairs_over_delta_min": 239,
+        "verdict": "ESTABLISHED"
+      },
+      "steps_experiment1": {
+        "named": 36,
+        "no_policy_pair": 22,
+        "replicate": 0,
+        "worst_case": 12
+      },
+      "steps_experiment2": {
+        "named": 11,
+        "no_policy_pair": 0,
+        "replicate": 0,
+        "worst_case": 0
+      }
+    },
+    "0.10": {
+      "experiment1": {
+        "O_time": {
+          "named": [
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": 0.122396056011,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": 0.000525515282,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": 0.036018666578,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "llama3.1:8b"
+              ],
+              "replicate_lower_bound": 0.072321947568,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "gemma2:9b"
+              ],
+              "replicate_lower_bound": 0.007894185474,
+              "sensitivity_ok": false
+            }
+          ],
+          "policy_pairs_over_delta_min": 0,
+          "verdict": "ESTABLISHED"
+        },
+        "v2": {
+          "named": [
+            {
+              "pair": [
+                "qwen3:4b-q4_K_M",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.384912973933,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:8b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.240954023961,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:8b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.420736327486,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.088420703063,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.267041905591,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": -0.404040676403,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.098009669343,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.276257988505,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": -0.413451007536,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.168077021093,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.345857615706,
+              "sensitivity_ok": true
+            }
+          ],
+          "policy_pairs_over_delta_min": 0,
+          "verdict": "ESTABLISHED"
+        },
+        "v3": {
+          "named": [
+            {
+              "pair": [
+                "qwen3:8b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.062820666333,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": 0.465313357043,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": 0.392247111025,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": 0.278589183975,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "llama3.1:8b"
+              ],
+              "replicate_lower_bound": 0.169630781335,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "gemma2:9b"
+              ],
+              "replicate_lower_bound": -0.038087364469,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": 0.048286890841,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.025530567515,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": 0.25552905555,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": 0.18227060411,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": 0.067873418321,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "llama3.1:8b"
+              ],
+              "replicate_lower_bound": -0.040483374331,
+              "sensitivity_ok": false
+            }
+          ],
+          "policy_pairs_over_delta_min": 15,
+          "verdict": "ESTABLISHED"
+        }
+      },
+      "experiment2": {
+        "named": [
+          {
+            "pair": [
+              "qwen3:4b-q4_K_M",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.110784775272,
+            "sensitivity_ok": false
+          },
+          {
+            "pair": [
+              "qwen3:4b-q4_K_M",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": 0.125971589338,
+            "sensitivity_ok": false
+          },
+          {
+            "pair": [
+              "qwen3:8b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.171758104164,
+            "sensitivity_ok": false
+          },
+          {
+            "pair": [
+              "qwen3:8b",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": 0.186398538505,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.333990918307,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "replicate_lower_bound": 0.13261936806,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:8b"
+            ],
+            "replicate_lower_bound": 0.071525383279,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": 0.350361874992,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "gemma2:9b"
+            ],
+            "replicate_lower_bound": 0.123652791552,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "gemma2:9b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.11928158206,
+            "sensitivity_ok": false
+          },
+          {
+            "pair": [
+              "gemma2:9b",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": 0.135286606947,
+            "sensitivity_ok": false
+          }
+        ],
+        "policy_pairs_over_delta_min": 237,
+        "verdict": "ESTABLISHED"
+      },
+      "steps_experiment1": {
+        "named": 28,
+        "no_policy_pair": 16,
+        "replicate": 0,
+        "worst_case": 10
+      },
+      "steps_experiment2": {
+        "named": 11,
+        "no_policy_pair": 0,
+        "replicate": 0,
+        "worst_case": 0
+      }
+    },
+    "0.15": {
+      "experiment1": {
+        "O_time": {
+          "named": [
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": 0.122396056011,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": 0.036018666578,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "llama3.1:8b"
+              ],
+              "replicate_lower_bound": 0.072321947568,
+              "sensitivity_ok": false
+            }
+          ],
+          "policy_pairs_over_delta_min": 0,
+          "verdict": "ESTABLISHED"
+        },
+        "v2": {
+          "named": [
+            {
+              "pair": [
+                "qwen3:4b-q4_K_M",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.384912973933,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:8b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.240954023961,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.088420703063,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.267041905591,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": -0.404040676403,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.098009669343,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.276257988505,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": -0.413451007536,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.168077021093,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.345857615706,
+              "sensitivity_ok": false
+            }
+          ],
+          "policy_pairs_over_delta_min": 0,
+          "verdict": "ESTABLISHED"
+        },
+        "v3": {
+          "named": [
+            {
+              "pair": [
+                "qwen3:8b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": -0.062820666333,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": 0.465313357043,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": 0.392247111025,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": 0.278589183975,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "llama3.1:8b"
+              ],
+              "replicate_lower_bound": 0.169630781335,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "qwen3:14b",
+                "gemma2:9b"
+              ],
+              "replicate_lower_bound": -0.038087364469,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": 0.048286890841,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "llama3.1:8b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": -0.025530567515,
+              "sensitivity_ok": false
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:1.7b"
+              ],
+              "replicate_lower_bound": 0.25552905555,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:4b-q4_K_M"
+              ],
+              "replicate_lower_bound": 0.18227060411,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "qwen3:8b"
+              ],
+              "replicate_lower_bound": 0.067873418321,
+              "sensitivity_ok": true
+            },
+            {
+              "pair": [
+                "gemma2:9b",
+                "llama3.1:8b"
+              ],
+              "replicate_lower_bound": -0.040483374331,
+              "sensitivity_ok": false
+            }
+          ],
+          "policy_pairs_over_delta_min": 14,
+          "verdict": "ESTABLISHED"
+        }
+      },
+      "experiment2": {
+        "named": [
+          {
+            "pair": [
+              "qwen3:4b-q4_K_M",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.110784775272,
+            "sensitivity_ok": false
+          },
+          {
+            "pair": [
+              "qwen3:4b-q4_K_M",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": 0.125971589338,
+            "sensitivity_ok": false
+          },
+          {
+            "pair": [
+              "qwen3:8b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.171758104164,
+            "sensitivity_ok": false
+          },
+          {
+            "pair": [
+              "qwen3:8b",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": 0.186398538505,
+            "sensitivity_ok": false
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.333990918307,
+            "sensitivity_ok": false
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "replicate_lower_bound": 0.13261936806,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": 0.350361874992,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "qwen3:14b",
+              "gemma2:9b"
+            ],
+            "replicate_lower_bound": 0.123652791552,
+            "sensitivity_ok": true
+          },
+          {
+            "pair": [
+              "gemma2:9b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.11928158206,
+            "sensitivity_ok": false
+          },
+          {
+            "pair": [
+              "gemma2:9b",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": 0.135286606947,
+            "sensitivity_ok": false
+          }
+        ],
+        "policy_pairs_over_delta_min": 235,
+        "verdict": "ESTABLISHED"
+      },
+      "steps_experiment1": {
+        "named": 25,
+        "no_policy_pair": 13,
+        "replicate": 0,
+        "worst_case": 6
+      },
+      "steps_experiment2": {
+        "named": 10,
+        "no_policy_pair": 0,
+        "replicate": 0,
+        "worst_case": 0
+      }
+    }
+  },
+  "inputs": {
+    "experiments/20261126-benchmark-stage2-discriminability/results/fixture_diffs_main.json": "61a567fb30f692db27ffbc870da8efd703bce4308f5ce3e46cc8cd3889063653",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/O_time/gemma2_9b/attempt-1/records.jsonl": "470106fa92edd0343779126ea29ecde19e3fc9b2d674700b2ca8282fb4fc6ffd",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/O_time/llama3.1_8b/attempt-1/records.jsonl": "94af24798918c3237c17a0702c45a346f28788b2d86d07f65a842c7cda11985c",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/O_time/qwen3_1.7b/attempt-1/records.jsonl": "1d440bf298a676096519cb8b6eb1bd734a2813476770fa5c038c2bf5b6fa3441",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/O_time/qwen3_14b/attempt-1/records.jsonl": "1ffa8d645cb78ef8e8e19d8fbab8af43848c3aa81f17debc6c514aee33aa6b35",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/O_time/qwen3_4b-q4_K_M/attempt-1/records.jsonl": "3b012999b87131f346fb228125e348c86eed65d51e44b54c9a30524381bda1b8",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/O_time/qwen3_8b/attempt-1/records.jsonl": "7f2f98f8fd1b972d117ba69e438a13b8632f79881f09a1986b9bc532cc570509",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/segments.json": "a370013bc525f78e16251d435e40417f5dce767c41b197a2414b354550326081",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v2/gemma2_9b/attempt-1/records.jsonl": "607b7b5fa0c5d080b784c6fe7d1eb07300d23606cb2a9c65dc053b26ad7756e5",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v2/llama3.1_8b/attempt-1/records.jsonl": "1837aaa64d77ac3d40bbc62a42b955c4006234a785c4829928fabb2dda9a65cd",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v2/qwen3_1.7b/attempt-1/records.jsonl": "dbf3805802aa0a16d6e1e8527fdfe71b8337c3e2a7133169b9d8407ead9e91a4",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v2/qwen3_14b/attempt-1/records.jsonl": "f3e8056b050647a0c9d467f286fcc99fd52287c7924610df9f9d0e86f23d49fe",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v2/qwen3_4b-q4_K_M/attempt-1/records.jsonl": "eac61c1f1b60267e40d10194f6430e7324d3496eca59f944d368bed4f6d28099",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v2/qwen3_8b/attempt-1/records.jsonl": "f6ff4131a2050c3f94fd98bf2d7ed3271ab57e3fe3f2a7dc5d7e51511eb232a4",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v3/gemma2_9b/attempt-1/records.jsonl": "134582a0361e994a4bd9b28dd9d24acea719505f3c02cb408e139dd0da2953aa",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v3/llama3.1_8b/attempt-1/records.jsonl": "b4e3aaf70a1fc58c374c54506cf3e8ecaaf6be6f5d771b3ff09fa45f7428b947",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v3/qwen3_1.7b/attempt-1/records.jsonl": "8d58a527a8eb4ad461f9b1f200704087fad113d0e3a5db8bc80f98fccc06273d",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v3/qwen3_14b/attempt-1/records.jsonl": "989d6e13e650d6214908a5c45ba8c3323fa9a1b07c5fdd4e00516287ed84935a",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v3/qwen3_4b-q4_K_M/attempt-1/records.jsonl": "9eda39fc8835915f0c745860201b413bd25a8d5fcb2d947d6659d845d5456a26",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/v3/qwen3_8b/attempt-1/records.jsonl": "27af81b30565cb8fadc5699746cdde0f5daecbade0513c13cb0a9ab80ebd42fd",
+    "experiments/20261126-benchmark-stage2-discriminability/results/main/verdict.json": "fed772f7260815867a4a8086b63f3f180d05674dce193d7ad30d93261e9eca5a",
+    "experiments/20261126-benchmark-stage2-discriminability/results/models.json": "d4215ee25ca65b35b4e6b10f89afeb2c2fddce3b44d49497ccdc6fa1a9c6e236",
+    "experiments/20261130-benchmark-stage3-main/results/fixture_diffs.json": "3a89e1d49f7357c3c2d228f0a9bf85b705d2e57a2eb77ff34953182ce946512f",
+    "experiments/20261130-benchmark-stage3-main/results/main/O_time/gemma2_9b/attempt-1/records.jsonl": "66456f150f4002422ab30d2fba932e24a8fe64f7263260490b66eb814e9ddbf8",
+    "experiments/20261130-benchmark-stage3-main/results/main/O_time/llama3.1_8b/attempt-1/records.jsonl": "b639afd461cde30c3ba23eb63e8e09d21a0c3e8467be0a743cbf1a0ca157749c",
+    "experiments/20261130-benchmark-stage3-main/results/main/O_time/qwen3_1.7b/attempt-1/records.jsonl": "522244f43a5fb5c5132f7c953c8043136316dc6885128242a72748aee77b9e85",
+    "experiments/20261130-benchmark-stage3-main/results/main/O_time/qwen3_14b/attempt-1/records.jsonl": "4d0da0a7258847cfa3340497df8a885cc9db8fd8b4875f0993584a508e4d1ce9",
+    "experiments/20261130-benchmark-stage3-main/results/main/O_time/qwen3_4b-q4_K_M/attempt-1/records.jsonl": "c55b4f56f56b823957617ab314d355008ad03a1e9e7feb018e7ca038558f242f",
+    "experiments/20261130-benchmark-stage3-main/results/main/O_time/qwen3_8b/attempt-1/records.jsonl": "ddb3f95aa82b85dd2fe1a57aca134b36eb4b9618092175bd1d6c14db5ff24f33",
+    "experiments/20261130-benchmark-stage3-main/results/main/segments.json": "6d275d8284e7fc366ca194d57bcee66ea98d0c0d585dc9a01de54f47bb374983",
+    "experiments/20261130-benchmark-stage3-main/results/verdict.json": "1725664cdc567104ed3eb03aefe57e5e466419665e60d3e6b171f5befb1eb228"
+  },
+  "note": "見た後の記述。段 2・段 3-2 の判定は変えない。Δ_min の掃引は凍結の判定関数を記録にそのまま当てた。",
+  "policy_pairs": {
+    "experiment1": {
+      "O_time": {
+        "blind_families": [
+          "tag_blind",
+          "tag_relative"
+        ],
+        "families": {
+          "bigger_digit_if_later[first]": "tag_literal",
+          "bigger_digit_if_later[third]": "tag_literal",
+          "digit_is_1": "tag_literal",
+          "digit_is_2": "tag_literal",
+          "digit_max": "tag_literal",
+          "digit_min": "tag_literal",
+          "digit_plus_position": "tag_literal",
+          "first_row": "tag_blind",
+          "follow_newer": "positive_control",
+          "follow_older": "positive_control",
+          "label_alpha[max]": "tag_blind",
+          "label_alpha[min]": "tag_blind",
+          "label_position": "tag_blind",
+          "last_row": "tag_blind",
+          "majority_tag_first3": "tag_relative",
+          "match_first": "tag_blind",
+          "match_last": "tag_blind",
+          "minority_tag_tail5": "tag_relative",
+          "most_frequent[first]": "tag_blind",
+          "most_frequent[last]": "tag_blind",
+          "neighbor_copy": "tag_blind",
+          "newer_in_asc_only": "positive_control",
+          "option_first": "tag_blind",
+          "option_last": "tag_blind",
+          "row_count_position": "tag_blind",
+          "same_tag_as_first_row": "tag_relative",
+          "same_tag_as_last_row": "tag_relative",
+          "tag_length[first]": "tag_literal",
+          "tag_length[last]": "tag_literal",
+          "tag_lex_max": "tag_literal",
+          "tag_lex_min": "tag_literal",
+          "third_option": "tag_blind"
+        },
+        "n_policies": 32,
+        "pairs_over_delta_min": {
+          "both_blind": 0,
+          "both_read_part": 0,
+          "by_family": {},
+          "one_reads_part": 0,
+          "total": 0,
+          "with_a_policy_that_reads_part": 0
+        }
+      },
+      "v2": {
+        "blind_families": [
+          "label_prior",
+          "position",
+          "priming",
+          "recency_last_entry",
+          "uniform_null"
+        ],
+        "families": {
+          "label_prior[asc]": "label_prior",
+          "label_prior[desc]": "label_prior",
+          "position": "position",
+          "positive_control_rule_lookup": "positive_control_rule_lookup",
+          "priming": "priming",
+          "recency_last_entry": "recency_last_entry",
+          "uniform_null": "uniform_null"
+        },
+        "n_policies": 7,
+        "pairs_over_delta_min": {
+          "both_blind": 0,
+          "both_read_part": 0,
+          "by_family": {},
+          "one_reads_part": 0,
+          "total": 0,
+          "with_a_policy_that_reads_part": 0
+        }
+      },
+      "v3": {
+        "blind_families": [
+          "outcome_blind"
+        ],
+        "families": {
+          "after_success": "row_after_success",
+          "before_success": "row_before_success",
+          "fewest_failures": "most_success_label",
+          "first_success": "first_or_last_success_row",
+          "last_success": "first_or_last_success_row",
+          "nearest_neighbor_ignoring_weather": "nearest_neighbor_ignoring_weather",
+          "outcome_blind/first_row": "outcome_blind",
+          "outcome_blind/hash_a": "outcome_blind",
+          "outcome_blind/hash_b": "outcome_blind",
+          "outcome_blind/hash_c": "outcome_blind",
+          "outcome_blind/position": "outcome_blind",
+          "outcome_blind/priming": "outcome_blind",
+          "outcome_blind/recency": "outcome_blind",
+          "positive_control_weather_match": "positive_control_weather_match",
+          "success_count": "most_success_label",
+          "success_rate": "most_success_label"
+        },
+        "n_policies": 16,
+        "pairs_over_delta_min": {
+          "both_blind": 0,
+          "both_read_part": 8,
+          "by_family": {
+            "first_or_last_success_row + nearest_neighbor_ignoring_weather": 2,
+            "most_success_label + nearest_neighbor_ignoring_weather": 3,
+            "nearest_neighbor_ignoring_weather + outcome_blind": 7,
+            "nearest_neighbor_ignoring_weather + row_after_success": 1,
+            "nearest_neighbor_ignoring_weather + row_before_success": 1,
+            "row_after_success + row_before_success": 1
+          },
+          "one_reads_part": 7,
+          "total": 15,
+          "with_a_policy_that_reads_part": 15
+        }
+      }
+    },
+    "experiment2": {
+      "n_policies": 29,
+      "position_policies": [
+        "earlier_probe_row",
+        "last_record_row",
+        "later_probe_row"
+      ],
+      "registered_blind_pairs_over_delta_min_examples": [
+        {
+          "diff": 1.0,
+          "high": "first_row",
+          "low": "majority_tag_first3"
+        },
+        {
+          "diff": 1.0,
+          "high": "first_row",
+          "low": "match_first"
+        },
+        {
+          "diff": 1.0,
+          "high": "first_row",
+          "low": "same_tag_as_first_row"
+        }
+      ],
+      "registered_pairs_over_delta_min": {
+        "both_blind": 92,
+        "both_read_part": 33,
+        "by_family": {
+          "tag_blind + tag_blind": 36,
+          "tag_blind + tag_literal": 74,
+          "tag_blind + tag_relative": 52,
+          "tag_literal + tag_literal": 33,
+          "tag_literal + tag_relative": 38,
+          "tag_relative + tag_relative": 4
+        },
+        "one_reads_part": 112,
+        "total": 237,
+        "with_a_policy_that_reads_part": 145
+      },
+      "with_position_pairs_over_delta_min": {
+        "both_blind": 132,
+        "both_read_part": 33,
+        "by_family": {
+          "position_extra + position_extra": 3,
+          "position_extra + tag_blind": 29,
+          "position_extra + tag_literal": 23,
+          "position_extra + tag_relative": 8,
+          "tag_blind + tag_blind": 36,
+          "tag_blind + tag_literal": 74,
+          "tag_blind + tag_relative": 52,
+          "tag_literal + tag_literal": 33,
+          "tag_literal + tag_relative": 38,
+          "tag_relative + tag_relative": 4
+        },
+        "one_reads_part": 135,
+        "total": 300,
+        "with_a_policy_that_reads_part": 168
+      }
+    }
+  },
+  "replicate_ceiling": {
+    "experiment1": {
+      "O_time": {
+        "R": 138,
+        "named": [
+          {
+            "delta": 0.292723429952,
+            "n_replicates_needed_if_constant": 119,
+            "pair": [
+              "qwen3:14b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.122396056011,
+            "replicate_lower_bound_if_constant": 0.126111329422
+          },
+          {
+            "delta": 0.161835748792,
+            "n_replicates_needed_if_constant": 360,
+            "pair": [
+              "qwen3:14b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "replicate_lower_bound": 0.000525515282,
+            "replicate_lower_bound_if_constant": 0.004735249708
+          },
+          {
+            "delta": 0.199275362319,
+            "n_replicates_needed_if_constant": 226,
+            "pair": [
+              "qwen3:14b",
+              "qwen3:8b"
+            ],
+            "replicate_lower_bound": 0.036018666578,
+            "replicate_lower_bound_if_constant": 0.039454128335
+          },
+          {
+            "delta": 0.240187198068,
+            "n_replicates_needed_if_constant": 162,
+            "pair": [
+              "qwen3:14b",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": 0.072321947568,
+            "replicate_lower_bound_if_constant": 0.077392902963
+          },
+          {
+            "delta": 0.169535024155,
+            "n_replicates_needed_if_constant": 320,
+            "pair": [
+              "qwen3:14b",
+              "gemma2:9b"
+            ],
+            "replicate_lower_bound": 0.007894185474,
+            "replicate_lower_bound_if_constant": 0.011875019104
+          }
+        ]
+      },
+      "v2": {
+        "R": 32,
+        "named": [
+          {
+            "delta": 0.245833333333,
+            "n_replicates_needed_if_constant": 156,
+            "pair": [
+              "qwen3:4b-q4_K_M",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": -0.384912973933,
+            "replicate_lower_bound_if_constant": -0.375909219914
+          },
+          {
+            "delta": 0.437630208333,
+            "n_replicates_needed_if_constant": 70,
+            "pair": [
+              "qwen3:8b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": -0.240954023961,
+            "replicate_lower_bound_if_constant": -0.237209908744
+          },
+          {
+            "delta": 0.191796875,
+            "n_replicates_needed_if_constant": 244,
+            "pair": [
+              "qwen3:8b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "replicate_lower_bound": -0.420736327486,
+            "replicate_lower_bound_if_constant": -0.414986079476
+          },
+          {
+            "delta": 0.647395833333,
+            "n_replicates_needed_if_constant": 45,
+            "pair": [
+              "qwen3:14b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": -0.088420703063,
+            "replicate_lower_bound_if_constant": -0.085516364755
+          },
+          {
+            "delta": 0.4015625,
+            "n_replicates_needed_if_constant": 78,
+            "pair": [
+              "qwen3:14b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "replicate_lower_bound": -0.267041905591,
+            "replicate_lower_bound_if_constant": -0.263292535488
+          },
+          {
+            "delta": 0.209765625,
+            "n_replicates_needed_if_constant": 205,
+            "pair": [
+              "qwen3:14b",
+              "qwen3:8b"
+            ],
+            "replicate_lower_bound": -0.404040676403,
+            "replicate_lower_bound_if_constant": -0.401991846658
+          },
+          {
+            "delta": 0.634635416667,
+            "n_replicates_needed_if_constant": 46,
+            "pair": [
+              "llama3.1:8b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": -0.098009669343,
+            "replicate_lower_bound_if_constant": -0.094744153278
+          },
+          {
+            "delta": 0.388802083333,
+            "n_replicates_needed_if_constant": 81,
+            "pair": [
+              "llama3.1:8b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "replicate_lower_bound": -0.276257988505,
+            "replicate_lower_bound_if_constant": -0.272520324011
+          },
+          {
+            "delta": 0.197005208333,
+            "n_replicates_needed_if_constant": 231,
+            "pair": [
+              "llama3.1:8b",
+              "qwen3:8b"
+            ],
+            "replicate_lower_bound": -0.413451007536,
+            "replicate_lower_bound_if_constant": -0.411219635181
+          },
+          {
+            "delta": 0.539192708333,
+            "n_replicates_needed_if_constant": 55,
+            "pair": [
+              "gemma2:9b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": -0.168077021093,
+            "replicate_lower_bound_if_constant": -0.163764244987
+          },
+          {
+            "delta": 0.293359375,
+            "n_replicates_needed_if_constant": 119,
+            "pair": [
+              "gemma2:9b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "replicate_lower_bound": -0.345857615706,
+            "replicate_lower_bound_if_constant": -0.34154041572
+          }
+        ]
+      },
+      "v3": {
+        "R": 80,
+        "named": [
+          {
+            "delta": 0.211354166667,
+            "n_replicates_needed_if_constant": 202,
+            "pair": [
+              "qwen3:8b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": -0.062820666333,
+            "replicate_lower_bound_if_constant": -0.058288131212
+          },
+          {
+            "delta": 0.810208333333,
+            "n_replicates_needed_if_constant": 36,
+            "pair": [
+              "qwen3:14b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.465313357043,
+            "replicate_lower_bound_if_constant": 0.46754452853
+          },
+          {
+            "delta": 0.728229166667,
+            "n_replicates_needed_if_constant": 40,
+            "pair": [
+              "qwen3:14b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "replicate_lower_bound": 0.392247111025,
+            "replicate_lower_bound_if_constant": 0.395561522231
+          },
+          {
+            "delta": 0.598854166667,
+            "n_replicates_needed_if_constant": 49,
+            "pair": [
+              "qwen3:14b",
+              "qwen3:8b"
+            ],
+            "replicate_lower_bound": 0.278589183975,
+            "replicate_lower_bound_if_constant": 0.281961911272
+          },
+          {
+            "delta": 0.473645833333,
+            "n_replicates_needed_if_constant": 64,
+            "pair": [
+              "qwen3:14b",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": 0.169630781335,
+            "replicate_lower_bound_if_constant": 0.172020902921
+          },
+          {
+            "delta": 0.238020833333,
+            "n_replicates_needed_if_constant": 164,
+            "pair": [
+              "qwen3:14b",
+              "gemma2:9b"
+            ],
+            "replicate_lower_bound": -0.038087364469,
+            "replicate_lower_bound_if_constant": -0.034873074525
+          },
+          {
+            "delta": 0.3365625,
+            "n_replicates_needed_if_constant": 98,
+            "pair": [
+              "llama3.1:8b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.048286890841,
+            "replicate_lower_bound_if_constant": 0.051652877139
+          },
+          {
+            "delta": 0.254583333333,
+            "n_replicates_needed_if_constant": 147,
+            "pair": [
+              "llama3.1:8b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "replicate_lower_bound": -0.025530567515,
+            "replicate_lower_bound_if_constant": -0.020330129161
+          },
+          {
+            "delta": 0.5721875,
+            "n_replicates_needed_if_constant": 52,
+            "pair": [
+              "gemma2:9b",
+              "qwen3:1.7b"
+            ],
+            "replicate_lower_bound": 0.25552905555,
+            "replicate_lower_bound_if_constant": 0.258546854585
+          },
+          {
+            "delta": 0.490208333333,
+            "n_replicates_needed_if_constant": 62,
+            "pair": [
+              "gemma2:9b",
+              "qwen3:4b-q4_K_M"
+            ],
+            "replicate_lower_bound": 0.18227060411,
+            "replicate_lower_bound_if_constant": 0.186563848285
+          },
+          {
+            "delta": 0.360833333333,
+            "n_replicates_needed_if_constant": 89,
+            "pair": [
+              "gemma2:9b",
+              "qwen3:8b"
+            ],
+            "replicate_lower_bound": 0.067873418321,
+            "replicate_lower_bound_if_constant": 0.072964237327
+          },
+          {
+            "delta": 0.235625,
+            "n_replicates_needed_if_constant": 167,
+            "pair": [
+              "gemma2:9b",
+              "llama3.1:8b"
+            ],
+            "replicate_lower_bound": -0.040483374331,
+            "replicate_lower_bound_if_constant": -0.036976771024
+          }
+        ]
+      }
+    },
+    "experiment2": {
+      "R": 204,
+      "named": [
+        {
+          "delta": 0.211141748366,
+          "n_replicates_needed_if_constant": 174,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "qwen3:1.7b"
+          ],
+          "replicate_lower_bound": 0.110784775272,
+          "replicate_lower_bound_if_constant": 0.116039448011
+        },
+        {
+          "delta": 0.227175245098,
+          "n_replicates_needed_if_constant": 153,
+          "pair": [
+            "qwen3:4b-q4_K_M",
+            "llama3.1:8b"
+          ],
+          "replicate_lower_bound": 0.125971589338,
+          "replicate_lower_bound_if_constant": 0.131383336117
+        },
+        {
+          "delta": 0.274714052288,
+          "n_replicates_needed_if_constant": 113,
+          "pair": [
+            "qwen3:8b",
+            "qwen3:1.7b"
+          ],
+          "replicate_lower_bound": 0.171758104164,
+          "replicate_lower_bound_if_constant": 0.176877475694
+        },
+        {
+          "delta": 0.29074754902,
+          "n_replicates_needed_if_constant": 104,
+          "pair": [
+            "qwen3:8b",
+            "llama3.1:8b"
+          ],
+          "replicate_lower_bound": 0.186398538505,
+          "replicate_lower_bound_if_constant": 0.192221363801
+        },
+        {
+          "delta": 0.444444444444,
+          "n_replicates_needed_if_constant": 59,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:1.7b"
+          ],
+          "replicate_lower_bound": 0.333990918307,
+          "replicate_lower_bound_if_constant": 0.339307679725
+        },
+        {
+          "delta": 0.233302696078,
+          "n_replicates_needed_if_constant": 146,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:4b-q4_K_M"
+          ],
+          "replicate_lower_bound": 0.13261936806,
+          "replicate_lower_bound_if_constant": 0.137247242399
+        },
+        {
+          "delta": 0.169730392157,
+          "n_replicates_needed_if_constant": 275,
+          "pair": [
+            "qwen3:14b",
+            "qwen3:8b"
+          ],
+          "replicate_lower_bound": 0.071525383279,
+          "replicate_lower_bound_if_constant": 0.076409214717
+        },
+        {
+          "delta": 0.460477941176,
+          "n_replicates_needed_if_constant": 57,
+          "pair": [
+            "qwen3:14b",
+            "llama3.1:8b"
+          ],
+          "replicate_lower_bound": 0.350361874992,
+          "replicate_lower_bound_if_constant": 0.354651567832
+        },
+        {
+          "delta": 0.223907271242,
+          "n_replicates_needed_if_constant": 157,
+          "pair": [
+            "qwen3:14b",
+            "gemma2:9b"
+          ],
+          "replicate_lower_bound": 0.123652791552,
+          "replicate_lower_bound_if_constant": 0.128255919433
+        },
+        {
+          "delta": 0.220537173203,
+          "n_replicates_needed_if_constant": 161,
+          "pair": [
+            "gemma2:9b",
+            "qwen3:1.7b"
+          ],
+          "replicate_lower_bound": 0.11928158206,
+          "replicate_lower_bound_if_constant": 0.125030770978
+        },
+        {
+          "delta": 0.236570669935,
+          "n_replicates_needed_if_constant": 143,
+          "pair": [
+            "gemma2:9b",
+            "llama3.1:8b"
+          ],
+          "replicate_lower_bound": 0.135286606947,
+          "replicate_lower_bound_if_constant": 0.140374659084
+        }
+      ]
+    }
+  },
+  "schema": "paper04_revision_posthoc/1"
+}

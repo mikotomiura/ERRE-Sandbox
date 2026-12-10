@@ -129,6 +129,8 @@
 | [116] | DOI:10.1007/s10994-024-06632-w | Rink, P. & Brannath, W. — *Post-selection confidence bounds for prediction performance* | Machine Learning, 114(3), article 82, 2025 | 論文04 §2.3 (評価集合の性能で選んだ複数モデルの同時下側信頼限界・bootstrap tilting + maxT 型の多重性補正・Wald / Wilson / Clopper–Pearson (+ Šidák) と coverage を比較) | active |
 | [117] | DOI:10.1007/s10994-024-06723-8 | Beam, C. — *Resolving power: a general approach to compare the distinguishing ability of threshold-free evaluation metrics* | Machine Learning, 114(1), article 9, 2025 | 論文04 §2.3 (評価指標が似た質の分類器を区別する力 = resolving power、標本の不確かさを signal で割った量) | active |
 | [118] | DOI:10.1007/s10994-026-07029-7 | Negi, K., Puccetti, G. & Esuli, A. — *GSM-Identity: Evaluating Mathematical Reasoning in LLMs via Equivalence Transformations* | Machine Learning, 115(4), article 88, 2026 | 論文04 §2.2 (GSM8K の数値を数学的に同値な式へ書き換え意味は保つ・数学向けモデルは性能をほぼ保ち汎用モデルは大きく落ちる) | active |
+| [119] | DOI:10.1111/jedm.12000 | Kane, M. T. — *Validating the Interpretations and Uses of Test Scores* | Journal of Educational Measurement, 50(1), 1–73, 2013 | 論文04 §2.6 (解釈と使用の論証: 得点に基づく主張を推論と仮定の論証として書き、野心的な主張ほど多くの支持が要る。要旨だけを読んだ) | active |
+| [120] | URL:https://jmlr.org/papers/v7/demsar06a.html | Demšar, J. — *Statistical Comparisons of Classifiers over Multiple Data Sets* | Journal of Machine Learning Research, 7, 1–30, 2006 | 論文04 §2.3 (複数のデータ集合の上で分類器を比べる統計の手順の基準点) | active |
 
 - **[114]〜[118] — 2026-12-10 確認 (論文04 §2.2・§2.3、投稿先 Machine Learning 誌の先例)**:
   登録の時点で中央書誌の最大は [113]、全 branch (fetch 済み) でも [114] 以降の登録は無く、5 本の DOI はどの既存の行とも重ならない。
@@ -137,6 +139,10 @@
   - 本文: Springer の PDF (https://link.springer.com/content/pdf/<DOI>.pdf) を pdftotext で読み、論文04 で特徴を述べる句を本文と照合した。
     [114] は abstract・§1・§4.9 (signed-rank と同じ cases で結論を比べ、j48 と j48gr で逆)、[115] は abstract・§1、[116] は abstract・§1・§3.5〜3.6 (比較の区間と Šidák)、[117] は abstract・§1、[118] は abstract・§1。
   - 候補のうち Miao et al. 2026 (DOI:10.1007/s10994-026-07011-3) は購読ページしか取れず本文を読めないので登録しない。
+- **[119]・[120] — 2026-12-11 確認 (論文04 attack-me round-1 の直し、R1 と R3 の指摘)**:
+  登録の時点で中央書誌の最大は [118]、全 branch (fetch 済み) でも [119] 以降の登録は無く、key はどの既存の行とも重ならない。外への要求に連絡先・User-Agent の指定は付けていない。
+  - [119]: Crossref (DOI 10.1111/jedm.12000) で題・著者・巻号・頁・年を確かめた。本文は閉じている (OpenAlex is_oa false) ので OpenAlex の要旨だけを読み、論文04 は要旨の範囲 (論証として書く・野心的な主張ほど支持が要る) でだけ引く。研究者の裁定 DR-3。
+  - [120]: round-1 の接地で OpenAlex (W1565746575、題一致・筆頭 Janez Demšar・DOI なし) と本文の表紙 ("Journal of Machine Learning Research 7 (2006) 1–30") を確かめた (`.steering/20261210-paper04-attack-me/attack-me/manuscript-paper04/round-1/panel.md`)。key は JMLR の正規の URL。
 
 ## 追加・撤回ルール
 

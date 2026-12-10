@@ -334,12 +334,14 @@ Write-Host "`n=== 04 score gap ===" -ForegroundColor Cyan
 Copy-Artifact 'experiments/20261126-benchmark-stage2-discriminability/results/main/verdict.json' '04-score-gap/data/raw/exp1-verdict.json' '実験 1 (段 2 本走) の verdict。H1〜H3'
 Copy-Artifact 'experiments/20261126-benchmark-stage2-discriminability/results/models.json'       '04-score-gap/data/raw/exp1-models.json' '実験 1 のモデルの来歴'
 Copy-Artifact 'experiments/20261126-benchmark-stage2-discriminability/results/sketch.json'      '04-score-gap/data/raw/exp1-sketch.json' '実験 1 の事前の模擬 (見取り図)'
+Copy-Artifact 'experiments/20261126-benchmark-stage2-discriminability/results/pilot/gate.json'  '04-score-gap/data/raw/exp1-pilot-gate.json' '実験 1 の pilot の gate (G の STOP_POWER の検出力の表)'
 Copy-Artifact 'experiments/20261130-benchmark-stage3-main/results/verdict.json'                 '04-score-gap/data/raw/exp2-verdict.json' '実験 2 (段 3-2 本走) の verdict。H4・H5'
 Copy-Artifact 'experiments/20261130-benchmark-stage3-main/results/sketch.json'                  '04-score-gap/data/raw/exp2-sketch.json' '実験 2 の事前の模擬 (見取り図、1,056 セル)'
 Copy-Artifact 'experiments/20261130-benchmark-stage3-main/results/pilot/gate.json'              '04-score-gap/data/raw/exp2-pilot-gate.json' '実験 2 の null pilot の gate (注入模型の反復数)'
 Copy-Artifact 'experiments/20261208-benchmark-stage3-3-sensitivity/results/sensitivity.json'     '04-score-gap/data/raw/sensitivity.json' '解析単位の感度と q/r の寄与 (見た後)'
 Copy-Artifact 'experiments/20261208-benchmark-stage3-3-sensitivity/results/followup.json'        '04-score-gap/data/raw/followup.json' 'replicate 内の相関と SD (見た後)'
 Copy-Artifact 'experiments/20261210-paper04-standard-comparison/results/comparison.json'    '04-score-gap/data/raw/comparison.json' '標準の手順との比較 (梯子・実験 2 の順、見た後、DV-6)'
+Copy-Artifact 'experiments/20261211-paper04-revision-posthoc/results/posthoc.json'         '04-score-gap/data/raw/posthoc.json' '方策の対の内訳・replicate 平均の下限の天井・Δ_min の掃引 (見た後、round-1 の X2・X7・X8)'
 foreach ($f in @('blind.json', 'compare.json', 'key.json', 'main_reading.json', 'shapes.json')) {
     Copy-Artifact "experiments/20261208-benchmark-stage3-3-sensitivity/results/parser_check/$f" "04-score-gap/data/raw/parser_check/$f" 'parser の照合 (main の読み、見た後)'
 }
