@@ -131,6 +131,8 @@
 | [118] | DOI:10.1007/s10994-026-07029-7 | Negi, K., Puccetti, G. & Esuli, A. — *GSM-Identity: Evaluating Mathematical Reasoning in LLMs via Equivalence Transformations* | Machine Learning, 115(4), article 88, 2026 | 論文04 §2.2 (GSM8K の数値を数学的に同値な式へ書き換え意味は保つ・数学向けモデルは性能をほぼ保ち汎用モデルは大きく落ちる) | active |
 | [119] | DOI:10.1111/jedm.12000 | Kane, M. T. — *Validating the Interpretations and Uses of Test Scores* | Journal of Educational Measurement, 50(1), 1–73, 2013 | 論文04 §2.6 (解釈と使用の論証: 得点に基づく主張を推論と仮定の論証として書き、野心的な主張ほど多くの支持が要る。要旨だけを読んだ) | active |
 | [120] | URL:https://jmlr.org/papers/v7/demsar06a.html | Demšar, J. — *Statistical Comparisons of Classifiers over Multiple Data Sets* | Journal of Machine Learning Research, 7, 1–30, 2006 | 論文04 §2.3 (複数のデータ集合の上で分類器を比べる統計の手順の基準点) | active |
+| [121] | arXiv:2603.15121 | Freiesleben, T. — *Establishing Construct Validity in LLM Capability Benchmarks Requires Nomological Networks* | arXiv:2603.15121 [cs.LG], 2026 (v1 2026-03-16) | 論文04 §2.6 (構成概念妥当性の nomological 説: 構成概念を他の構成概念との関係の網で定義し、収束・弁別の分析で確かめる。Messick と Kane の推論的な説と対比) | active |
+| [122] | DOI:10.1023/A:1024068626366 | Nadeau, C. & Bengio, Y. — *Inference for the Generalization Error* | Machine Learning, 52(3), 239–281, 2003 | 論文04 §7 (1 つのデータ集合の繰り返しの再標本化は推定を従属させ、従属を無視した分散の推定は小さすぎる・補正した分散の推定) | active |
 
 - **[114]〜[118] — 2026-12-10 確認 (論文04 §2.2・§2.3、投稿先 Machine Learning 誌の先例)**:
   登録の時点で中央書誌の最大は [113]、全 branch (fetch 済み) でも [114] 以降の登録は無く、5 本の DOI はどの既存の行とも重ならない。
@@ -143,6 +145,10 @@
   登録の時点で中央書誌の最大は [118]、全 branch (fetch 済み) でも [119] 以降の登録は無く、key はどの既存の行とも重ならない。外への要求に連絡先・User-Agent の指定は付けていない。
   - [119]: Crossref (DOI 10.1111/jedm.12000) で題・著者・巻号・頁・年を確かめた。本文は閉じている (OpenAlex is_oa false) ので OpenAlex の要旨だけを読み、論文04 は要旨の範囲 (論証として書く・野心的な主張ほど支持が要る) でだけ引く。研究者の裁定 DR-3。
   - [120]: round-1 の接地で OpenAlex (W1565746575、題一致・筆頭 Janez Demšar・DOI なし) と本文の表紙 ("Journal of Machine Learning Research 7 (2006) 1–30") を確かめた (`.steering/20261210-paper04-attack-me/attack-me/manuscript-paper04/round-1/panel.md`)。key は JMLR の正規の URL。
+- **[121]・[122] — 2026-12-11 確認 (論文04 attack-me round-4 の直し、R1 m3 と R3 #1、裁定 DA-14)**:
+  登録の時点で中央書誌の最大は [120]、全 branch (fetch 済み) でも [121] 以降の登録は無く、key はどの既存の行とも重ならない。書誌の照合は Sonnet の subagent が行い、記録は `.steering/20261211-paper04-revision/lineage-refs.md` (ローカル)。外への要求に連絡先・User-Agent の指定は付けていない。
+  - [121]: arXiv API で題・著者 (1 名)・v1 の日付・主分類 cs.LG を確かめた (journal_ref・DOI なし)。本文 (attack-me round-4 の接地の写し) で、nomological の定義 ("a structured web of theoretical constructs, observable variables, and empirically testable relations")・収束と弁別の分析・Messick と Kane の推論的な説との対比を確かめた。Kane 単独との対比の文は無いので、論文04 は「Messick と Kane」の説として扱う。
+  - [122]: Crossref で題・著者・巻号・頁・年・DOI を確かめた。本文 (Springer の PDF、OpenAlex bronze OA) で "gross underestimation of the variance"・"The resampled t-test boldly puts ρ = 0"・補正 ρ0 = n2/(n1+n2) を確かめた。論文04 は「従属を無視した分散は小さすぎ、補正がある」の範囲でだけ引く。
 
 ## 追加・撤回ルール
 
