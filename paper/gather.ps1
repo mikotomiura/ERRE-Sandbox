@@ -334,6 +334,7 @@ Write-Host "`n=== 04 score gap ===" -ForegroundColor Cyan
 Copy-Artifact 'experiments/20261126-benchmark-stage2-discriminability/results/main/verdict.json' '04-score-gap/data/raw/exp1-verdict.json' '実験 1 (段 2 本走) の verdict。H1〜H3'
 Copy-Artifact 'experiments/20261126-benchmark-stage2-discriminability/results/models.json'       '04-score-gap/data/raw/exp1-models.json' '実験 1 のモデルの来歴'
 Copy-Artifact 'experiments/20261126-benchmark-stage2-discriminability/results/sketch.json'      '04-score-gap/data/raw/exp1-sketch.json' '実験 1 の事前の模擬 (見取り図)'
+Copy-Artifact 'experiments/20261126-benchmark-stage2-discriminability/results/pilot/gate.json'  '04-score-gap/data/raw/exp1-pilot-gate.json' '実験 1 の pilot の gate (G の STOP_POWER の検出力の表)'
 Copy-Artifact 'experiments/20261130-benchmark-stage3-main/results/verdict.json'                 '04-score-gap/data/raw/exp2-verdict.json' '実験 2 (段 3-2 本走) の verdict。H4・H5'
 Copy-Artifact 'experiments/20261130-benchmark-stage3-main/results/sketch.json'                  '04-score-gap/data/raw/exp2-sketch.json' '実験 2 の事前の模擬 (見取り図、1,056 セル)'
 Copy-Artifact 'experiments/20261130-benchmark-stage3-main/results/pilot/gate.json'              '04-score-gap/data/raw/exp2-pilot-gate.json' '実験 2 の null pilot の gate (注入模型の反復数)'
